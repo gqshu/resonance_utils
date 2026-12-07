@@ -19,6 +19,7 @@ import importlib
 REGISTRY = {
     "inducer": "resonance_utils.inducer.type:InducerType",
     "energizer": "resonance_utils.energizer.type:EnergizerType",
+    "soul": "resonance_utils.soul.type:SoulType",
 }
 
 

@@ -9,6 +9,7 @@ generating, QA and deployment.
 |---|---|---|
 | `inducer` | power-nap inducer: seamless texture loops with a baked 0.1–0.25 Hz swell, optional tone layer | in production |
 | `energizer` | wake-to-work ramp: hybrid ElevenLabs + procedural beds with lever-ready stems ([plan](docs/ENERGIZER_SOUNDSCAPE_GENERATOR_PLAN.md)) | M1: all-procedural render; no API layer or deploy yet |
+| `soul` | meditative wordless-chant ambient for relax and focus: seed tracks plus SA3 variants ([Suno prompts](docs/soul_suno.md)) | seed + key variants work; no deploy yet |
 
 ```bash
 ss list                       # the types
@@ -70,6 +71,70 @@ the AI sections, QA results and AI/licence flags.
 - A bed is ready when its stems match the build's hashes. The plan's `lever_compatible` tag
   gates it by default; `--allow-qa-fail` ships failing beds and records their failed checks.
 - `--batch` runs write `build/energizer/batch_<name>.json`, which maps names to bed ids.
+
+### Soul (seed + variants)
+
+Slow, minor-pentatonic ambient with wordless male and female chant, modelled on a commercial
+reference (`refs/relax/`, analysis only). The same tracks serve relax and focus; the app's beat differs.
+
+**Seeds.** A seed is a finished track: a Suno song (the [prompts](docs/soul_suno.md)) or, for now, the
+SA3 best shot.
+
+- The manifest `seeds/soul/manifest.json` is committed.
+- The audio, `seeds/soul/<id>.wav`, is git-ignored.
+- To add a seed:
+  ```bash
+  python -m resonance_utils.soul.seeds add song.mp3 --id suno-xyz --source "suno: <title>" [--shippable]
+  ```
+  `add` converts the audio to the 44.1 kHz WAV that SA3 reads and measures the key and tempo.
+- Keep `--shippable` off unless the seed was made on a paid Suno plan. The current seed,
+  `sa3-ref-a2a-0p5`, is derived from the reference: explore only.
+
+**Variants** (Stable Audio 3, local and free, [setup](#inducer-with-stable-audio-3-from-real-recordings---engine-sa3)).
+A variant has one musical dimension, the **key**: any minor root, e.g. `C Eb Gb`. It is made with a
+Rubber Band pitch shift, formants preserved. Different SA3 takes (`--take`) of the same key give further
+variety.
+
+Everything else comes from the seed and stays fixed:
+
+- **Pace.** Every variant keeps the seed's slow pace, and a gate checks it.
+- **Voice gender.** It belongs to the seed (`--voices` on `seeds add`).
+- **Voice level.** The prompt can't move it: asking for quieter against more present voices changed the vocal band by at most 0.3 dB, in no consistent direction
+  (sigma 0.4-0.5, 6 Dec 2026). Variants keep the seed's balance.
+
+```bash
+ss gen soul --from-seed <id> --key C Eb Gb --take 1 2 --dry-run
+ss gen soul --from-seed <id> --key C --excerpt 240:420                  # quick 3-minute test
+```
+
+**Steps per variant:**
+
+1. Pitch-shift the seed to the key.
+2. Re-render with SA3 audio-to-audio and a slow wordless-chant prompt. Long seeds go in 300 s windows
+   joined by 10 s crossfades.
+3. Match the seed's level.
+4. Score the take. Results go to `build/soul/vary/<id>/variant.json` and `summary_<seed>.jsonl`:
+   - the key landed;
+   - **pace**: the take fails only if it is faster than the seed: pulse more than 3 % faster
+     (half and double time count as the same pulse), harmonic change above 1.25× or note onsets
+     above 1.15× the seed's. A take whose weak pulse reads slower passes. A failing take is
+     re-rendered with the next SA3 seed (`--retries`, default 2);
+   - closeness to the seed and to the reference;
+   - **tremble**: `tremolo_db`, `warble_db`, `lr_corr`.
+
+**`--sigma`** (SA3 init noise, capped at 0.5; default 0.4) trades closeness to the seed against change.
+Measured on a 3-minute excerpt, 6 Dec 2026:
+
+| sigma | keeps of the seed | tremble | pace |
+|---|---|---|---|
+| 0.4 | 0.76-0.83 | as the reference | held |
+| 0.5 | 0.57-0.67 | slightly up | held |
+| 0.65-0.8 | 0.13-0.36 | **back**: stereo swirl, wobble | harmony moves ~2× faster; some takes at ~80 BPM |
+
+SA3's text-to-music output trembles: a 3-12 Hz level wobble, a narrow-band warble and incoherent stereo.
+Steps, CFG and prompt wording don't change that. Audio-to-audio inherits the seed's steadiness and pace,
+but only up to a sigma of about 0.5. Above that, SA3 also changes the voices, which is why gender is
+chosen in the seed rather than here.
 
 The rest of this README covers the **inducer**. The binaural beat / AM is **not added here**: the
 app's music driver adds it on its own bus.

@@ -131,6 +131,8 @@ COMMANDS = {
 
 def main(argv=None):
     argv = list(sys.argv[1:] if argv is None else argv)
+    from .core.elevenlabs import load_dotenv
+    load_dotenv()  # .env in the cwd: API key, SA3_DIR, cache paths (shell variables win)
     if not argv or argv[0] in ("-h", "--help") or argv[0] not in COMMANDS:
         print(__doc__)
         return 0 if not argv or argv[0] in ("-h", "--help") else 2
