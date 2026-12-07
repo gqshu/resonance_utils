@@ -1,0 +1,78 @@
+{
+ "schema": 1,
+ "id": "soul",
+ "version": 1,
+ "generated_at": "2026-12-07T04:58:00+00:00",
+ "generator": "resonance_utils 0.3.0",
+ "min_app_schema": 1,
+ "types": [
+  "soul"
+ ],
+ "files": [
+  {
+   "path": "tracks/soul/soul.sa3-ref-a2a-0p5__Cm_s0p4_t1_f220e7.json",
+   "bytes": 645,
+   "sha256": "1503247ce3a9ab191e4710bd68c92fb5eec6b0772f44f972fd1a990759f44e5b"
+  },
+  {
+   "path": "tracks/soul/soul.sa3-ref-a2a-0p5__Cm_s0p4_t1_f220e7.m4a",
+   "bytes": 10655392,
+   "sha256": "7c0a4b2b33758c8c89f82860d5b274cf6b116a0025a6b764bb4acd1d417a2228"
+  },
+  {
+   "path": "tracks/soul/soul.sa3-ref-a2a-0p5__Cm_s0p4_t2_ac23b5.json",
+   "bytes": 645,
+   "sha256": "6940abab828bb7fc574aadcff8e27c74db43412bf05239cd53be5ca4355eef2a"
+  },
+  {
+   "path": "tracks/soul/soul.sa3-ref-a2a-0p5__Cm_s0p4_t2_ac23b5.m4a",
+   "bytes": 10655178,
+   "sha256": "5f8955dbfb44002189634138114f60abd8d0785259f6183e180f57a5f2f86e8b"
+  },
+  {
+   "path": "tracks/soul/soul.sa3-ref-a2a-0p5__Ebm_s0p4_t1_f74be0.json",
+   "bytes": 650,
+   "sha256": "0e29c5e3aa0361217bc54a51daa6b8762dfb8c1c05ac772301e77b231e73a810"
+  },
+  {
+   "path": "tracks/soul/soul.sa3-ref-a2a-0p5__Ebm_s0p4_t1_f74be0.m4a",
+   "bytes": 10655309,
+   "sha256": "6c56660e55e9296b1723e4d412f71b897fe236b89684b3455cc92a6396ebf107"
+  },
+  {
+   "path": "tracks/soul/soul.sa3-ref-a2a-0p5__Ebm_s0p4_t2_ee18cc.json",
+   "bytes": 650,
+   "sha256": "85cd4382e850f625482c84e2a3c63355077501033cc29045b6d928e70afa718e"
+  },
+  {
+   "path": "tracks/soul/soul.sa3-ref-a2a-0p5__Ebm_s0p4_t2_ee18cc.m4a",
+   "bytes": 10655130,
+   "sha256": "91c15e66f479d70c5d707bb24f06aeba4124d57eefcd049722dcaf2c00af4aae"
+  },
+  {
+   "path": "tracks/soul/soul.sa3-ref-a2a-0p5__Gbm_s0p4_t1_fe3528.json",
+   "bytes": 650,
+   "sha256": "f04f0b0df047459cee72218bb0bb1602b36fe6ca99238ab3f48f5cce1c845b21"
+  },
+  {
+   "path": "tracks/soul/soul.sa3-ref-a2a-0p5__Gbm_s0p4_t1_fe3528.m4a",
+   "bytes": 10655130,
+   "sha256": "8d55567f08f84f8a50faf982adc8ab6ae1c22c3fb7e2776f2b921bef2cd1b15c"
+  },
+  {
+   "path": "tracks/soul/soul.sa3-ref-a2a-0p5__Gbm_s0p4_t2_4f9a89.json",
+   "bytes": 651,
+   "sha256": "e4cb8f1db2e82af97905b95d4aed53a6055b6a45c7f34939d17f69f4fcb08bb7"
+  },
+  {
+   "path": "tracks/soul/soul.sa3-ref-a2a-0p5__Gbm_s0p4_t2_4f9a89.m4a",
+   "bytes": 10655268,
+   "sha256": "20243b1bdc49a9f0db5b7c03859413f9f6106c4e7fb3f80924435ac82583c368"
+  },
+  {
+   "path": "types/soul.json",
+   "bytes": 569,
+   "sha256": "9fb8c3195bb4648b120d411ee5727225adebc8d2b2c0dfb41aec1b0d7142a56f"
+  }
+ ]
+}

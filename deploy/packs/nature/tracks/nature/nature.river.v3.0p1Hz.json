@@ -1,0 +1,30 @@
+{
+ "id": "nature.river.v3.0p1Hz",
+ "type": "nature",
+ "instance": "river.v3",
+ "variation": {
+  "scene": "river",
+  "swell_hz": 0.1
+ },
+ "audio": "nature.river.v3.0p1Hz.m4a",
+ "duration_frames": 4410000,
+ "loudness": {
+  "body_db": -27.6,
+  "body_dba": -37.46
+ },
+ "span": {
+  "start_frame": 0,
+  "end_frame": 4410000
+ },
+ "loop": true,
+ "carriers_hz": [
+  110.0,
+  220.0,
+  440.0
+ ],
+ "beat_grid": null,
+ "license": {
+  "source": "app assets/napscenes/river_v3_0p1Hz.m4a (bundled before packs)",
+  "shippable": true
+ }
+}

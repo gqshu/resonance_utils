@@ -1,0 +1,24 @@
+{
+ "id": "nature.rain.dragon-studio-copyright-free-rain-sounds-331497",
+ "type": "nature",
+ "instance": "rain.dragon-studio-copyright-free-rain-sounds-331497",
+ "variation": {
+  "scene": "rain"
+ },
+ "audio": "nature.rain.dragon-studio-copyright-free-rain-sounds-331497.m4a",
+ "duration_frames": 13230000,
+ "loudness": {
+  "body_db": -41.64,
+  "body_dba": -44.82
+ },
+ "span": {
+  "start_frame": 0,
+  "end_frame": 13230000
+ },
+ "loop": false,
+ "beat_grid": null,
+ "license": {
+  "source": "app assets/backgrounds/dragon-studio-copyright-free-rain-sounds-331497.m4a (bundled before packs)",
+  "shippable": true
+ }
+}

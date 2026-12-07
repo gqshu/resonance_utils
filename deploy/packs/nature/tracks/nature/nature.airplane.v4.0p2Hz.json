@@ -1,0 +1,30 @@
+{
+ "id": "nature.airplane.v4.0p2Hz",
+ "type": "nature",
+ "instance": "airplane.v4",
+ "variation": {
+  "scene": "airplane",
+  "swell_hz": 0.2
+ },
+ "audio": "nature.airplane.v4.0p2Hz.m4a",
+ "duration_frames": 4410000,
+ "loudness": {
+  "body_db": -25.04,
+  "body_dba": -36.58
+ },
+ "span": {
+  "start_frame": 0,
+  "end_frame": 4410000
+ },
+ "loop": true,
+ "carriers_hz": [
+  110.0,
+  220.0,
+  440.0
+ ],
+ "beat_grid": null,
+ "license": {
+  "source": "app assets/napscenes/airplane_v4_0p2Hz.m4a (bundled before packs)",
+  "shippable": true
+ }
+}

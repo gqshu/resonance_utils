@@ -1,0 +1,24 @@
+{
+ "id": "nature.rain.donrain-lluvia-relajante-rain-2-210937",
+ "type": "nature",
+ "instance": "rain.donrain-lluvia-relajante-rain-2-210937",
+ "variation": {
+  "scene": "rain"
+ },
+ "audio": "nature.rain.donrain-lluvia-relajante-rain-2-210937.m4a",
+ "duration_frames": 13230000,
+ "loudness": {
+  "body_db": -37.5,
+  "body_dba": -42.81
+ },
+ "span": {
+  "start_frame": 0,
+  "end_frame": 13230000
+ },
+ "loop": false,
+ "beat_grid": null,
+ "license": {
+  "source": "app assets/backgrounds/donrain-lluvia-relajante-rain-2-210937.m4a (bundled before packs)",
+  "shippable": true
+ }
+}

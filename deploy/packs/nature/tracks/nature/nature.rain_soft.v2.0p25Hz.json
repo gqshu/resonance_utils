@@ -1,0 +1,30 @@
+{
+ "id": "nature.rain_soft.v2.0p25Hz",
+ "type": "nature",
+ "instance": "rain_soft.v2",
+ "variation": {
+  "scene": "rain_soft",
+  "swell_hz": 0.25
+ },
+ "audio": "nature.rain_soft.v2.0p25Hz.m4a",
+ "duration_frames": 4410000,
+ "loudness": {
+  "body_db": -31.42,
+  "body_dba": -36.21
+ },
+ "span": {
+  "start_frame": 0,
+  "end_frame": 4410000
+ },
+ "loop": true,
+ "carriers_hz": [
+  110.0,
+  220.0,
+  440.0
+ ],
+ "beat_grid": null,
+ "license": {
+  "source": "app assets/napscenes/rain_soft_v2_0p25Hz.m4a (bundled before packs)",
+  "shippable": true
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "id": "instrument.rising.saint-saens-quartet-2-allegro-animato-piano",
+ "type": "instrument",
+ "instance": "saint-saens-quartet-2-allegro-animato-piano",
+ "variation": {
+  "energy": "rising"
+ },
+ "audio": "instrument.rising.saint-saens-quartet-2-allegro-animato-piano.m4a",
+ "duration_frames": 15876000,
+ "loudness": {
+  "body_db": -27.11,
+  "body_dba": -31.93
+ },
+ "span": {
+  "start_frame": 11025,
+  "end_frame": 15876000
+ },
+ "loop": false,
+ "beat_grid": null,
+ "license": {
+  "source": "app assets/energizer/saint-saens-quartet-2-allegro-animato-piano.m4a (bundled before packs)",
+  "shippable": true
+ }
+}

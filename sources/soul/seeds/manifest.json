@@ -1,0 +1,18 @@
+{
+ "schema_version": 1,
+ "seeds": [
+  {
+   "id": "sa3-ref-a2a-0p5",
+   "file": "sa3-ref-a2a-0p5.wav",
+   "source": "SA3 medium audio-to-audio (sigma 0.5) of sources/soul/refs/mei-lan-eternal-soul.mp3",
+   "shippable": false,
+   "notes": "placeholder seed: derived from a commercial recording, explore only; replace with Suno seeds",
+   "duration_s": 874.2,
+   "key_root": "D#",
+   "mode": "minor",
+   "key_corr": 0.926,
+   "tempo_bpm": 71.8,
+   "voices": "both"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "instrument.rising.suno-morning-bloom-plain",
+ "type": "instrument",
+ "instance": "suno-morning-bloom-plain",
+ "variation": {
+  "energy": "rising"
+ },
+ "audio": "instrument.rising.suno-morning-bloom-plain.m4a",
+ "duration_frames": 8712396,
+ "loudness": {
+  "body_db": -16.06,
+  "body_dba": -24.13
+ },
+ "span": {
+  "start_frame": 0,
+  "end_frame": 8271396
+ },
+ "loop": false,
+ "beat_grid": {
+  "bpm": 103.7738,
+  "t0": 0.4827,
+  "alpha": 6,
+  "beta": 8,
+  "residualMs": 20.4
+ },
+ "license": {
+  "source": "app assets/energizer/suno-morning-bloom_plain.m4a (bundled before packs)",
+  "shippable": true
+ }
+}

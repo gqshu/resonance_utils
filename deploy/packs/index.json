@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-07T04:58:00+00:00",
+ "packs": [
+  {
+   "id": "instrument",
+   "version": 1,
+   "schema": 1,
+   "path": "instrument/pack.json",
+   "sha256": "59f9ea67707a249346553aadb8d23c5a4dd7636b8d0153ca2e611c47394aa726",
+   "bytes": 18437288,
+   "types": [
+    "instrument"
+   ]
+  },
+  {
+   "id": "nature",
+   "version": 1,
+   "schema": 1,
+   "path": "nature/pack.json",
+   "sha256": "21e7ce9c121eef7638f9210721760375a4d8505dac13310f507fa0b81e690722",
+   "bytes": 83383270,
+   "types": [
+    "nature"
+   ]
+  },
+  {
+   "id": "soul",
+   "version": 1,
+   "schema": 1,
+   "path": "soul/pack.json",
+   "sha256": "db4b0577c5ad3720b990a07c59c1d6c78e96dc8a9b37be0d82ebec6ce144782f",
+   "bytes": 63935867,
+   "types": [
+    "soul"
+   ]
+  }
+ ]
+}

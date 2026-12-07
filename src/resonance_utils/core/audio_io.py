@@ -1,4 +1,4 @@
-"""Audio I/O shared by every ss_gen stage: 48 kHz, stereo, float64 arrays of shape (n, 2)."""
+"""Audio I/O shared by every generator: 48 kHz, stereo, float64 arrays of shape (n, 2)."""
 
 import os
 import shutil

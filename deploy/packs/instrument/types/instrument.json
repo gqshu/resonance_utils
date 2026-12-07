@@ -1,0 +1,27 @@
+{
+ "id": "instrument",
+ "revision": 1,
+ "label": {
+  "en": "Instrumental",
+  "zh": "器乐"
+ },
+ "layer": "music",
+ "dimensions": [
+  {
+   "id": "energy",
+   "bound_by": "stage",
+   "values": [
+    {
+     "id": "calm"
+    },
+    {
+     "id": "rising"
+    }
+   ]
+  }
+ ],
+ "playback": {
+  "loop": false,
+  "crossfade_ms": 12000
+ }
+}

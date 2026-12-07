@@ -1,6 +1,6 @@
 # Soul: Suno prompts that copy the reference
 
-Goal: a track as close as possible to the reference (`refs/relax/mei-lan-eternal-soul.mp3`,
+Goal: a track as close as possible to the reference (`sources/soul/refs/mei-lan-eternal-soul.mp3`,
 14.6 min) before any variation. Every value here comes from measuring the reference
 (`soul/fingerprint.py`, plus a per-30 s profile), plus what was heard: **the melody is slow,
 wordless chanting by male and female voices** (no lyrics). The measurements read it as a "sustained
@@ -96,10 +96,10 @@ Ooh... aah... ooh...
   1. Generate the first take.
   2. **Extend** it from about the start of the Breakdown, with the last five tags as its lyrics.
 - Settings: weirdness low, style influence high.
-- Make 4–6 takes. Download them into `refs/relax/suno/` (git-ignored audio).
+- Make 4–6 takes. Download them into `sources/soul/refs/suno/` (git-ignored audio).
 - Score each take:
   ```
-  .venv/bin/python -m resonance_utils.soul.fingerprint refs/relax/suno/*.mp3 --ref refs/relax/mei-lan-eternal-soul.fingerprint.json
+  .venv/bin/python -m resonance_utils.soul.fingerprint sources/soul/refs/suno/*.mp3 --ref sources/soul/refs/mei-lan-eternal-soul.fingerprint.json
   ```
 
 ### Closest copy, for listening comparison only

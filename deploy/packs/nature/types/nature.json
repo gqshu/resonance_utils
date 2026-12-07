@@ -1,0 +1,115 @@
+{
+ "id": "nature",
+ "revision": 1,
+ "label": {
+  "en": "Nature",
+  "zh": "自然"
+ },
+ "layer": "bed",
+ "dimensions": [
+  {
+   "id": "scene",
+   "bound_by": "user",
+   "values": [
+    {
+     "id": "rain",
+     "label": {
+      "en": "Rain",
+      "zh": "雨声"
+     }
+    },
+    {
+     "id": "ocean",
+     "label": {
+      "en": "Ocean",
+      "zh": "海浪"
+     }
+    },
+    {
+     "id": "stream",
+     "label": {
+      "en": "Stream",
+      "zh": "溪流"
+     }
+    },
+    {
+     "id": "forest",
+     "label": {
+      "en": "Forest",
+      "zh": "森林"
+     }
+    },
+    {
+     "id": "snow",
+     "label": {
+      "en": "Snowfall",
+      "zh": "落雪"
+     }
+    },
+    {
+     "id": "train_smooth",
+     "label": {
+      "en": "Night Train",
+      "zh": "夜行列车"
+     }
+    },
+    {
+     "id": "airplane",
+     "label": {
+      "en": "Night Flight",
+      "zh": "云上夜航"
+     }
+    },
+    {
+     "id": "car_night",
+     "label": {
+      "en": "Night Drive",
+      "zh": "深夜车程"
+     }
+    },
+    {
+     "id": "ocean_distant",
+     "label": {
+      "en": "Distant Shore",
+      "zh": "远岸潮声"
+     }
+    },
+    {
+     "id": "rain_soft",
+     "label": {
+      "en": "Gentle Rain",
+      "zh": "绵绵细雨"
+     }
+    },
+    {
+     "id": "river",
+     "label": {
+      "en": "Riverside",
+      "zh": "河畔流水"
+     }
+    },
+    {
+     "id": "wind_pines",
+     "label": {
+      "en": "Pine Breeze",
+      "zh": "松间清风"
+     }
+    }
+   ]
+  },
+  {
+   "id": "swell_hz",
+   "bound_by": "driver",
+   "match": "nearest",
+   "values": [
+    0.1,
+    0.2,
+    0.25
+   ]
+  }
+ ],
+ "playback": {
+  "loop": true,
+  "crossfade_ms": 8000
+ }
+}

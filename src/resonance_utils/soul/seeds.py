@@ -1,7 +1,7 @@
 """Seed registry: finished tracks that variants are rendered from.
 
-    seeds/soul/manifest.json     committed: id, file, source, key, bpm, shippable, notes
-    seeds/soul/<id>.wav          the audio (git-ignored)
+    sources/soul/seeds/manifest.json     committed: id, file, source, key, bpm, shippable, notes
+    sources/soul/seeds/<id>.wav          the audio (git-ignored)
 
     python -m resonance_utils.soul.seeds list
     python -m resonance_utils.soul.seeds add PATH --id ID --source "suno: <title>" --voices male|female|both [--shippable]
@@ -16,7 +16,7 @@ import json
 import os
 import sys
 
-ROOT = os.path.join("seeds", "soul")
+ROOT = os.path.join("sources", "soul", "seeds")
 MANIFEST = os.path.join(ROOT, "manifest.json")
 
 

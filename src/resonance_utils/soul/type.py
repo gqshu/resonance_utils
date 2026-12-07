@@ -8,7 +8,7 @@ from ..core.types import SoundscapeType
 from .plan import FORMS, LEADS, SoulParams, build_plan, track_id
 
 TYPE = "soul"
-REF_DEFAULT = "refs/relax/*.fingerprint.json"
+REF_DEFAULT = "sources/soul/refs/*.fingerprint.json"
 
 
 class SoulType(SoundscapeType):
@@ -26,7 +26,7 @@ class SoulType(SoundscapeType):
         ap.add_argument("--ref", default=REF_DEFAULT, help="reference fingerprint(s) to score against (glob)")
         ap.add_argument("--dry-run", action="store_true", help="print plans and cost; call nothing")
         v = ap.add_argument_group("variants of a seed (SA3 audio-to-audio, local, free): --from-seed ID")
-        v.add_argument("--from-seed", metavar="ID", help="seed id from seeds/soul/manifest.json "
+        v.add_argument("--from-seed", metavar="ID", help="seed id from sources/soul/seeds/manifest.json "
                        "(python -m resonance_utils.soul.seeds list)")
         v.add_argument("--key", nargs="+", help="target key roots of the minor key (default: the seed's)")
         v.add_argument("--sigma", type=float, nargs="+", default=[0.4],
@@ -41,7 +41,7 @@ class SoulType(SoundscapeType):
     def gen(self, args, ap):
         if args.from_seed:
             return self._vary(args)
-        from ..energizer.el_music import CREDITS_PER_MIN, compose, plan_seconds
+        from ..instrument.el_music import CREDITS_PER_MIN, compose, plan_seconds
         combos = [SoulParams(seed=s, form=args.form, key_root=k, bpm=b, lead=l, pad=args.pad)
                   for s, l, k, b in itertools.product(args.seed, args.lead, args.key_root, args.bpm)]
         secs = sum(plan_seconds(build_plan(p)) for p in combos)
@@ -113,11 +113,12 @@ class SoulType(SoundscapeType):
         return 0
 
     def add_deploy_args(self, ap):
-        pass
+        from .pack import add_args
+        add_args(ap)
 
     def deploy(self, args, ap):
-        print("ss deploy soul: not built yet")
-        return 1                                      # "nothing to deploy", so `ss deploy all` goes on
+        from .pack import run
+        return run(args)                              # 1 = nothing to deploy, so `ss deploy all` goes on
 
     def list(self):
         print("forms: " + ", ".join(f"{k} ({sum(s for _, s, _ in v) / 60:g} min)" for k, v in FORMS.items()))

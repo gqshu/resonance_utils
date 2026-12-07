@@ -1,0 +1,98 @@
+{
+ "schema": 1,
+ "id": "instrument",
+ "version": 1,
+ "generated_at": "2026-12-07T04:57:37+00:00",
+ "generator": "resonance_utils 0.3.0",
+ "min_app_schema": 1,
+ "types": [
+  "instrument"
+ ],
+ "files": [
+  {
+   "path": "tracks/instrument/instrument.calm.suno-drowsy-bb-major.json",
+   "bytes": 508,
+   "sha256": "6cb1ad019bfdaae8fe6dc44b243ffd9a1e373bc745819f9a092c1be0650d0660"
+  },
+  {
+   "path": "tracks/instrument/instrument.calm.suno-drowsy-bb-major.m4a",
+   "bytes": 1937112,
+   "sha256": "33ef9c61572fcd31c26a66f801c7587d71f111f89ad39335ff3c445bc94ecdb8"
+  },
+  {
+   "path": "tracks/instrument/instrument.calm.suno-weightless-c-major.json",
+   "bytes": 519,
+   "sha256": "6b8d249ee7f72ce73dc7cfeee82d22060b15e6af0e36fa4d2e58b1efcd59e895"
+  },
+  {
+   "path": "tracks/instrument/instrument.calm.suno-weightless-c-major.m4a",
+   "bytes": 1851990,
+   "sha256": "ff713e72ec626d324ad317aed0686455773d03325e60f02c57eaae0ba9ff3576"
+  },
+  {
+   "path": "tracks/instrument/instrument.rising.chopin-barcarolle-op60.json",
+   "bytes": 525,
+   "sha256": "8ab1635382a07c51058aa465be3bb202bf249c109d44a11e2c0c267e87202d2e"
+  },
+  {
+   "path": "tracks/instrument/instrument.rising.chopin-barcarolle-op60.m4a",
+   "bytes": 2950604,
+   "sha256": "dea590de799b9308a8ff844f5eb79a4ae279ff2c51ad13736213bb7db9c970b5"
+  },
+  {
+   "path": "tracks/instrument/instrument.rising.chopin-grande-polonaise-brillante-op22.json",
+   "bytes": 589,
+   "sha256": "ab530e3ae9514548af952987f5e78c3a6175943e941d3f47254e89e4bd15c5fd"
+  },
+  {
+   "path": "tracks/instrument/instrument.rising.chopin-grande-polonaise-brillante-op22.m4a",
+   "bytes": 2950265,
+   "sha256": "c181e27654b51a55d2e3faedef61c49865575133e6db5d727302b49f1638e01b"
+  },
+  {
+   "path": "tracks/instrument/instrument.rising.chopin-grande-valse-brillante-op18.json",
+   "bytes": 578,
+   "sha256": "7aef94d0ed07cbd24e4e2184be8cc9659b07277b27f770a2664962d74d9d7f37"
+  },
+  {
+   "path": "tracks/instrument/instrument.rising.chopin-grande-valse-brillante-op18.m4a",
+   "bytes": 2616986,
+   "sha256": "6be505d70949dbe658a381191ac21ae11b1315e087d5a97ec9927ffe7c4fc352"
+  },
+  {
+   "path": "tracks/instrument/instrument.rising.saint-saens-quartet-2-allegro-animato-piano.json",
+   "bytes": 613,
+   "sha256": "39231a24a2413c21f20bb49951e0f50499b7911903595bce016ea7225327475c"
+  },
+  {
+   "path": "tracks/instrument/instrument.rising.saint-saens-quartet-2-allegro-animato-piano.m4a",
+   "bytes": 2949919,
+   "sha256": "f9564bcc5038e4350d502ea22a221a1d6b5491b20b799a6131061357eeac4031"
+  },
+  {
+   "path": "tracks/instrument/instrument.rising.suno-d-major-awakening-plain.json",
+   "bytes": 634,
+   "sha256": "c0d5fa962b872004a564e8e79d909198c34e778864cee8ab6a337ce3ba06d9d6"
+  },
+  {
+   "path": "tracks/instrument/instrument.rising.suno-d-major-awakening-plain.m4a",
+   "bytes": 1553653,
+   "sha256": "ff1e4de669ee5a8769039ba226d81e0ef625a7f7f22b546965e1b70fac6117a2"
+  },
+  {
+   "path": "tracks/instrument/instrument.rising.suno-morning-bloom-plain.json",
+   "bytes": 614,
+   "sha256": "dee9fb703a17d4b3fea5258e8a8b2bd0da30779914e88fbcbd8fa7374df72082"
+  },
+  {
+   "path": "tracks/instrument/instrument.rising.suno-morning-bloom-plain.m4a",
+   "bytes": 1621848,
+   "sha256": "e3bde5863f283fe5fe296c6ba072c051a42bb116ebf356dd65be5a6b15c5b145"
+  },
+  {
+   "path": "types/instrument.json",
+   "bytes": 331,
+   "sha256": "23d25d5184eea8aff3b5125594de26751efe8708197b7c1d84a5a91c1d05500c"
+  }
+ ]
+}

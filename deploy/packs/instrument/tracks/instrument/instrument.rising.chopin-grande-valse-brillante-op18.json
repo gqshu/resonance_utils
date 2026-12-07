@@ -1,0 +1,24 @@
+{
+ "id": "instrument.rising.chopin-grande-valse-brillante-op18",
+ "type": "instrument",
+ "instance": "chopin-grande-valse-brillante-op18",
+ "variation": {
+  "energy": "rising"
+ },
+ "audio": "instrument.rising.chopin-grande-valse-brillante-op18.m4a",
+ "duration_frames": 14085770,
+ "loudness": {
+  "body_db": -18.36,
+  "body_dba": -22.81
+ },
+ "span": {
+  "start_frame": 165375,
+  "end_frame": 13986545
+ },
+ "loop": false,
+ "beat_grid": null,
+ "license": {
+  "source": "app assets/energizer/chopin-grande-valse-brillante-op18.m4a (bundled before packs)",
+  "shippable": true
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "id": "instrument.calm.suno-drowsy-bb-major",
+ "type": "instrument",
+ "instance": "suno-drowsy-bb-major",
+ "variation": {
+  "energy": "calm"
+ },
+ "audio": "instrument.calm.suno-drowsy-bb-major.m4a",
+ "duration_frames": 10428182,
+ "loudness": {
+  "body_db": -23.5,
+  "body_dba": -29.87
+ },
+ "span": {
+  "start_frame": 0,
+  "end_frame": 9546182
+ },
+ "loop": false,
+ "beat_grid": null,
+ "license": {
+  "source": "app assets/napmusic/suno-drowsy-bb-major.m4a (bundled before packs)",
+  "shippable": true
+ }
+}

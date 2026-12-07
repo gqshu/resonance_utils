@@ -1,0 +1,30 @@
+{
+ "id": "nature.wind_pines.v1.0p25Hz",
+ "type": "nature",
+ "instance": "wind_pines.v1",
+ "variation": {
+  "scene": "wind_pines",
+  "swell_hz": 0.25
+ },
+ "audio": "nature.wind_pines.v1.0p25Hz.m4a",
+ "duration_frames": 4410000,
+ "loudness": {
+  "body_db": -27.34,
+  "body_dba": -31.98
+ },
+ "span": {
+  "start_frame": 0,
+  "end_frame": 4410000
+ },
+ "loop": true,
+ "carriers_hz": [
+  110.0,
+  220.0,
+  440.0
+ ],
+ "beat_grid": null,
+ "license": {
+  "source": "app assets/napscenes/wind_pines_v1_0p25Hz.m4a (bundled before packs)",
+  "shippable": true
+ }
+}

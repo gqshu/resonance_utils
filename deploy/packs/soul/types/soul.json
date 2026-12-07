@@ -1,0 +1,56 @@
+{
+ "id": "soul",
+ "revision": 1,
+ "label": {
+  "en": "Soul"
+ },
+ "layer": "bed",
+ "dimensions": [
+  {
+   "id": "key",
+   "bound_by": "any",
+   "values": [
+    {
+     "id": "C"
+    },
+    {
+     "id": "Db"
+    },
+    {
+     "id": "D"
+    },
+    {
+     "id": "Eb"
+    },
+    {
+     "id": "E"
+    },
+    {
+     "id": "F"
+    },
+    {
+     "id": "Gb"
+    },
+    {
+     "id": "G"
+    },
+    {
+     "id": "Ab"
+    },
+    {
+     "id": "A"
+    },
+    {
+     "id": "Bb"
+    },
+    {
+     "id": "B"
+    }
+   ]
+  }
+ ],
+ "playback": {
+  "loop": false,
+  "crossfade_ms": 12000
+ }
+}

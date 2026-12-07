@@ -1,0 +1,24 @@
+{
+ "id": "instrument.calm.suno-weightless-c-major",
+ "type": "instrument",
+ "instance": "suno-weightless-c-major",
+ "variation": {
+  "energy": "calm"
+ },
+ "audio": "instrument.calm.suno-weightless-c-major.m4a",
+ "duration_frames": 9958748,
+ "loudness": {
+  "body_db": -25.4,
+  "body_dba": -30.94
+ },
+ "span": {
+  "start_frame": 0,
+  "end_frame": 9958748
+ },
+ "loop": false,
+ "beat_grid": null,
+ "license": {
+  "source": "app assets/napmusic/suno-weightless-c-major.m4a (bundled before packs)",
+  "shippable": true
+ }
+}

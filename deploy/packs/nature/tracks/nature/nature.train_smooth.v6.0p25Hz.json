@@ -1,0 +1,30 @@
+{
+ "id": "nature.train_smooth.v6.0p25Hz",
+ "type": "nature",
+ "instance": "train_smooth.v6",
+ "variation": {
+  "scene": "train_smooth",
+  "swell_hz": 0.25
+ },
+ "audio": "nature.train_smooth.v6.0p25Hz.m4a",
+ "duration_frames": 4410000,
+ "loudness": {
+  "body_db": -27.02,
+  "body_dba": -42.35
+ },
+ "span": {
+  "start_frame": 0,
+  "end_frame": 4410000
+ },
+ "loop": true,
+ "carriers_hz": [
+  110.0,
+  220.0,
+  440.0
+ ],
+ "beat_grid": null,
+ "license": {
+  "source": "app assets/napscenes/train_smooth_v6_0p25Hz.m4a (bundled before packs)",
+  "shippable": true
+ }
+}

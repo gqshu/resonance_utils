@@ -1,0 +1,26 @@
+{
+ "id": "soul.sa3-ref-a2a-0p5__Cm_s0p4_t1_f220e7",
+ "type": "soul",
+ "instance": "sa3-ref-a2a-0p5__Cm_s0.4_t1_f220e7",
+ "variation": {
+  "key": "C"
+ },
+ "audio": "soul.sa3-ref-a2a-0p5__Cm_s0p4_t1_f220e7.m4a",
+ "duration_frames": 38567920,
+ "loudness": {
+  "body_db": -16.32,
+  "body_dba": -23.66
+ },
+ "span": {
+  "start_frame": 88200,
+  "end_frame": 37630795
+ },
+ "loop": false,
+ "beat_grid": null,
+ "license": {
+  "source": "soul seed sa3-ref-a2a-0p5 (SA3 medium audio-to-audio (sigma 0.5) of sources/soul/refs/mei-lan-eternal-soul.mp3), Stable Audio 3 audio-to-audio",
+  "shippable": false
+ },
+ "seed": "sa3-ref-a2a-0p5",
+ "voices": "both"
+}

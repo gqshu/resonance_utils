@@ -1,8 +1,9 @@
-"""The soundscape-type contract and registry.
+"""The generator contract and registry.
 
-A type is a self-contained pipeline (generate, QA, deploy) behind four hooks. Types are
-registered by import path and loaded lazily, so a type's heavy dependencies (librosa,
-rubberband, ...) are only imported when that type is used.
+A generator builds the tracks of one of the app's soundscape types (pack/catalog.py) and is named
+after it: nature, instrument, soul. It is a self-contained pipeline (generate, QA, deploy) behind
+four hooks, registered by import path and loaded lazily, so its heavy dependencies (librosa,
+rubberband, ...) are only imported when it is used.
 
     class MyType(SoundscapeType):
         name = "mytype"
@@ -10,15 +11,15 @@ rubberband, ...) are only imported when that type is used.
         def add_gen_args(self, ap): ...
         def gen(self, args, ap): ...        -> exit code; writes build/<type>/<id>/
         def add_deploy_args(self, ap): ...
-        def deploy(self, args, ap): ...     -> exit code; writes deploy/<type>/manifest.json
+        def deploy(self, args, ap): ...     -> exit code; adds its tracks to deploy/packs/<type>/
         def list(self): ...                 prints what can be generated
 """
 
 import importlib
 
 REGISTRY = {
-    "inducer": "resonance_utils.inducer.type:InducerType",
-    "energizer": "resonance_utils.energizer.type:EnergizerType",
+    "nature": "resonance_utils.nature.type:NatureType",
+    "instrument": "resonance_utils.instrument.type:InstrumentType",
     "soul": "resonance_utils.soul.type:SoulType",
 }
 

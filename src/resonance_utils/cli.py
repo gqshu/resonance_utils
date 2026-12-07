@@ -1,21 +1,18 @@
 #!/usr/bin/env python3
-"""ss: one command for every soundscape type.
+"""ss: one command for every generator. Each generator builds tracks of one of the app's soundscape
+types (nature, instrument, soul) and deploys them into that type's pack.
 
-    ss list                              the soundscape types
-    ss list inducer                      what a type can generate (scenarios, presets)
-    ss gen inducer rain_soft --tone      build into build/inducer/<id>/   (ss gen <type> -h for options)
-    ss gen energizer ...                 build into build/energizer/<id>/
-    ss deploy inducer --stems            ready builds -> deploy/inducer/manifest.json
-    ss deploy all                        every type; also writes deploy/index.json
-    ss migrate [--dry-run]               move a pre-0.3 build/ and deploy/ into the per-type layout
-
-ss_gen and ss_deploy remain as aliases for `ss gen inducer` and `ss deploy inducer`.
+    ss list                              the generators
+    ss list nature                       what a generator can build (scenarios, presets)
+    ss gen nature rain_soft --tone       build into build/nature/<id>/   (ss gen <type> -h for options)
+    ss gen instrument ...                build into build/instrument/<id>/
+    ss gen soul --from-seed ID --key C   build into build/soul/vary/<id>/
+    ss deploy nature                     ready builds -> deploy/packs/nature/ (the type's pack)
+    ss deploy all                        every generator; deploy/packs/index.json lists the packs
+    ss pack import-app | validate | show the packs (ss pack -h)
 """
 
 import argparse
-import json
-import os
-import shutil
 import sys
 
 from .core import types
@@ -71,61 +68,11 @@ def cmd_deploy(argv):
     return _typed("deploy", argv, "add_deploy_args", "deploy")
 
 
-# --- migrate: pre-0.3 layout (build/<scenario>/, deploy/manifest.json) -> per-type folders ----
-def _is_inducer_build(d):
-    return os.path.isfile(os.path.join(d, "report.json")) or os.path.isdir(os.path.join(d, "raw"))
-
-
-def cmd_migrate(argv):
-    ap = argparse.ArgumentParser(prog="ss migrate", description=(
-        "Move inducer builds from build/<scenario>/ to build/inducer/<scenario>/ (raw takes "
-        "included, so nothing is re-bought), and a schema-1 deploy/manifest.json with its "
-        "scenario folders to deploy/inducer/. Folders that don't look like builds are left alone."))
-    ap.add_argument("--build", default="build")
-    ap.add_argument("--deploy", default="deploy")
-    ap.add_argument("--dry-run", action="store_true")
-    a = ap.parse_args(argv)
-    moves, left = [], []
-    tnames = set(types.names())
-    if os.path.isdir(a.build):
-        for d in sorted(os.listdir(a.build)):
-            src = os.path.join(a.build, d)
-            if not os.path.isdir(src) or d in tnames:
-                continue
-            (moves if _is_inducer_build(src) else left).append((src, os.path.join(a.build, "inducer", d)))
-    man = os.path.join(a.deploy, "manifest.json")
-    if os.path.isfile(man):
-        with open(man) as fh:
-            ids = [s["id"] for s in json.load(fh).get("scenarios", [])]
-        moves.append((man, os.path.join(a.deploy, "inducer", "manifest.json")))
-        for i in ids:
-            if os.path.isdir(os.path.join(a.deploy, i)):
-                moves.append((os.path.join(a.deploy, i), os.path.join(a.deploy, "inducer", i)))
-    if not moves:
-        print("nothing to migrate")
-        return 0
-    clash = [dst for _, dst in moves if os.path.exists(dst)]
-    if clash:
-        sys.exit(f"refusing to migrate: already exists: {', '.join(clash)}")
-    for src, dst in moves:
-        print(f"  {'would move' if a.dry_run else 'move'} {src} -> {dst}")
-        if not a.dry_run:
-            os.makedirs(os.path.dirname(dst), exist_ok=True)
-            shutil.move(src, dst)
-    for src, _ in left:
-        print(f"  left alone (not a build): {src}")
-    if not a.dry_run and os.path.isdir(os.path.join(a.deploy, "inducer")):
-        from . import __version__
-        from .core.deploy import write_index
-        write_index(a.deploy, f"resonance_utils {__version__}")
-    return 0
-
-
 COMMANDS = {
     "list": cmd_list,
     "gen": lambda argv: _typed("gen", argv, "add_gen_args", "gen"),
     "deploy": cmd_deploy,
-    "migrate": cmd_migrate,
+    "pack": lambda argv: __import__("resonance_utils.pack.cli", fromlist=["main"]).main(argv),
 }
 
 

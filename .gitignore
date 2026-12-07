@@ -15,6 +15,7 @@ venv/
 *.flac
 *.mp3
 *.opus
+deploy/**/*.m4a
 out/
 bed_out/
 *_envelope.csv
@@ -29,7 +30,7 @@ bed_out/
 # ElevenLabs request cache and usage log
 cache/
 
-# reference recordings: analysis only, never committed or shipped (credits.json is kept)
-refs/**/*.mp3
-refs/**/*.m4a
-refs/**/*.wav
+# inputs: reference recordings and seed audio stay local (manifests and credits.json are kept)
+sources/**/*.mp3
+sources/**/*.m4a
+sources/**/*.wav

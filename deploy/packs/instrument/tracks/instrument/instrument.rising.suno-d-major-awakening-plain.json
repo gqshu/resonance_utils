@@ -1,0 +1,30 @@
+{
+ "id": "instrument.rising.suno-d-major-awakening-plain",
+ "type": "instrument",
+ "instance": "suno-d-major-awakening-plain",
+ "variation": {
+  "energy": "rising"
+ },
+ "audio": "instrument.rising.suno-d-major-awakening-plain.m4a",
+ "duration_frames": 8359596,
+ "loudness": {
+  "body_db": -15.73,
+  "body_dba": -23.16
+ },
+ "span": {
+  "start_frame": 198450,
+  "end_frame": 7940646
+ },
+ "loop": false,
+ "beat_grid": {
+  "bpm": 120.005,
+  "t0": 0.11238,
+  "alpha": 4,
+  "beta": 8,
+  "residualMs": 1.4
+ },
+ "license": {
+  "source": "app assets/energizer/suno-d-major-awakening_plain.m4a (bundled before packs)",
+  "shippable": true
+ }
+}

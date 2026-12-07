@@ -5,8 +5,8 @@ exponential backoff on 429/5xx and network errors, and one usage line per succes
 appended to the usage log (ELEVENLABS_USAGE_LOG, default cache/el/usage.jsonl), so the cost of
 every type can be audited in one place.
 
-Caching is deliberately NOT here: each type owns its cache policy (the inducer keeps numbered
-takes per prompt in raw/; the energizer uses a content-addressed request cache, core/cache.py).
+Caching is deliberately NOT here: each generator owns its cache policy (nature keeps numbered
+takes per prompt in raw/; instrument uses a content-addressed request cache, core/cache.py).
 """
 
 import datetime
