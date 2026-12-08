@@ -1,0 +1,30 @@
+{
+ "id": "transit.car_night.v2.0p1Hz",
+ "type": "transit",
+ "instance": "car_night.v2",
+ "variation": {
+  "scene": "car_night",
+  "swell_hz": 0.1
+ },
+ "audio": "transit.car_night.v2.0p1Hz.m4a",
+ "duration_frames": 4410000,
+ "loudness": {
+  "body_db": -27.38,
+  "body_dba": -39.09
+ },
+ "span": {
+  "start_frame": 0,
+  "end_frame": 4410000
+ },
+ "loop": true,
+ "carriers_hz": [
+  110.0,
+  220.0,
+  440.0
+ ],
+ "beat_grid": null,
+ "license": {
+  "source": "app assets/napscenes/car_night_v2_0p1Hz.m4a (bundled before packs)",
+  "shippable": true
+ }
+}

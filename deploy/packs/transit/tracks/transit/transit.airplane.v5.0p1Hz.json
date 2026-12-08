@@ -1,0 +1,30 @@
+{
+ "id": "transit.airplane.v5.0p1Hz",
+ "type": "transit",
+ "instance": "airplane.v5",
+ "variation": {
+  "scene": "airplane",
+  "swell_hz": 0.1
+ },
+ "audio": "transit.airplane.v5.0p1Hz.m4a",
+ "duration_frames": 4410000,
+ "loudness": {
+  "body_db": -26.84,
+  "body_dba": -38.41
+ },
+ "span": {
+  "start_frame": 0,
+  "end_frame": 4410000
+ },
+ "loop": true,
+ "carriers_hz": [
+  110.0,
+  220.0,
+  440.0
+ ],
+ "beat_grid": null,
+ "license": {
+  "source": "app assets/napscenes/airplane_v5_0p1Hz.m4a (bundled before packs)",
+  "shippable": true
+ }
+}

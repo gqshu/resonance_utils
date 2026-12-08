@@ -1,6 +1,6 @@
 {
  "id": "nature",
- "revision": 1,
+ "revision": 3,
  "label": {
   "en": "Nature",
   "zh": "自然"
@@ -11,62 +11,6 @@
    "id": "scene",
    "bound_by": "user",
    "values": [
-    {
-     "id": "rain",
-     "label": {
-      "en": "Rain",
-      "zh": "雨声"
-     }
-    },
-    {
-     "id": "ocean",
-     "label": {
-      "en": "Ocean",
-      "zh": "海浪"
-     }
-    },
-    {
-     "id": "stream",
-     "label": {
-      "en": "Stream",
-      "zh": "溪流"
-     }
-    },
-    {
-     "id": "forest",
-     "label": {
-      "en": "Forest",
-      "zh": "森林"
-     }
-    },
-    {
-     "id": "snow",
-     "label": {
-      "en": "Snowfall",
-      "zh": "落雪"
-     }
-    },
-    {
-     "id": "train_smooth",
-     "label": {
-      "en": "Night Train",
-      "zh": "夜行列车"
-     }
-    },
-    {
-     "id": "airplane",
-     "label": {
-      "en": "Night Flight",
-      "zh": "云上夜航"
-     }
-    },
-    {
-     "id": "car_night",
-     "label": {
-      "en": "Night Drive",
-      "zh": "深夜车程"
-     }
-    },
     {
      "id": "ocean_distant",
      "label": {
@@ -102,6 +46,13 @@
    "bound_by": "driver",
    "match": "nearest",
    "values": [
+    {
+     "id": 0,
+     "label": {
+      "en": "No swell",
+      "zh": "无起伏"
+     }
+    },
     0.1,
     0.2,
     0.25

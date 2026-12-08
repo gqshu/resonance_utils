@@ -48,12 +48,18 @@ from ..core.slots import DEFAULT_CARRIERS_HZ, clean_carriers
 from .scenarios import (DEFAULT_PROFILE, SCENARIOS, profile_for, prompt_for, sa3_precap_db, sa3_spec, sa3_tone_db,
                         sa3_variant_names, variant_names)
 
-TYPE = "nature"
+TYPE = "nature"          # the default; `ss gen transit` sets a.type
+
+
+def scenarios_for(type_id):
+    """The scenarios a type builds: those whose name is one of its catalog scenes."""
+    from ..pack.catalog import scenes_of
+    return [s for s in SCENARIOS if s in scenes_of(type_id)]
 CREDITS_PER_SECOND = 40      # ElevenLabs sound effects with an explicit duration (docs, 2026-11)
 
 
-def type_dir(root):
-    return _type_dir(root, TYPE)
+def type_dir(root, type_id=TYPE):
+    return _type_dir(root, type_id)
 
 
 def rate_tag(r):
@@ -336,21 +342,22 @@ def add_args(ap):
     ap.add_argument("--seed", type=int, default=1)
 
 
-def list_scenarios(engine="elevenlabs"):
+def list_scenarios(engine="elevenlabs", type_id=TYPE):
     class A:
         pass
     a = A()
     a.engine = engine
-    for k in SCENARIOS:
+    for k in scenarios_for(type_id):
         for i, v in enumerate(variants_for(k, a)):
             print(f"{k if i == 0 else '':15s} [{v}] {describe(k, v, a)[:95]}...")
 
 
 def run(a, ap):
-    """Run a parsed `gen` command. a.out is the build root; this type writes to <out>/nature/."""
-    a.out = type_dir(a.out)
+    """Run a parsed `gen` command. a.out is the build root; it writes to <out>/<a.type>/ (nature by default)."""
+    t = getattr(a, "type", None) or TYPE
+    a.out = type_dir(a.out, t)
     if a.list:
-        list_scenarios(a.engine)
+        list_scenarios(a.engine, t)
         return 0
     carriers = clean_carriers(a.carrier)
     bedmod.FLATTEN_S = a.flatten_s or (3.0 if a.engine in LOCAL else 0.5)
@@ -364,12 +371,13 @@ def run(a, ap):
         profile = profile_for(a.profile) if a.profile else dict(DEFAULT_PROFILE)
         ok = run_scenario(name, a, carriers, profile=profile, paths=paths)
     else:
-        names = list(SCENARIOS) if a.scenarios == ["all"] else a.scenarios
+        mine = scenarios_for(t)
+        names = mine if a.scenarios == ["all"] else a.scenarios
         if not names:
             ap.error("name at least one scenario (or 'all'), or use --from-dir; see --list")
-        unknown = [s for s in names if s not in SCENARIOS]
+        unknown = [s for s in names if s not in mine]
         if unknown:
-            ap.error(f"unknown scenario(s) {unknown}; choose from {list(SCENARIOS)}")
+            ap.error(f"scenario(s) {unknown} are not {t} scenes; choose from {mine}")
         for s in names:
             if a.probe:
                 ok &= probe_scenario(s, a, carriers)

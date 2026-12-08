@@ -1,0 +1,39 @@
+{
+ "id": "nature.rain_soft.v1.flat",
+ "type": "nature",
+ "instance": "rain_soft.v1",
+ "variation": {
+  "scene": "rain_soft",
+  "swell_hz": 0
+ },
+ "audio": "nature.rain_soft.v1.flat.m4a",
+ "duration_frames": 4410000,
+ "loudness": {
+  "body_db": -27.07,
+  "body_dba": -32.09
+ },
+ "span": {
+  "start_frame": 0,
+  "end_frame": 4410000
+ },
+ "loop": true,
+ "carriers_hz": [
+  110.0,
+  220.0,
+  440.0
+ ],
+ "beat_grid": null,
+ "license": {
+  "source": "derived flat from nature.rain_soft.v1.0p25Hz (bed.condition)",
+  "shippable": true
+ },
+ "derived": {
+  "source": "nature.rain_soft.v1.0p25Hz",
+  "method": "bed.condition",
+  "screen": {
+   "swell_excess_db": -0.0,
+   "brightness_swell_excess_db": 0.09,
+   "transients_excess_per_min": 0.0
+  }
+ }
+}

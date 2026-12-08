@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-07T04:58:00+00:00",
+ "generated_at": "2026-12-07T07:20:08+00:00",
  "packs": [
   {
    "id": "instrument",
@@ -15,11 +15,11 @@
   },
   {
    "id": "nature",
-   "version": 1,
+   "version": 3,
    "schema": 1,
    "path": "nature/pack.json",
-   "sha256": "21e7ce9c121eef7638f9210721760375a4d8505dac13310f507fa0b81e690722",
-   "bytes": 83383270,
+   "sha256": "331c775c045ced0c8009459d1690d21892955c1ac4c80101b5009235f0345026",
+   "bytes": 35332141,
    "types": [
     "nature"
    ]
@@ -33,6 +33,17 @@
    "bytes": 63935867,
    "types": [
     "soul"
+   ]
+  },
+  {
+   "id": "transit",
+   "version": 1,
+   "schema": 1,
+   "path": "transit/pack.json",
+   "sha256": "ee27137eb06927d32ad6966dd0f98762f0502bc236a764c4b445c023b0ef6ad7",
+   "bytes": 45193102,
+   "types": [
+    "transit"
    ]
   }
  ]

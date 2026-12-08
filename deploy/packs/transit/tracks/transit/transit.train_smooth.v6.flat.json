@@ -1,0 +1,39 @@
+{
+ "id": "transit.train_smooth.v6.flat",
+ "type": "transit",
+ "instance": "train_smooth.v6",
+ "variation": {
+  "scene": "train_smooth",
+  "swell_hz": 0
+ },
+ "audio": "transit.train_smooth.v6.flat.m4a",
+ "duration_frames": 4410000,
+ "loudness": {
+  "body_db": -26.9,
+  "body_dba": -42.26
+ },
+ "span": {
+  "start_frame": 0,
+  "end_frame": 4410000
+ },
+ "loop": true,
+ "carriers_hz": [
+  110.0,
+  220.0,
+  440.0
+ ],
+ "beat_grid": null,
+ "license": {
+  "source": "derived flat from transit.train_smooth.v6.0p1Hz (bed.condition)",
+  "shippable": true
+ },
+ "derived": {
+  "source": "transit.train_smooth.v6.0p1Hz",
+  "method": "bed.condition",
+  "screen": {
+   "swell_excess_db": -0.26,
+   "brightness_swell_excess_db": 0.0,
+   "transients_excess_per_min": 0.0
+  }
+ }
+}

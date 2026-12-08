@@ -1,7 +1,7 @@
 """The generator contract and registry.
 
 A generator builds the tracks of one of the app's soundscape types (pack/catalog.py) and is named
-after it: nature, instrument, soul. It is a self-contained pipeline (generate, QA, deploy) behind
+after it: nature, transit, instrument, soul (nature and transit share one pipeline). It is a self-contained pipeline (generate, QA, deploy) behind
 four hooks, registered by import path and loaded lazily, so its heavy dependencies (librosa,
 rubberband, ...) are only imported when it is used.
 
@@ -19,6 +19,7 @@ import importlib
 
 REGISTRY = {
     "nature": "resonance_utils.nature.type:NatureType",
+    "transit": "resonance_utils.nature.type:TransitType",
     "instrument": "resonance_utils.instrument.type:InstrumentType",
     "soul": "resonance_utils.soul.type:SoulType",
 }

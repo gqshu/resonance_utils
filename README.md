@@ -1,9 +1,10 @@
 # resonance_utils
 
 Soundscape generators for the resonance EEG-adaptive app. The app groups interchangeable tracks
-into **soundscape types** (`nature`, `instrument`, `soul`; the format is the app repo's
+into **soundscape types** (`nature`, `transit`, `instrument`, `soul`; the format is the app repo's
 `docs/soundscape_spec.md`). Each type has one generator here, named after it, that builds its
-tracks and deploys them into the type's **pack**. One command, `ss`, drives them all. The
+tracks and deploys them into the type's **pack**. `nature` (rain, river, ocean, wind) and `transit`
+(train, plane, car) share one pipeline (`nature/`); each builds and deploys only its own scenes. One command, `ss`, drives them all. The
 generators share audio I/O, analysis, loop assembly, the carrier set, the ElevenLabs client and the
 pack writer (`core/`, `pack/`), but each has its own pipeline for generating and QA.
 
@@ -18,7 +19,6 @@ ss list                       # the generators
 ss list nature                # what a generator can build
 ss gen <type> ... -h          # build into build/<type>/<id>/
 ss deploy <type>|all          # ready builds -> deploy/packs/<type>/ (the type's pack)
-ss pack import-app            # merge the audio the app bundles today into the packs
 ss pack validate | show       # check a pack, list what's in it
 ```
 
@@ -178,7 +178,8 @@ isn't available on your plan).
 ```bash
 export ELEVENLABS_API_KEY=sk_...
 ss gen nature --list                           # scenarios and their prompts
-ss gen nature train_smooth rain_soft --takes 8 --tone  # two scenarios, with the tone layer
+ss gen nature river rain_soft --takes 8 --tone  # two scenarios, with the tone layer
+ss gen transit train_smooth --tone              # a transit scene: same pipeline, transit pack
 ss gen nature all --dry-run                    # show the API calls, spend nothing
 ss gen nature river --tone --stems             # also write bed and tone stems
 ss gen nature --from-dir my_takes/ --name cabin --profile train_smooth   # your own takes, no API
@@ -195,7 +196,7 @@ re-running to tune the swell or tone costs nothing. Raising `--takes` buys only 
 A take is reused only if its sidecar records the same prompt and model, so editing a prompt or
 switching models never silently reuses old takes. Delete `raw/` to start a scenario over.
 
-Outputs per scenario, in `<out>/nature/<scenario>/` (default `build/`):
+Outputs per scenario, in `<out>/nature/<scenario>/` (`<out>/transit/` for transit scenes; default `build/`):
 
 | File | What |
 |---|---|
@@ -261,9 +262,9 @@ spec and its tracks, each an AAC `.m4a` with a meta `.json`. The format is defin
 downloaded is decided in the app.
 
 ```bash
-ss deploy nature                 # ready builds -> deploy/packs/nature/ (likewise instrument, soul)
+ss deploy nature                 # ready builds -> deploy/packs/nature/ (likewise transit, instrument, soul)
 ss deploy all                    # every generator
-ss pack import-app               # merge the audio the app bundles today into the nature and instrument packs
+ss deploy nature --derive-flat   # add a flat (swell_hz 0) track to the loops that have none (also transit)
 ss pack validate                 # every pack: files, hashes, type specs, track meta
 ss pack show deploy/packs/nature # values and track counts
 ```
@@ -429,7 +430,7 @@ src/resonance_utils/
 │   ├── layout.py     # sources/<type>/, build/<type>/, deploy/packs/<type>/
 │   └── deploy.py     # timestamps, file hashes
 ├── pack/             # app packs: profile.py (encode, TrackProfile), catalog.py (the app's types),
-│                     # writer.py (write, merge, validate, index), import_app.py, cli.py (ss pack)
+│                     # writer.py (write, merge, validate, index), cli.py (ss pack)
 ├── nature/           # gen.py, deploy.py, bed.py, swell.py, tone.py, scenarios.py, freesound_refs.py
 ├── instrument/       # config.py (params, bed_id), type.py, deploy.py, config/*.yaml; pipeline per the plan
 ├── soul/             # plan.py, fingerprint.py, seeds.py, vary.py, pack.py (deploy), type.py

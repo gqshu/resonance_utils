@@ -1,8 +1,5 @@
 """ss pack: the packs the app loads, one per soundscape type, in deploy/packs/<type>/.
 
-    ss pack import-app [--assets DIR] [--packs deploy/packs]
-                                         merge the audio the app bundles today into the nature and
-                                         instrument packs (a one-time import)
     ss pack validate [DIR...]            check files, hashes, type specs and track meta (default: every pack)
     ss pack show DIR                     types, values and track counts
 
@@ -16,7 +13,6 @@ import os
 import sys
 from collections import Counter
 
-DEFAULT_ASSETS = "../resonance/app/src/main/assets"
 DEFAULT_PACKS = "deploy/packs"
 
 
@@ -25,15 +21,6 @@ def main(argv):
         print(__doc__)
         return 0
     cmd, rest = argv[0], argv[1:]
-    if cmd == "import-app":
-        ap = argparse.ArgumentParser(prog="ss pack import-app")
-        ap.add_argument("--assets", default=DEFAULT_ASSETS, help="the app's assets folder")
-        ap.add_argument("--packs", default=DEFAULT_PACKS)
-        a = ap.parse_args(rest)
-        from .import_app import build
-        from .writer import validate
-        build(a.assets, a.packs)
-        return max(_report(os.path.join(a.packs, t), validate(os.path.join(a.packs, t))) for t in ("nature", "instrument"))
     if cmd == "validate":
         from .writer import validate
         rc = 0

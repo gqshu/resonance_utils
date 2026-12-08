@@ -9,7 +9,7 @@ types (nature, instrument, soul) and deploys them into that type's pack.
     ss gen soul --from-seed ID --key C   build into build/soul/vary/<id>/
     ss deploy nature                     ready builds -> deploy/packs/nature/ (the type's pack)
     ss deploy all                        every generator; deploy/packs/index.json lists the packs
-    ss pack import-app | validate | show the packs (ss pack -h)
+    ss pack validate | show      the packs (ss pack -h)
 """
 
 import argparse

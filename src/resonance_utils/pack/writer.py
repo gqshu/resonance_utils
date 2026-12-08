@@ -73,12 +73,20 @@ class PackWriter:
             shutil.rmtree(self.out)                       # a failed build leaves nothing behind
         return False
 
-    def add_type(self, spec):
+    def add_type(self, spec, log=print):
+        """Add or replace a type spec. Tracks kept from the previous version that the new spec no
+        longer allows (a value dropped from a dimension) are removed, and listed. Returns their ids."""
         problems = check_type(spec)
         if problems:
             raise SystemExit(f"type {spec.get('id')}: " + "; ".join(problems))
         self.types[spec["id"]] = spec
         _write_json(os.path.join(self.out, "types", spec["id"] + ".json"), spec)
+        dropped = sorted(t for t in self.carried if self.tracks[t]["type"] == spec["id"] and check_track(self.tracks[t], spec))
+        for t in dropped:
+            self.remove(t)
+        if dropped:
+            log(f"  DROP   {len(dropped)} track(s) the new {spec['id']} spec no longer allows: " + ", ".join(dropped))
+        return dropped
 
     def add_track(self, type_id, track_id, src, *, variation, instance, loop=False, encode=None,
                   profile=None, carriers_hz=None, troughs_s=None, beat_grid=None, license, extra=None):

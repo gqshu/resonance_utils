@@ -1,0 +1,39 @@
+{
+ "id": "nature.ocean_distant.v1.flat",
+ "type": "nature",
+ "instance": "ocean_distant.v1",
+ "variation": {
+  "scene": "ocean_distant",
+  "swell_hz": 0
+ },
+ "audio": "nature.ocean_distant.v1.flat.m4a",
+ "duration_frames": 4410000,
+ "loudness": {
+  "body_db": -27.03,
+  "body_dba": -30.56
+ },
+ "span": {
+  "start_frame": 0,
+  "end_frame": 4410000
+ },
+ "loop": true,
+ "carriers_hz": [
+  110.0,
+  220.0,
+  440.0
+ ],
+ "beat_grid": null,
+ "license": {
+  "source": "derived flat from nature.ocean_distant.v1.0p25Hz (bed.condition)",
+  "shippable": true
+ },
+ "derived": {
+  "source": "nature.ocean_distant.v1.0p25Hz",
+  "method": "bed.condition",
+  "screen": {
+   "swell_excess_db": 0.04,
+   "brightness_swell_excess_db": 0.39,
+   "transients_excess_per_min": 0.0
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "id": "nature.river.v2.flat",
+ "type": "nature",
+ "instance": "river.v2",
+ "variation": {
+  "scene": "river",
+  "swell_hz": 0
+ },
+ "audio": "nature.river.v2.flat.m4a",
+ "duration_frames": 4410000,
+ "loudness": {
+  "body_db": -27.54,
+  "body_dba": -36.97
+ },
+ "span": {
+  "start_frame": 0,
+  "end_frame": 4410000
+ },
+ "loop": true,
+ "carriers_hz": [
+  110.0,
+  220.0,
+  440.0
+ ],
+ "beat_grid": null,
+ "license": {
+  "source": "derived flat from nature.river.v2.0p1Hz (bed.condition)",
+  "shippable": true
+ },
+ "derived": {
+  "source": "nature.river.v2.0p1Hz",
+  "method": "bed.condition",
+  "screen": {
+   "swell_excess_db": -0.23,
+   "brightness_swell_excess_db": -0.19,
+   "transients_excess_per_min": 4.6
+  }
+ }
+}

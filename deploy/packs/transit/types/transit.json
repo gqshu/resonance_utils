@@ -1,0 +1,59 @@
+{
+ "id": "transit",
+ "revision": 1,
+ "label": {
+  "en": "Transit",
+  "zh": "旅途"
+ },
+ "layer": "bed",
+ "dimensions": [
+  {
+   "id": "scene",
+   "bound_by": "user",
+   "values": [
+    {
+     "id": "train_smooth",
+     "label": {
+      "en": "Night Train",
+      "zh": "夜行列车"
+     }
+    },
+    {
+     "id": "airplane",
+     "label": {
+      "en": "Night Flight",
+      "zh": "云上夜航"
+     }
+    },
+    {
+     "id": "car_night",
+     "label": {
+      "en": "Night Drive",
+      "zh": "深夜车程"
+     }
+    }
+   ]
+  },
+  {
+   "id": "swell_hz",
+   "bound_by": "driver",
+   "match": "nearest",
+   "values": [
+    {
+     "id": 0,
+     "label": {
+      "en": "No swell",
+      "zh": "无起伏"
+     }
+    },
+    0.1,
+    0.2,
+    0.25
+   ]
+  }
+ ],
+ "playback": {
+  "loop": true,
+  "crossfade_ms": 8000
+ }
+}

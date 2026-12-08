@@ -58,12 +58,17 @@ def _digest(root, skip_dirs=("raw",)):
         elif name.endswith((".json",)):
             with open(p) as fh:
                 out[name] = hashlib.sha256(json.dumps(json.load(fh), sort_keys=True).encode()).hexdigest()
-        elif name.endswith(".m4a"):                    # compare the decoded audio, not the container
+        elif name.endswith(".m4a"):
+            # The decoded audio's length and level, not its hash: the same WAV through afconvert's AAC
+            # encoder has come out a few LSBs different from one deploy to the next (Dec 2026).
             import tempfile
+
+            import numpy as np
 
             from resonance_utils.pack.profile import decode
             with tempfile.TemporaryDirectory() as tmp:
-                out[name] = hashlib.sha256(decode(p, tmp).tobytes()).hexdigest()
+                x = decode(p, tmp).astype(np.float64) / 32768.0
+            out[name] = f"{x.shape[0]}x{x.shape[1]} {20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-12):.2f} dB"
         else:
             out[name] = _sha(p)
     return out
