@@ -1,0 +1,2533 @@
+{
+ "schema": 1,
+ "type": "universe",
+ "candidates": [
+  {
+   "type": "universe",
+   "kind": "prompt",
+   "name": "bnb universe",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": "A dense, continuous wall of sustained synthesizer pads, soft choir-like formant tones and bowed glassy textures, like the score of a space documentary. Always sounding, slowly morphing: tones gliding up and down, one layer blooming as another recedes, so it is never the same for long. Vast and unhurried, but never still and never uniform. Warm, full mid-range body with airy shimmer above and gentle depth below; wide stereo, vast and weightless. A sound, not music: no beat, no drums, no melody, no voices.",
+   "prompt_history": [
+    {
+     "at": "2026-12-13T18:18:30",
+     "by": "claude",
+     "prompt": "Deep space ambience, like a spacecraft's plasma-wave recording - a vast low resonant hum with slow sweeping tones rising and falling through it, distant shimmer passing by, and deep sub-bass swells arriving and receding. It travels: always moving somewhere across minutes - tones sweeping slowly up and down in pitch, layers drifting in and then away, one distinct passage giving way to the next so it is never the same for long. Vast and unhurried, but never still and never uniform. Immense, dark and open, with a real sense of enormous empty space and depth. Wide stereo, deep sub-bass, weightless and unhurried. A sound, not music: no beat, no drums, no chord progression, no voices."
+    }
+   ],
+   "file": null,
+   "preview_url": null,
+   "source": {
+    "name": "bnb",
+    "ref": "universe",
+    "url": null,
+    "author": null
+   },
+   "license": {
+    "name": "original prompt",
+    "url": null,
+    "shippable": true
+   },
+   "provenance": {
+    "note": "bnb natural_sounds.universe; prompt wording tuned on Stable Audio 3 renders in bnb"
+   },
+   "tracks": [],
+   "created": "2026-12-13T14:03:09",
+   "id": "universe.bnb.universe",
+   "status": "new",
+   "samples": [
+    {
+     "file": "samples/bnb_universe_a297cb91_s1.m4a",
+     "seed": 1,
+     "prompt_hash": "a297cb91",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:04:50"
+    },
+    {
+     "file": "samples/bnb_universe_a297cb91_s2.m4a",
+     "seed": 2,
+     "prompt_hash": "a297cb91",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:04:52"
+    },
+    {
+     "file": "samples/bnb_universe_a297cb91_s3.m4a",
+     "seed": 3,
+     "prompt_hash": "a297cb91",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:04:54"
+    },
+    {
+     "file": "samples/bnb_universe_f2e3d968_s1.m4a",
+     "seed": 1,
+     "prompt_hash": "f2e3d968",
+     "model": "sa3-medium/steps8/cfg3",
+     "seconds": 30.0,
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 16.6,
+      "low_share": 0.21
+     },
+     "at": "2026-12-13T18:18:33"
+    },
+    {
+     "file": "samples/bnb_universe_f2e3d968_s2.m4a",
+     "seed": 2,
+     "prompt_hash": "f2e3d968",
+     "model": "sa3-medium/steps8/cfg3",
+     "seconds": 30.0,
+     "metrics": {
+      "quiet_s": 1,
+      "range_db": 21.4,
+      "low_share": 0.33
+     },
+     "at": "2026-12-13T18:18:35"
+    },
+    {
+     "file": "samples/bnb_universe_f2e3d968_s3.m4a",
+     "seed": 3,
+     "prompt_hash": "f2e3d968",
+     "model": "sa3-medium/steps8/cfg3",
+     "seconds": 30.0,
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 6.3,
+      "low_share": 0.25
+     },
+     "at": "2026-12-13T18:18:38"
+    }
+   ]
+  },
+  {
+   "type": "universe",
+   "kind": "prompt",
+   "name": "popular: space ambient",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": "A dense, continuous wall of sustained synthesizer pads, soft choir-like formant tones and bowed glassy textures, like the score of a space documentary. Always sounding, slowly morphing: tones gliding up and down, one layer blooming as another recedes, so it is never the same for long. Vast and unhurried, but never still and never uniform. Warm, full mid-range body with airy shimmer above and gentle depth below; wide stereo, vast and weightless. A sound, not music: no beat, no drums, no melody, no voices.",
+   "prompt_history": [
+    {
+     "at": "2026-12-13T18:18:30",
+     "by": "claude",
+     "prompt": "Deep space ambience, like a spacecraft's plasma-wave recording - a vast low resonant hum with slow sweeping tones rising and falling through it, distant shimmer passing by, and deep sub-bass swells arriving and receding. It travels: always moving somewhere across minutes - tones sweeping slowly up and down in pitch, layers drifting in and then away, one distinct passage giving way to the next so it is never the same for long. Vast and unhurried, but never still and never uniform. Immense, dark and open, with a real sense of enormous empty space and depth. Wide stereo, deep sub-bass, weightless and unhurried. A sound, not music: no beat, no drums, no chord progression, no voices."
+    }
+   ],
+   "file": null,
+   "preview_url": null,
+   "source": {
+    "name": "deezer+musicbrainz",
+    "ref": "space ambient",
+    "url": "https://www.deezer.com/search/space%20ambient",
+    "author": null
+   },
+   "license": {
+    "name": "metadata only",
+    "url": null,
+    "shippable": true
+   },
+   "provenance": {
+    "query": "space ambient",
+    "n_tracks": 15,
+    "tags": [],
+    "bpm_median": 79.97,
+    "note": "drawn from the metadata of popular tracks; no audio was fetched"
+   },
+   "tracks": [
+    {
+     "title": "Nostalgic Synthwave (Sleep Music)",
+     "artist": "Silent Rhythm",
+     "rank": 111058,
+     "bpm": null,
+     "duration_s": 1800,
+     "url": "https://www.deezer.com/track/1861754487",
+     "tags": []
+    },
+    {
+     "title": "Antares",
+     "artist": "Applefish",
+     "rank": 100470,
+     "bpm": null,
+     "duration_s": 299,
+     "url": "https://www.deezer.com/track/3899049731",
+     "tags": [
+      "ambient"
+     ]
+    },
+    {
+     "title": "Space Ambient",
+     "artist": "Meditation & Relaxation Lab",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 226,
+     "url": "https://www.deezer.com/track/4468364222",
+     "tags": []
+    },
+    {
+     "title": "Microcosm",
+     "artist": "T.red",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 245,
+     "url": "https://www.deezer.com/track/4112575941",
+     "tags": []
+    },
+    {
+     "title": "Flying (Sleep Music)",
+     "artist": "Silent Rhythm",
+     "rank": 94095,
+     "bpm": null,
+     "duration_s": 1799,
+     "url": "https://www.deezer.com/track/1861754467",
+     "tags": []
+    },
+    {
+     "title": "Healing (Sleep Music)",
+     "artist": "Silent Rhythm",
+     "rank": 86127,
+     "bpm": null,
+     "duration_s": 1800,
+     "url": "https://www.deezer.com/track/1861754497",
+     "tags": []
+    },
+    {
+     "title": "New Horizons",
+     "artist": "Michele Nobler",
+     "rank": 56250,
+     "bpm": null,
+     "duration_s": 275,
+     "url": "https://www.deezer.com/track/3899049671",
+     "tags": []
+    },
+    {
+     "title": "Space Ambience",
+     "artist": "Alexander Nakarada",
+     "rank": 42137,
+     "bpm": null,
+     "duration_s": 275,
+     "url": "https://www.deezer.com/track/2602304872",
+     "tags": []
+    },
+    {
+     "title": "Space Ambient Music",
+     "artist": "Space Radiance",
+     "rank": 39528,
+     "bpm": null,
+     "duration_s": 130,
+     "url": "https://www.deezer.com/track/710817492",
+     "tags": []
+    },
+    {
+     "title": "Space Ambient",
+     "artist": "Music to Relax in Free Time",
+     "rank": 31466,
+     "bpm": null,
+     "duration_s": 235,
+     "url": "https://www.deezer.com/track/1382090842",
+     "tags": []
+    },
+    {
+     "title": "Space Ambient Music",
+     "artist": "Modern Electronic Orchestra Project",
+     "rank": 27062,
+     "bpm": null,
+     "duration_s": 394,
+     "url": "https://www.deezer.com/track/949316212",
+     "tags": []
+    },
+    {
+     "title": "Space Ambient",
+     "artist": "Buddha Virtue",
+     "rank": 26431,
+     "bpm": 79.97,
+     "duration_s": 237,
+     "url": "https://www.deezer.com/track/369010711",
+     "tags": []
+    },
+    {
+     "title": "Flying (Without Piano)",
+     "artist": "Silent Rhythm",
+     "rank": 22751,
+     "bpm": null,
+     "duration_s": 1799,
+     "url": "https://www.deezer.com/track/1861754477",
+     "tags": []
+    },
+    {
+     "title": "Space Ambient",
+     "artist": "Sonidos de Armonía",
+     "rank": 22034,
+     "bpm": null,
+     "duration_s": 2784,
+     "url": "https://www.deezer.com/track/2474295311",
+     "tags": []
+    },
+    {
+     "title": "Space Ambient",
+     "artist": "The Icony",
+     "rank": 15298,
+     "bpm": null,
+     "duration_s": 220,
+     "url": "https://www.deezer.com/track/3560778521",
+     "tags": []
+    }
+   ],
+   "created": "2026-12-13T14:03:30",
+   "id": "universe.deezer.space-ambient",
+   "status": "rejected",
+   "samples": [
+    {
+     "file": "samples/deezer_space-ambient_a297cb91_s1.m4a",
+     "seed": 1,
+     "prompt_hash": "a297cb91",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:04:56"
+    },
+    {
+     "file": "samples/deezer_space-ambient_a297cb91_s2.m4a",
+     "seed": 2,
+     "prompt_hash": "a297cb91",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:04:58"
+    },
+    {
+     "file": "samples/deezer_space-ambient_a297cb91_s3.m4a",
+     "seed": 3,
+     "prompt_hash": "a297cb91",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:05:00"
+    }
+   ]
+  },
+  {
+   "type": "universe",
+   "kind": "prompt",
+   "name": "popular: cosmic ambient",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": "A dense, continuous wall of sustained synthesizer pads, soft choir-like formant tones and bowed glassy textures, like the score of a space documentary. Always sounding, slowly morphing: tones gliding up and down, one layer blooming as another recedes, so it is never the same for long. Vast and unhurried, but never still and never uniform. Warm, full mid-range body with airy shimmer above and gentle depth below; wide stereo, vast and weightless. A sound, not music: no beat, no drums, no melody, no voices.",
+   "prompt_history": [
+    {
+     "at": "2026-12-13T18:18:30",
+     "by": "claude",
+     "prompt": "Deep space ambience, like a spacecraft's plasma-wave recording - a vast low resonant hum with slow sweeping tones rising and falling through it, distant shimmer passing by, and deep sub-bass swells arriving and receding. It travels: always moving somewhere across minutes - tones sweeping slowly up and down in pitch, layers drifting in and then away, one distinct passage giving way to the next so it is never the same for long. Vast and unhurried, but never still and never uniform. Immense, dark and open, with a real sense of enormous empty space and depth. Wide stereo, deep sub-bass, weightless and unhurried. A sound, not music: no beat, no drums, no chord progression, no voices."
+    }
+   ],
+   "file": null,
+   "preview_url": null,
+   "source": {
+    "name": "deezer+musicbrainz",
+    "ref": "cosmic ambient",
+    "url": "https://www.deezer.com/search/cosmic%20ambient",
+    "author": null
+   },
+   "license": {
+    "name": "metadata only",
+    "url": null,
+    "shippable": true
+   },
+   "provenance": {
+    "query": "cosmic ambient",
+    "n_tracks": 15,
+    "tags": [],
+    "bpm_median": 132.94,
+    "note": "drawn from the metadata of popular tracks; no audio was fetched"
+   },
+   "tracks": [
+    {
+     "title": "Infinite Whispers",
+     "artist": "VOLTARZ",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 204,
+     "url": "https://www.deezer.com/track/3593375422",
+     "tags": []
+    },
+    {
+     "title": "Whispers of the Stars",
+     "artist": "VOLTARZ",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 307,
+     "url": "https://www.deezer.com/track/3593375432",
+     "tags": []
+    },
+    {
+     "title": "Cosmic ambient (Remix)",
+     "artist": "VOLTARZ",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 210,
+     "url": "https://www.deezer.com/track/3593375442",
+     "tags": []
+    },
+    {
+     "title": "Cosmic Ambient",
+     "artist": "Bahy Elaraby",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 479,
+     "url": "https://www.deezer.com/track/4147505332",
+     "tags": []
+    },
+    {
+     "title": "Cosmic Ambient (432hz, 528hz)",
+     "artist": "Deep Sleep Music D.P",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 298,
+     "url": "https://www.deezer.com/track/4221385682",
+     "tags": []
+    },
+    {
+     "title": "The Cosmic Ambient",
+     "artist": "Mother Nature Earth Mind",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 219,
+     "url": "https://www.deezer.com/track/936499742",
+     "tags": []
+    },
+    {
+     "title": "Beneath a Quiet Sky",
+     "artist": "ELISEYA AURA",
+     "rank": 37379,
+     "bpm": null,
+     "duration_s": 209,
+     "url": "https://www.deezer.com/track/4441300881",
+     "tags": []
+    },
+    {
+     "title": "Nothing to Chase",
+     "artist": "ELISEYA AURA",
+     "rank": 33196,
+     "bpm": null,
+     "duration_s": 231,
+     "url": "https://www.deezer.com/track/4441300891",
+     "tags": []
+    },
+    {
+     "title": "Voice from Inside (Chill-Out Version)",
+     "artist": "Alex Frolov",
+     "rank": 31668,
+     "bpm": 132.94,
+     "duration_s": 272,
+     "url": "https://www.deezer.com/track/378467521",
+     "tags": []
+    },
+    {
+     "title": "Cosmic Ambient",
+     "artist": "Romain Bellecourtois",
+     "rank": 27159,
+     "bpm": null,
+     "duration_s": 224,
+     "url": "https://www.deezer.com/track/400158532",
+     "tags": []
+    },
+    {
+     "title": "In Rhythm with Life",
+     "artist": "ELISEYA AURA",
+     "rank": 27132,
+     "bpm": null,
+     "duration_s": 148,
+     "url": "https://www.deezer.com/track/4441300851",
+     "tags": []
+    },
+    {
+     "title": "Cosmic Ambient",
+     "artist": "Library Of The Human Soul",
+     "rank": 25180,
+     "bpm": null,
+     "duration_s": 110,
+     "url": "https://www.deezer.com/track/134623919",
+     "tags": []
+    },
+    {
+     "title": "Cosmic Ambient",
+     "artist": "Mykola Kocherga",
+     "rank": 21453,
+     "bpm": null,
+     "duration_s": 238,
+     "url": "https://www.deezer.com/track/2615757822",
+     "tags": []
+    },
+    {
+     "title": "Cosmic Ambient",
+     "artist": "Bransboynd",
+     "rank": 7898,
+     "bpm": null,
+     "duration_s": 129,
+     "url": "https://www.deezer.com/track/3267960171",
+     "tags": []
+    },
+    {
+     "title": "Mind Me Up (Extended Mix)",
+     "artist": "Tildbros",
+     "rank": 2764,
+     "bpm": null,
+     "duration_s": 441,
+     "url": "https://www.deezer.com/track/1848517457",
+     "tags": []
+    }
+   ],
+   "created": "2026-12-13T14:03:47",
+   "id": "universe.deezer.cosmic-ambient",
+   "status": "rejected",
+   "samples": [
+    {
+     "file": "samples/deezer_cosmic-ambient_a297cb91_s1.m4a",
+     "seed": 1,
+     "prompt_hash": "a297cb91",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:05:03"
+    },
+    {
+     "file": "samples/deezer_cosmic-ambient_a297cb91_s2.m4a",
+     "seed": 2,
+     "prompt_hash": "a297cb91",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:05:05"
+    },
+    {
+     "file": "samples/deezer_cosmic-ambient_a297cb91_s3.m4a",
+     "seed": 3,
+     "prompt_hash": "a297cb91",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:05:07"
+    }
+   ]
+  },
+  {
+   "type": "universe",
+   "kind": "prompt",
+   "name": "popular: dark ambient space drone",
+   "target": {
+    "motion": "still"
+   },
+   "prompt": "A dense, continuous drone of sustained synthesizer pads and soft choir-like formant tones, like the hum inside a spacecraft cabin drifting through space, hanging almost motionless, only the slowest breathing changes. Even and unbroken throughout, one continuous texture with nothing stepping forward out of it, no separate events and no layering. Warm, full mid-range body with airy shimmer above and gentle depth below; wide stereo, vast and weightless. A sound, not music: no beat, no drums, no melody, no voices.",
+   "prompt_history": [
+    {
+     "at": "2026-12-13T18:18:30",
+     "by": "claude",
+     "prompt": "Deep space ambience, like a spacecraft's plasma-wave recording - a vast, low, steady resonant hum with a faint high shimmer far in the distance, hanging almost motionless. Even and unbroken throughout, one continuous texture with nothing stepping forward out of it, no separate events and no layering. Immense, dark and open, with a real sense of enormous empty space and depth. Wide stereo, deep sub-bass, weightless and unhurried. A sound, not music: no beat, no drums, no chord progression, no voices."
+    }
+   ],
+   "file": null,
+   "preview_url": null,
+   "source": {
+    "name": "deezer+musicbrainz",
+    "ref": "dark ambient space drone",
+    "url": "https://www.deezer.com/search/dark%20ambient%20space%20drone",
+    "author": null
+   },
+   "license": {
+    "name": "metadata only",
+    "url": null,
+    "shippable": true
+   },
+   "provenance": {
+    "query": "dark ambient space drone",
+    "n_tracks": 15,
+    "tags": [],
+    "bpm_median": null,
+    "note": "drawn from the metadata of popular tracks; no audio was fetched"
+   },
+   "tracks": [
+    {
+     "title": "Magnetic Drone Ambient for Dark Space",
+     "artist": "Magnetar Ledger",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 151,
+     "url": "https://www.deezer.com/track/4447035791",
+     "tags": []
+    },
+    {
+     "title": "Dimensional Fog – Soothing Cosmic Drone for Deep Sleep",
+     "artist": "Echoes of Dystopia",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 240,
+     "url": "https://www.deezer.com/track/3354888731",
+     "tags": []
+    },
+    {
+     "title": "Dark Asteroid Belt",
+     "artist": "Pure Ambient Drone",
+     "rank": 58752,
+     "bpm": null,
+     "duration_s": 244,
+     "url": "https://www.deezer.com/track/2118435627",
+     "tags": []
+    },
+    {
+     "title": "Dark Star",
+     "artist": "Pure Ambient Drone",
+     "rank": 30228,
+     "bpm": null,
+     "duration_s": 370,
+     "url": "https://www.deezer.com/track/2118435647",
+     "tags": []
+    },
+    {
+     "title": "Graviton Field – Deep Bass Ambient for Lucid Dreaming",
+     "artist": "Echoes of Dystopia",
+     "rank": 26683,
+     "bpm": null,
+     "duration_s": 240,
+     "url": "https://www.deezer.com/track/3354888741",
+     "tags": []
+    },
+    {
+     "title": "Spring Garden",
+     "artist": "Vienna Sky",
+     "rank": 22173,
+     "bpm": null,
+     "duration_s": 863,
+     "url": "https://www.deezer.com/track/670910722",
+     "tags": []
+    },
+    {
+     "title": "Crying Stars",
+     "artist": "Lone Wolf in Space",
+     "rank": 21471,
+     "bpm": null,
+     "duration_s": 192,
+     "url": "https://www.deezer.com/track/1502520892",
+     "tags": []
+    },
+    {
+     "title": "Vanity",
+     "artist": "Lone Wolf in Space",
+     "rank": 21164,
+     "bpm": null,
+     "duration_s": 236,
+     "url": "https://www.deezer.com/track/1502520972",
+     "tags": []
+    },
+    {
+     "title": "Space Game Over",
+     "artist": "Dark Ambient Creator",
+     "rank": 15509,
+     "bpm": null,
+     "duration_s": 178,
+     "url": "https://www.deezer.com/track/124567246",
+     "tags": []
+    },
+    {
+     "title": "Dark Drone",
+     "artist": "Norman Lamont",
+     "rank": 15270,
+     "bpm": null,
+     "duration_s": 167,
+     "url": "https://www.deezer.com/track/1051044232",
+     "tags": []
+    },
+    {
+     "title": "Dark Space",
+     "artist": "Pure Ambient Drone",
+     "rank": 11471,
+     "bpm": null,
+     "duration_s": 296,
+     "url": "https://www.deezer.com/track/2118435637",
+     "tags": []
+    },
+    {
+     "title": "Castles in Space",
+     "artist": "Drone to Mars",
+     "rank": 10337,
+     "bpm": null,
+     "duration_s": 382,
+     "url": "https://www.deezer.com/track/821641592",
+     "tags": []
+    },
+    {
+     "title": "Space Travel",
+     "artist": "Dr. Target",
+     "rank": 10328,
+     "bpm": null,
+     "duration_s": 262,
+     "url": "https://www.deezer.com/track/796079942",
+     "tags": []
+    },
+    {
+     "title": "Dark Side",
+     "artist": "Pure Ambient Drone",
+     "rank": 3428,
+     "bpm": null,
+     "duration_s": 409,
+     "url": "https://www.deezer.com/track/2909272721",
+     "tags": []
+    },
+    {
+     "title": "Estuary",
+     "artist": "Lowest Fidelity",
+     "rank": 2225,
+     "bpm": null,
+     "duration_s": 140,
+     "url": "https://www.deezer.com/track/1502521002",
+     "tags": []
+    }
+   ],
+   "created": "2026-12-13T14:04:05",
+   "id": "universe.deezer.dark-ambient-space-drone",
+   "status": "new",
+   "samples": [
+    {
+     "file": "samples/deezer_dark-ambient-space-drone_277aa9a0_s1.m4a",
+     "seed": 1,
+     "prompt_hash": "277aa9a0",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:05:09"
+    },
+    {
+     "file": "samples/deezer_dark-ambient-space-drone_277aa9a0_s2.m4a",
+     "seed": 2,
+     "prompt_hash": "277aa9a0",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:05:11"
+    },
+    {
+     "file": "samples/deezer_dark-ambient-space-drone_277aa9a0_s3.m4a",
+     "seed": 3,
+     "prompt_hash": "277aa9a0",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:05:13"
+    },
+    {
+     "file": "samples/deezer_dark-ambient-space-drone_3aad432c_s1.m4a",
+     "seed": 1,
+     "prompt_hash": "3aad432c",
+     "model": "sa3-medium/steps8/cfg3",
+     "seconds": 30.0,
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 6.9,
+      "low_share": 0.04
+     },
+     "at": "2026-12-13T18:18:40"
+    },
+    {
+     "file": "samples/deezer_dark-ambient-space-drone_3aad432c_s2.m4a",
+     "seed": 2,
+     "prompt_hash": "3aad432c",
+     "model": "sa3-medium/steps8/cfg3",
+     "seconds": 30.0,
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 6.4,
+      "low_share": 0.24
+     },
+     "at": "2026-12-13T18:18:43"
+    },
+    {
+     "file": "samples/deezer_dark-ambient-space-drone_3aad432c_s3.m4a",
+     "seed": 3,
+     "prompt_hash": "3aad432c",
+     "model": "sa3-medium/steps8/cfg3",
+     "seconds": 30.0,
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 10.7,
+      "low_share": 0.13
+     },
+     "at": "2026-12-13T18:18:46"
+    }
+   ]
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "Large_crowd_medium_distance_stereo.wav",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/360/360703_3471835-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "360703",
+    "url": "https://freesound.org/people/eguobyte/sounds/360703/",
+    "author": "eguobyte"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "space ambience",
+    "tags": [
+     "Crowd",
+     "ambience",
+     "auditorium",
+     "crowd",
+     "field-recording",
+     "hall",
+     "indoor",
+     "indoors",
+     "inside",
+     "people",
+     "stereo",
+     "talking",
+     "theatre",
+     "voices"
+    ],
+    "duration_s": 57.1844,
+    "downloads": 38829,
+    "rating": 4.494791666666667,
+    "description": "A clean raw stereo recording of a about a thousand people chatting with each other. Almost no distinct dialogue. Recorded in stereo on an H4n. The microphone was positioned on the side of the crowd, close but not in the crowd. Recorded in a big space with huge ceilings--would be suitable for a theatre, auditorium, rally, sports game, etc., but an experienced editor might be able to make this into "
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:08",
+   "id": "universe.freesound.360703",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "People on a party",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/207/207994_1038806-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "207994",
+    "url": "https://freesound.org/people/unfa/sounds/207994/",
+    "author": "unfa"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "space ambience",
+    "tags": [
+     "ambience",
+     "audience",
+     "chatter",
+     "crowd",
+     "fun",
+     "human",
+     "noise",
+     "party",
+     "people",
+     "speech",
+     "talk",
+     "talking",
+     "voice",
+     "voices"
+    ],
+    "duration_s": 68.848,
+    "downloads": 14157,
+    "rating": 4.73015873015873,
+    "description": "A lot of people chatting in a closed space.\r\nI was lucky to have my recorder out and running."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:08",
+   "id": "universe.freesound.207994",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "Space Ambience.wav",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/174/174450_746632-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "174450",
+    "url": "https://freesound.org/people/Sonicfreak/sounds/174450/",
+    "author": "Sonicfreak"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "space ambience",
+    "tags": [
+     "ambience",
+     "ambient",
+     "galaxy",
+     "out",
+     "ship",
+     "space",
+     "stars",
+     "station",
+     "sun",
+     "world"
+    ],
+    "duration_s": 151.423,
+    "downloads": 11966,
+    "rating": 4.8108108108108105,
+    "description": "Sounds like space ambience/a sci-fi space station. Did this today while messing around in Audacity. This sound was created by blowing into a microphone while slowly changing pitches. Afterwards I slowed down the sound, added the Baseboost filter, and lowered the pitch of the sound. \r\n\r\nFeel free to use this with or without giving credit to me, I really don't care. It literally took me 2 minutes to"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:08",
+   "id": "universe.freesound.174450",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "archi_soundscape_space3.wav",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/38/38969_107780-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "38969",
+    "url": "https://freesound.org/people/ElanHickler/sounds/38969/",
+    "author": "ElanHickler"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "space ambience",
+    "tags": [
+     "ambiance",
+     "ambiant",
+     "ambience",
+     "ambient",
+     "atmosphere",
+     "drone",
+     "evil",
+     "horror",
+     "outer-space",
+     "scary",
+     "soundscape",
+     "space"
+    ],
+    "duration_s": 70.0,
+    "downloads": 9196,
+    "rating": 4.4125874125874125,
+    "description": "Instances of Surge (synth), Rayspace (reverb), and Dronebox (Resonant delay)\n\nSounds good for scary scenes in outer-space."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:08",
+   "id": "universe.freesound.38969",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "spacedrone3.wav",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/20/20705_53896-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "20705",
+    "url": "https://freesound.org/people/Elektrocell/sounds/20705/",
+    "author": "Elektrocell"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "space ambience",
+    "tags": [
+     "ambience",
+     "ambient",
+     "atmosphere",
+     "dark",
+     "deep",
+     "digital",
+     "drone",
+     "electronic",
+     "experimental",
+     "fx",
+     "horror",
+     "noise",
+     "pad",
+     "reverb",
+     "sample",
+     "sound-effect",
+     "space"
+    ],
+    "duration_s": 73.6045,
+    "downloads": 9032,
+    "rating": 4.253472222222222,
+    "description": "a long sound like many little bugs \"working\" in big wind"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:08",
+   "id": "universe.freesound.20705",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "Spaceship Ambience ",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/234/234316_3840537-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "234316",
+    "url": "https://freesound.org/people/nick121087/sounds/234316/",
+    "author": "nick121087"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "space ambience",
+    "tags": [
+     "24",
+     "24bit",
+     "48",
+     "48kHz",
+     "ambiance",
+     "ambience",
+     "bit",
+     "drone",
+     "engine",
+     "fiction",
+     "science",
+     "scifi",
+     "ship",
+     "space",
+     "spaceship",
+     "wav",
+     "wave"
+    ],
+    "duration_s": 42.0,
+    "downloads": 8292,
+    "rating": 4.753623188405797,
+    "description": "The sound of inside of a spaceship. 48kHz 24bit recorded on my Roland R-26 "
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:08",
+   "id": "universe.freesound.234316",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "Room Tone, Sci Fi, Large Hall",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/353/353159_2247456-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "353159",
+    "url": "https://freesound.org/people/Kinoton/sounds/353159/",
+    "author": "Kinoton"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "space ambience",
+    "tags": [
+     "air",
+     "ambience",
+     "atmosphere",
+     "background",
+     "background-sound",
+     "drone",
+     "engine",
+     "general-noise",
+     "lab",
+     "machinery",
+     "room",
+     "roomtone",
+     "sci-fi",
+     "soundscape",
+     "space",
+     "space-ship",
+     "texture",
+     "white-noise"
+    ],
+    "duration_s": 180.019,
+    "downloads": 7170,
+    "rating": 4.728155339805825,
+    "description": "Soft Ventilation, Hollow Rumble, General Drone,\n\nPossible applications: Space Ship, Server Room, Military Lab, Reactor Room"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:08",
+   "id": "universe.freesound.353159",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "Ominous Background",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/402/402439_7758903-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "402439",
+    "url": "https://freesound.org/people/Zat_Dude/sounds/402439/",
+    "author": "Zat_Dude"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "space ambience",
+    "tags": [
+     "Science-fiction",
+     "alien",
+     "ambience",
+     "ambient",
+     "atmosphere",
+     "background",
+     "creepy",
+     "dark",
+     "drone",
+     "film",
+     "horror",
+     "ominous",
+     "outer-space",
+     "phantom",
+     "scary",
+     "sci-fi",
+     "sinister",
+     "soundscape",
+     "spooky",
+     "suspense"
+    ],
+    "duration_s": 55.3564,
+    "downloads": 6533,
+    "rating": 4.648648648648648,
+    "description": "If I made a movie with open space shots, this would be my background.  It is originally a rubbing sound, recorded on a Zoom H2, then filtered and slightly stretched.  It's great as an ominous background sound."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:08",
+   "id": "universe.freesound.402439",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "EARTHQUAKE OR DISTANT SPACE SHUTTLE RUMBLE.WAV",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/203/203281_1256155-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "203281",
+    "url": "https://freesound.org/people/metrostock99/sounds/203281/",
+    "author": "metrostock99"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "deep space",
+    "tags": [
+     "atmospheric",
+     "dark",
+     "deep",
+     "earthquake",
+     "rumble",
+     "shuttle",
+     "space"
+    ],
+    "duration_s": 30.72,
+    "downloads": 10934,
+    "rating": 4.603305785123967,
+    "description": "The rumbling sound of an earthquake or the space shuttle from very far away.  Created on my synths.  Peace.  "
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:09",
+   "id": "universe.freesound.203281",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "gas-stove-space-ship-short.flac",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/34/34736_154509-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "34736",
+    "url": "https://freesound.org/people/DrNI/sounds/34736/",
+    "author": "DrNI"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "deep space",
+    "tags": [
+     "dark",
+     "deep",
+     "drive",
+     "engine",
+     "processed",
+     "rumble",
+     "sci-fi",
+     "ship",
+     "sound-effect",
+     "space",
+     "ufo",
+     "warp"
+    ],
+    "duration_s": 125.0,
+    "downloads": 6764,
+    "rating": 4.632352941176471,
+    "description": "Deep and dark sci-fi background noise that could fit a movie space ship, e.g. in the warp drive chamber. The actual sound source is a gas stove that has been recorded using a Fostex FR2 recorder and a pair of Røde NT5 mics in x/Y positioning. The original 24/88.2 recording has been slowed down 99% using Audacity. Some echo added."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:09",
+   "id": "universe.freesound.34736",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "Drone Sound",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/553/553199_5620304-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "553199",
+    "url": "https://freesound.org/people/NachtmahrTV/sounds/553199/",
+    "author": "NachtmahrTV"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "deep space",
+    "tags": [
+     "Drone",
+     "ambiance",
+     "ambience",
+     "ambient",
+     "atmosphere",
+     "atmospheric",
+     "background-sound",
+     "dark",
+     "deep",
+     "drone",
+     "general-noise",
+     "horror",
+     "sci-fi",
+     "sinister",
+     "soundscape",
+     "space"
+    ],
+    "duration_s": 40.0067,
+    "downloads": 5714,
+    "rating": 4.594594594594595,
+    "description": "down pitched microwave sound with reverb fx chain"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:09",
+   "id": "universe.freesound.553199",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "Wandering",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/455/455855_7038073-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "455855",
+    "url": "https://freesound.org/people/Andrewkn/sounds/455855/",
+    "author": "Andrewkn"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "deep space",
+    "tags": [
+     "ambience",
+     "ambient",
+     "atmosphere",
+     "atmospheric",
+     "calm",
+     "chill",
+     "deep",
+     "drone",
+     "electronic",
+     "emotional",
+     "experimental",
+     "meditation",
+     "music",
+     "pad",
+     "piano",
+     "relax",
+     "soundscape",
+     "space"
+    ],
+    "duration_s": 289.5,
+    "downloads": 5653,
+    "rating": 4.828125,
+    "description": "Calm...\n\nMusic &amp; Project Files: <a href=\"https://boosty.to/onlyambientmusic/\" rel=\"nofollow\">DOWNLOAD</a>\n\nYouTube: <a href=\"https://www.youtube.com/channel/UC7KodjCLGlvfPqMKcn-c8tA\" rel=\"nofollow\">Ambient Music</a>\n\nAlso you can support me: <a href=\"https://boosty.to/onlyambientmusic/donate\" rel=\"nofollow\">SUPPORT</a>\n\nThank you!"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:09",
+   "id": "universe.freesound.455855",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "Rumbles.wav",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/43/43158_235185-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "43158",
+    "url": "https://freesound.org/people/Geography/sounds/43158/",
+    "author": "Geography"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "deep space",
+    "tags": [
+     "audacity",
+     "bass",
+     "dark",
+     "deep",
+     "depths",
+     "harsh",
+     "noise",
+     "processed",
+     "rumble",
+     "space"
+    ],
+    "duration_s": 32.2973,
+    "downloads": 5301,
+    "rating": 4.316666666666666,
+    "description": "Deep spacey rumblings processed through Audacity."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:09",
+   "id": "universe.freesound.43158",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "deep space.aif",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/161/161615_462105-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "161615",
+    "url": "https://freesound.org/people/LogicMoon/sounds/161615/",
+    "author": "LogicMoon"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "deep space",
+    "tags": [
+     "alien",
+     "ambiance",
+     "ambience",
+     "ambient",
+     "atmosphere",
+     "deep",
+     "delay",
+     "drone",
+     "echo",
+     "effect",
+     "efx",
+     "electronic",
+     "experimental",
+     "fx",
+     "horror",
+     "noise",
+     "pad",
+     "processed",
+     "sci-fi",
+     "sfx"
+    ],
+    "duration_s": 291.148,
+    "downloads": 5191,
+    "rating": 4.448979591836735,
+    "description": "Background Noise sound "
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:09",
+   "id": "universe.freesound.161615",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "Cosmic Glow",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/391/391438_7038073-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "391438",
+    "url": "https://freesound.org/people/Andrewkn/sounds/391438/",
+    "author": "Andrewkn"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "cosmic drone",
+    "tags": [
+     "ambient",
+     "atmospheric",
+     "chill",
+     "chillout",
+     "classical",
+     "deep",
+     "downtempo",
+     "drone",
+     "electronic",
+     "emotional",
+     "experimental",
+     "instrumental",
+     "melodic",
+     "music",
+     "piano",
+     "relax",
+     "space"
+    ],
+    "duration_s": 277.714,
+    "downloads": 4422,
+    "rating": 4.723076923076923,
+    "description": "Cosmic Glow track with nice and warm sound. Track features piano. Warm and sad pad. Plugins Sylenth 1, Massive, Zebra 2. BPM 70. Ableton 9, 7 Midi Channels. \n\nMusic &amp; Project Files: <a href=\"https://onlyambientmusic.space/\" rel=\"nofollow\">DOWNLOAD</a>\n\nYouTube: <a href=\"https://www.youtube.com/channel/UC7KodjCLGlvfPqMKcn-c8tA\" rel=\"nofollow\">Ambient Music</a>\n\nAlso you can support me: <a href="
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:09",
+   "id": "universe.freesound.391438",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "0ktober_hyperspace.wav",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/188/188831_3515086-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "188831",
+    "url": "https://freesound.org/people/0ktober/sounds/188831/",
+    "author": "0ktober"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "cosmic drone",
+    "tags": [
+     "0ktober",
+     "ambient",
+     "analog",
+     "atmospheric",
+     "cosmic",
+     "dark",
+     "drone",
+     "fuzz",
+     "hyperspace",
+     "interference",
+     "lofi",
+     "noise",
+     "ship",
+     "space",
+     "static",
+     "station",
+     "telecommunication",
+     "transmitter"
+    ],
+    "duration_s": 95.152,
+    "downloads": 2281,
+    "rating": 4.878048780487805,
+    "description": "Atmospheric \"hyperspace\" vacuum sound effect. Or the interior of your spaceship?"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:09",
+   "id": "universe.freesound.188831",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "Exotic Scene",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/440/440933_7038073-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "440933",
+    "url": "https://freesound.org/people/Andrewkn/sounds/440933/",
+    "author": "Andrewkn"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "cosmic drone",
+    "tags": [
+     "ambient",
+     "atmospheric",
+     "chill",
+     "chillout",
+     "classical",
+     "deep",
+     "downtempo",
+     "drone",
+     "electronic",
+     "emotional",
+     "experimental",
+     "instrumental",
+     "melodic",
+     "music",
+     "piano",
+     "relax",
+     "space"
+    ],
+    "duration_s": 133.846,
+    "downloads": 2036,
+    "rating": 4.814285714285714,
+    "description": "Exotic Scene track with nice and warm sound. Track features piano. Cosmic lead. Space pad. \n\nMusic &amp; Project Files: <a href=\"https://boosty.to/onlyambientmusic/\" rel=\"nofollow\">DOWNLOAD</a>\n\nYouTube: <a href=\"https://www.youtube.com/channel/UC7KodjCLGlvfPqMKcn-c8tA\" rel=\"nofollow\">Ambient Music</a>\n\nAlso you can support me: <a href=\"https://boosty.to/onlyambientmusic/donate\" rel=\"nofollow\">SUP"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:09",
+   "id": "universe.freesound.440933",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "Cosmos & Eternity.wav",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/238/238026_2092908-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "238026",
+    "url": "https://freesound.org/people/reacthor/sounds/238026/",
+    "author": "reacthor"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "cosmic drone",
+    "tags": [
+     "ambient",
+     "cosmic",
+     "drone",
+     "fx",
+     "pad",
+     "sci-fi",
+     "soundscape",
+     "space",
+     "synth",
+     "texture"
+    ],
+    "duration_s": 50.0,
+    "downloads": 903,
+    "rating": 4.5,
+    "description": "a kind of pad or drone, texture... I don't know.... close your eyes and travel through space!\r\n\r\n4 Synthesizers used... subtractive synthesis, fm synthesis, some effects...."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:09",
+   "id": "universe.freesound.238026",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "drone0004.flac",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/172/172370_925943-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "172370",
+    "url": "https://freesound.org/people/Trebblofang/sounds/172370/",
+    "author": "Trebblofang"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "cosmic drone",
+    "tags": [
+     "ambient",
+     "cosmic",
+     "dark",
+     "drone"
+    ],
+    "duration_s": 240.0,
+    "downloads": 840,
+    "rating": 4.733333333333333,
+    "description": "Dark low frequency cosmic drone"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:09",
+   "id": "universe.freesound.172370",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "Cosmic Ray (Ambient).wav",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/700/700896_2346185-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "700896",
+    "url": "https://freesound.org/people/younoise/sounds/700896/",
+    "author": "younoise"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "cosmic drone",
+    "tags": [
+     "ambient",
+     "analog",
+     "atmosphere",
+     "deep",
+     "digital",
+     "dream",
+     "dreamy",
+     "drone",
+     "electronic",
+     "evolving",
+     "experimental",
+     "lead",
+     "mellow",
+     "multi-sample",
+     "multisample",
+     "organ",
+     "pad",
+     "sample",
+     "smooth",
+     "soft"
+    ],
+    "duration_s": 40.7308,
+    "downloads": 644,
+    "rating": 4.8965517241379315,
+    "description": "made with Omnisphere"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:09",
+   "id": "universe.freesound.700896",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "Alesis QS8 Spooky Robot",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/725/725063_5820974-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "725063",
+    "url": "https://freesound.org/people/ChristmasKrumble666/sounds/725063/",
+    "author": "ChristmasKrumble666"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "cosmic drone",
+    "tags": [
+     "432hz",
+     "Chill",
+     "abstract",
+     "ambient",
+     "atmospheric",
+     "candle",
+     "cinematic",
+     "contemplative",
+     "cosmic",
+     "dark",
+     "design",
+     "drone",
+     "effect",
+     "ethereal",
+     "film",
+     "floaty",
+     "fog",
+     "horn",
+     "immersive",
+     "meditative"
+    ],
+    "duration_s": 125.5,
+    "downloads": 462,
+    "rating": 4.888888888888889,
+    "description": "R\n\n~~~~\n\n<a href=\"http://CaptainsCurses.org\" rel=\"nofollow\">CaptainsCurses.org</a> (mobile only)\n\nA new mode of musical production... learn more today!\n\n~~~~\n\necorded off of an Alesis QS8 with Brauner VM1 matched pair. Hope you enjoy. If you use this in a song you don't have to credit me but you do have to smoke back to back cigarettes until you pass out\n\n~~~~~~~~~~~~~~\n\nFear in the face of the ab"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:09",
+   "id": "universe.freesound.725063",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "carmelo pampillonio vlf reel.wav",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/484/484320_7700251-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "484320",
+    "url": "https://freesound.org/people/makenoisemusic/sounds/484320/",
+    "author": "makenoisemusic"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "plasma wave",
+    "tags": [
+     "carmelo-pampillonio",
+     "field",
+     "infrasound",
+     "mgreel",
+     "morphagene",
+     "nature",
+     "rain",
+     "resonance",
+     "very-low-frequency",
+     "vlf",
+     "wind"
+    ],
+    "duration_s": 36.0,
+    "downloads": 918,
+    "rating": 4.545454545454546,
+    "description": "Created by Carmelo Pampillonio for use in the Make Noise Morphagene. \n\nOur planet emits natural electromagnetic radio signals in the extremely-low-frequency and very-low-frequency (ELF/VLF) radio spectrum, which lies between 3Hz - 11kHz. These exceedingly long waves emanate from massive discharges in lightning storms, and from the solar wind lathing the magnetosphere with supercharged plasma parti"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:10",
+   "id": "universe.freesound.484320",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "Drone 001.wav",
+   "target": {
+    "motion": "still"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/219/219056_4056007-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "219056",
+    "url": "https://freesound.org/people/JarredGibb/sounds/219056/",
+    "author": "JarredGibb"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "space drone",
+    "tags": [
+     "ambient",
+     "artificial",
+     "drone",
+     "evolving",
+     "experimental",
+     "multisample",
+     "pad",
+     "soundscape",
+     "space"
+    ],
+    "duration_s": 78.0364,
+    "downloads": 6622,
+    "rating": 4.9361702127659575,
+    "description": "A drone"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:11",
+   "id": "universe.freesound.219056",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "ultimate relaxation",
+   "target": {
+    "motion": "still"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/263/263467_3946286-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "263467",
+    "url": "https://freesound.org/people/PhonZz/sounds/263467/",
+    "author": "PhonZz"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "space drone",
+    "tags": [
+     "ambient",
+     "divine",
+     "dreamy",
+     "drone",
+     "evolving",
+     "pad",
+     "relaxing",
+     "smooth",
+     "soundscape",
+     "space"
+    ],
+    "duration_s": 858.824,
+    "downloads": 6353,
+    "rating": 4.4609375,
+    "description": "This was made on Ableton with Nexus. It's a basic chord progression with a drone note. Gives me a super relaxed feeling when set with the beach or something. It's a looped progression but I made it long enough for you all to do a lot with it.\n\nKey: C\nTempo: 70 bpm\n\nLet me know if it's good, or if you all want more. Should be cool to see what you all do with it; put up a link to share with everyone"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:11",
+   "id": "universe.freesound.263467",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "S40-13 Alien hum or space ship interior.wav",
+   "target": {
+    "motion": "still"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/675/675339_2524442-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "675339",
+    "url": "https://freesound.org/people/craigsmith/sounds/675339/",
+    "author": "craigsmith"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "spaceship interior hum",
+    "tags": [
+     "35mm-Mag",
+     "Optical",
+     "SCIFI",
+     "SPACESHIP",
+     "Vintage"
+    ],
+    "duration_s": 22.7581,
+    "downloads": 74,
+    "rating": 5.0,
+    "description": "Alien hum or space ship interior"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:11",
+   "id": "universe.freesound.675339",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "Spaceship Engine Loop",
+   "target": {
+    "motion": "still"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/883/883844_19512113-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "883844",
+    "url": "https://freesound.org/people/Qvantor/sounds/883844/",
+    "author": "Qvantor"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "spaceship interior hum",
+    "tags": [
+     "cruise",
+     "engine",
+     "engine-loop",
+     "futuristic",
+     "game",
+     "idle",
+     "loop",
+     "loopable",
+     "rumble",
+     "sci-fi",
+     "science-fiction",
+     "scifi",
+     "seamless",
+     "space",
+     "space-ship",
+     "spacecraft",
+     "spaceship",
+     "spaceship-engine",
+     "starship",
+     "thruster"
+    ],
+    "duration_s": 20.0,
+    "downloads": 4,
+    "rating": 0.0,
+    "description": "A spaceship engine cruising, a seamless loop of 20 seconds: a deep detuned growl, a sub, the rumble of its exhaust, the faint whine of its turbine, breathing and throbbing slowly. Its start and stop are in the pack. For sci-fi games, cockpits, ship interiors and flight.\nOpen its preset in Chisper, a free browser synth, play it and tweak it to your needs: <a href=\"https://chisper.qvantor.org/?prese"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:11",
+   "id": "universe.freesound.883844",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "Spaceship Bridge Ambience",
+   "target": {
+    "motion": "still"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/883/883847_19512113-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "883847",
+    "url": "https://freesound.org/people/Qvantor/sounds/883847/",
+    "author": "Qvantor"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "spaceship interior hum",
+    "tags": [
+     "ambience",
+     "ambient",
+     "atmosphere",
+     "background",
+     "beeps",
+     "bridge",
+     "command-deck",
+     "computer",
+     "control-room",
+     "drone",
+     "futuristic",
+     "game",
+     "interior",
+     "loop",
+     "loopable",
+     "sci-fi",
+     "science-fiction",
+     "scifi",
+     "seamless",
+     "space"
+    ],
+    "duration_s": 20.0,
+    "downloads": 3,
+    "rating": 0.0,
+    "description": "The bridge of a starship, a seamless loop of 20 seconds: the low hum of its systems, the air of its vents breathing, the computers chattering in short bleeps now and then, echoing. For sci-fi games, command decks, control rooms and cutscenes.\nOpen its preset in Chisper, a free browser synth, play it and tweak it to your needs: <a href=\"https://chisper.qvantor.org/?preset=94e94960-3995-4033-be67-7d"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:11",
+   "id": "universe.freesound.883847",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "Drone 007.wav",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/219/219937_4056007-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "219937",
+    "url": "https://freesound.org/people/JarredGibb/sounds/219937/",
+    "author": "JarredGibb"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "ambient pad evolving",
+    "tags": [
+     "ambient",
+     "artificial",
+     "digital",
+     "divine",
+     "dream",
+     "dreamy",
+     "drone",
+     "evolving",
+     "experimental",
+     "freaky",
+     "granular",
+     "multisample",
+     "organ",
+     "pad",
+     "reaktor",
+     "smooth",
+     "soundscape",
+     "space",
+     "sweet",
+     "synth"
+    ],
+    "duration_s": 332.165,
+    "downloads": 4501,
+    "rating": 4.488888888888889,
+    "description": "A Drone"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:12",
+   "id": "universe.freesound.219937",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "BRAAMS DRONE",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/535/535481_9015615-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "535481",
+    "url": "https://freesound.org/people/XHALE303/sounds/535481/",
+    "author": "XHALE303"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "ambient pad evolving",
+    "tags": [
+     "ambient",
+     "braams",
+     "cinematic",
+     "drone",
+     "evolving",
+     "multisample",
+     "pad",
+     "soundscape"
+    ],
+    "duration_s": 44.8853,
+    "downloads": 4097,
+    "rating": 4.777777777777778,
+    "description": "A braams drone"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:12",
+   "id": "universe.freesound.535481",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "Drone - 010",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/243/243728_4056007-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "243728",
+    "url": "https://freesound.org/people/JarredGibb/sounds/243728/",
+    "author": "JarredGibb"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "ambient pad evolving",
+    "tags": [
+     "ambient",
+     "artificial",
+     "divine",
+     "dreamy",
+     "drone",
+     "evolving",
+     "experimental",
+     "horror",
+     "multisample",
+     "organ",
+     "pad",
+     "scary",
+     "smooth",
+     "soundscape",
+     "space"
+    ],
+    "duration_s": 104.0,
+    "downloads": 3768,
+    "rating": 4.84375,
+    "description": "A Drone"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:12",
+   "id": "universe.freesound.243728",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "film for a music.wav",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/411/411651_1738784-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "411651",
+    "url": "https://freesound.org/people/evanjones4/sounds/411651/",
+    "author": "evanjones4"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "ambient pad evolving",
+    "tags": [
+     "ambience",
+     "ambient",
+     "atmosphere",
+     "chill",
+     "divine",
+     "dreamy",
+     "drone",
+     "emotional",
+     "epic",
+     "evolving",
+     "film",
+     "filmscore",
+     "fingers",
+     "heavy",
+     "landscape",
+     "minilogue",
+     "oblivion",
+     "pad",
+     "reverb",
+     "sad"
+    ],
+    "duration_s": 426.063,
+    "downloads": 2441,
+    "rating": 4.740259740259741,
+    "description": "made with minilogue and alesis quadraverb and my fingers"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:12",
+   "id": "universe.freesound.411651",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "Cyber Ambient Dreamscape",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/400/400670_2694940-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "400670",
+    "url": "https://freesound.org/people/onderwish/sounds/400670/",
+    "author": "onderwish"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "ambient pad evolving",
+    "tags": [
+     "Dreamscape",
+     "ambient",
+     "artificial",
+     "atmosphere",
+     "cyber",
+     "deep",
+     "digital",
+     "divine",
+     "dream",
+     "dreamy",
+     "drone",
+     "electronic",
+     "evolving",
+     "experimental",
+     "granular",
+     "multisample",
+     "organ",
+     "pad",
+     "reaktor",
+     "smooth"
+    ],
+    "duration_s": 140.448,
+    "downloads": 1780,
+    "rating": 4.864864864864865,
+    "description": "A Short thing i did. Comment for more sounds like this!"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:12",
+   "id": "universe.freesound.400670",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "Journey To The Interweb",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/609/609250_1445263-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "609250",
+    "url": "https://freesound.org/people/Aemyn/sounds/609250/",
+    "author": "Aemyn"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "deep space",
+    "tags": [
+     "ambience",
+     "ambient",
+     "atmosphere",
+     "electronic",
+     "experimental",
+     "extreme",
+     "noise",
+     "processed",
+     "soundscape",
+     "weird"
+    ],
+    "duration_s": 508.004,
+    "downloads": 5936,
+    "rating": 4.3238095238095235,
+    "description": "A big extreme sound design experiment bordering on criminal but only in the artistic sense. This is a huge atmospheric collection of pitched and stretched and looped sound effects to create a sonic environment that might sound interesting to someone for weird sounds.\n\nEnjoy!\n\nThis uses the following CC0 sounds, most of which are from Freesound:\n\n506939__nakhas__magic-spell-small-positive.wav\n57085"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:37",
+   "id": "universe.freesound.609250",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "Blade Runner ambient 02 - deep humming noise, living in a flat in a crowded city",
+   "target": {
+    "motion": "still"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/727/727076_8378872-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "727076",
+    "url": "https://freesound.org/people/Simonus18/sounds/727076/",
+    "author": "Simonus18"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "spaceship interior hum",
+    "tags": [
+     "2019",
+     "2049",
+     "ambience",
+     "ambient",
+     "androids",
+     "apartment",
+     "blade",
+     "bladerunner",
+     "city",
+     "crowded",
+     "deckard",
+     "drone",
+     "dystopia",
+     "fiction",
+     "flat",
+     "future",
+     "futuristic",
+     "interior",
+     "living",
+     "ridleyscott"
+    ],
+    "duration_s": 371.08,
+    "downloads": 136,
+    "rating": 5.0,
+    "description": "Ambience soundscape made with Diamond Voice Changer/Adobe Premiere Pro. Kinda illustrates the vibe of living in a flat in a crowded city set in the universe of Blade Runner and having that deep classy arthouse feeling the movie itself represents. This is a separated track taken from a full/complete version."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:37",
+   "id": "universe.freesound.727076",
+   "status": "new"
+  },
+  {
+   "type": "universe",
+   "kind": "reference",
+   "name": "Ambient Drone 21.07.2018.wav",
+   "target": {
+    "motion": "drifting"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/435/435147_4322723-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "435147",
+    "url": "https://freesound.org/people/kickhat/sounds/435147/",
+    "author": "kickhat"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "ambient pad evolving",
+    "tags": [
+     "Ambient",
+     "Gothic",
+     "ambiance",
+     "ambient",
+     "anxious",
+     "background",
+     "background-sound",
+     "creepy",
+     "disgust",
+     "disgusting",
+     "drone",
+     "dying",
+     "evolving",
+     "experimental",
+     "fear",
+     "haunted",
+     "horror",
+     "level",
+     "light",
+     "loading"
+    ],
+    "duration_s": 116.571,
+    "downloads": 2255,
+    "rating": 4.6521739130434785,
+    "description": "Level sound, drone, ambient. Used: Strings, Drums, Synth.\n\nYou can support me on donationalerts:\n<a href=\"https://www.donationalerts.com/r/kickhat\" rel=\"nofollow\">https://www.donationalerts.com/r/kickhat</a>"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:37",
+   "id": "universe.freesound.435147",
+   "status": "new"
+  }
+ ]
+}

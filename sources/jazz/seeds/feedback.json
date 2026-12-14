@@ -1,0 +1,17 @@
+{
+ "schema": 1,
+ "type": "jazz",
+ "items": {
+  "jazz.deezer.jazz-ballad-piano": {
+   "tags": [],
+   "rating": null,
+   "notes": [
+    {
+     "at": "2026-12-13T18:18:30",
+     "text": "rejected by Claude: same prompt as jazz.bnb.lounge (no tags found for this query)"
+    }
+   ],
+   "updated": "2026-12-13T18:18:30"
+  }
+ }
+}

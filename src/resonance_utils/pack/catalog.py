@@ -81,6 +81,55 @@ TYPES = {
         ],
         "playback": {"loop": False, "crossfade_ms": 12000},
     },
+    # ---- Seeded types (resonance_utils seed/): built by seeding -> generation (Stable Audio 3) ->
+    # variation -> test -> deploy. Their first prompts come from the bnb repo's keywords
+    # (unwind.lounge, unwind.temple, natural_sounds.universe).
+    "jazz": {
+        "id": "jazz",
+        "revision": 1,
+        "label": {"en": "Jazz", "zh": "爵士"},
+        "layer": "music",
+        "dimensions": [
+            # Character from the prompt; tempo by time-stretching a take (variation).
+            {"id": "energy", "bound_by": "stage", "values": [_v("calm"), _v("mellow")]},
+            {"id": "tempo_bpm", "bound_by": "any", "match": "nearest", "values": [60, 70, 80, 90]},
+        ],
+        "playback": {"loop": False, "crossfade_ms": 12000},
+    },
+    "temple": {
+        "id": "temple",
+        "revision": 1,
+        "label": {"en": "Temple", "zh": "禅寺"},
+        "layer": "bed",
+        "dimensions": [
+            # A layered Buddhist temple (distant chanting, 木鱼, bell, courtyard) around one lead
+            # voice, from the prompt; key by pitch-shifting a take (variation), as soul.
+            {"id": "lead", "bound_by": "user", "values": [
+                _v("chant", "Chanting", "诵经"),
+                _v("guzheng", "Guzheng", "古筝"),
+                _v("shakuhachi", "Shakuhachi", "尺八"),
+                _v("bowls", "Singing Bowls", "颂钵"),
+            ]},
+            {"id": "key", "bound_by": "any", "values": [_v(k) for k in ("C", "Db", "D", "Eb", "E", "F", "Gb", "G", "Ab", "A", "Bb", "B")]},
+        ],
+        "playback": {"loop": True, "crossfade_ms": 8000},
+    },
+    "universe": {
+        "id": "universe",
+        "revision": 1,
+        "label": {"en": "Universe", "zh": "宇宙"},
+        "layer": "bed",
+        "dimensions": [
+            # Motion from the prompt; the swell baked in afterwards, as nature, so it can serve
+            # sessions with a swell driver.
+            {"id": "motion", "bound_by": "user", "values": [
+                _v("drifting", "Drifting", "漂流"),
+                _v("still", "Still", "静谧"),
+            ]},
+            SWELL_DIM,
+        ],
+        "playback": {"loop": True, "crossfade_ms": 8000},
+    },
 }
 
 BOUND_BY = {"user", "learner", "driver", "stage", "any"}

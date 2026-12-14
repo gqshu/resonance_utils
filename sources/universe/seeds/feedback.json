@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "type": "universe",
+ "items": {
+  "universe.deezer.space-ambient": {
+   "tags": [],
+   "rating": null,
+   "notes": [
+    {
+     "at": "2026-12-13T18:18:30",
+     "text": "rejected by Claude: same prompt as universe.bnb.universe (no tags found for this query)"
+    }
+   ],
+   "updated": "2026-12-13T18:18:30"
+  },
+  "universe.deezer.cosmic-ambient": {
+   "tags": [],
+   "rating": null,
+   "notes": [
+    {
+     "at": "2026-12-13T18:18:30",
+     "text": "rejected by Claude: same prompt as universe.bnb.universe (no tags found for this query)"
+    }
+   ],
+   "updated": "2026-12-13T18:18:30"
+  }
+ }
+}

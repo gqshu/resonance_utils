@@ -1,0 +1,1607 @@
+{
+ "schema": 1,
+ "type": "soul",
+ "candidates": [
+  {
+   "type": "soul",
+   "kind": "prompt",
+   "name": "soul reference-character",
+   "target": {},
+   "prompt": "Slow, meditative new-age ambient music: soft wordless chanting voices, male and female together, floating over a warm string pad and a soft low drone in a minor pentatonic key, open fifths and suspended chords with no real chord progression, long reverb tails, dark and warm with little brightness. It moves in slow waves over minutes: a sparse opening, a wave where a deep sub-bass and a soft low pulse around 70 BPM enter, a quiet breakdown, a second wave. Full but unhurried: three or four gentle layers sounding together, the voices overlapping and sustaining into one another with no gaps. Calm, settled and easy rather than sleepy - spacious and unhurried, gently absorbing without ever asking for attention, the kind of thing that can sit underneath an hour of rest, meditation or quiet unwinding without ever feeling urgent.",
+   "prompt_history": [],
+   "file": null,
+   "preview_url": null,
+   "source": {
+    "name": "soul",
+    "ref": "reference-character",
+    "url": null,
+    "author": null
+   },
+   "license": {
+    "name": "original prompt",
+    "url": null,
+    "shippable": true
+   },
+   "provenance": {
+    "note": "soul/plan.py: the measured character of the reference track"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:35:44",
+   "id": "soul.soul.reference-character",
+   "status": "new",
+   "samples": [
+    {
+     "file": "samples/soul_reference-character_fe2b3932_s1.m4a",
+     "seed": 1,
+     "prompt_hash": "fe2b3932",
+     "model": "sa3-medium/steps8/cfg3",
+     "seconds": 30.0,
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 6.2,
+      "low_share": 0.53
+     },
+     "at": "2026-12-13T19:37:45"
+    },
+    {
+     "file": "samples/soul_reference-character_fe2b3932_s2.m4a",
+     "seed": 2,
+     "prompt_hash": "fe2b3932",
+     "model": "sa3-medium/steps8/cfg3",
+     "seconds": 30.0,
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 7.5,
+      "low_share": 0.55
+     },
+     "at": "2026-12-13T19:37:47"
+    },
+    {
+     "file": "samples/soul_reference-character_fe2b3932_s3.m4a",
+     "seed": 3,
+     "prompt_hash": "fe2b3932",
+     "model": "sa3-medium/steps8/cfg3",
+     "seconds": 30.0,
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 6.3,
+      "low_share": 0.53
+     },
+     "at": "2026-12-13T19:37:50"
+    }
+   ]
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Tibetan nuns monlam chant prayers bodgaya ཨོཾ་མ་ཎི་པདྨེ་ཧཱུྃ",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/98/98846_45941-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "98846",
+    "url": "https://freesound.org/people/djgriffin/sounds/98846/",
+    "author": "djgriffin"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "meditation chant",
+    "tags": [
+     "bodgaya",
+     "bodhgaya",
+     "buddha",
+     "buddhist",
+     "chanting",
+     "dorjeden",
+     "gaya",
+     "mahabodhi",
+     "mantra",
+     "meditation",
+     "monastery",
+     "monlam",
+     "nuns",
+     "practice",
+     "praying",
+     "singing",
+     "temple",
+     "tibet",
+     "tibetan"
+    ],
+    "duration_s": 330.126,
+    "downloads": 2907,
+    "rating": 4.512195121951219,
+    "description": "dr1 field recording of gelug nuns at monlam pray for world peace festival at the mahabodhi tree in bodhgaya, india.\n\nཨོཾ་མ་ཎི་པདྨེ་ཧཱུྃ"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:04",
+   "id": "soul.freesound.98846",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "ganze gompa monks དཀར་མཛེས",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/98/98845_45941-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "98845",
+    "url": "https://freesound.org/people/djgriffin/sounds/98845/",
+    "author": "djgriffin"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "meditation chant",
+    "tags": [
+     "Garze",
+     "buddhist",
+     "chanting",
+     "ganze",
+     "monastery",
+     "monks",
+     "practice",
+     "praying",
+     "temple",
+     "tibet",
+     "tibetan"
+    ],
+    "duration_s": 331.891,
+    "downloads": 2730,
+    "rating": 4.617647058823529,
+    "description": "dr1 field recording inside Ganze Gompa, Tibet, of the monks morning meditation prayer ritual.\n\nདཀར་མཛེས"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:04",
+   "id": "soul.freesound.98845",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Buddhist Monk Chant / prayer, China",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/383/383167_3902754-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "383167",
+    "url": "https://freesound.org/people/mycompasstv/sounds/383167/",
+    "author": "mycompasstv"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "meditation chant",
+    "tags": [
+     "Asia",
+     "Buddha",
+     "Buddhism",
+     "Buddhist",
+     "China",
+     "Shaolin",
+     "Temple",
+     "chant",
+     "chanting",
+     "fu",
+     "kung",
+     "meditation",
+     "monastery",
+     "monk",
+     "monks",
+     "prayer",
+     "religious",
+     "vocal"
+    ],
+    "duration_s": 173.676,
+    "downloads": 1290,
+    "rating": 4.730769230769231,
+    "description": "On a rainy morning I recorded this chant at the South Shaolin Temple in Fuzhou, China. Recorded on March 23, 2016.\n\nPlease consider subscribing to my youtube channel: <a href=\"https://www.youtube.com/user/mycompasstv\" rel=\"nofollow\">https://www.youtube.com/user/mycompasstv</a>\n\n► Was this sound useful? How about a coffee. <a href=\"https://www.paypal.me/mycompasstv\" rel=\"nofollow\">https://www.paypa"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:04",
+   "id": "soul.freesound.383167",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "sfx_monk_pray.wav",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/378/378046_2341984-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "378046",
+    "url": "https://freesound.org/people/bajko/sounds/378046/",
+    "author": "bajko"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "meditation chant",
+    "tags": [
+     "Buddha",
+     "Buddhism",
+     "Thai",
+     "chant",
+     "mantra",
+     "meditate",
+     "meditation",
+     "monastery",
+     "monk",
+     "monks",
+     "pray",
+     "prayer",
+     "religious"
+    ],
+    "duration_s": 141.08,
+    "downloads": 1160,
+    "rating": 4.642857142857143,
+    "description": "Monk pray in Thailand. Recorded by Olympus LS-11."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:04",
+   "id": "soul.freesound.378046",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Kargyraa Throat Chant/Singing (Lower Register Vocal Folds)",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/732/732443_3699553-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "732443",
+    "url": "https://freesound.org/people/Hjaarlmarch/sounds/732443/",
+    "author": "Hjaarlmarch"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "meditation chant",
+    "tags": [
+     "Chords",
+     "False",
+     "Guttural",
+     "Kargyraa",
+     "Meditation",
+     "Singing",
+     "Throat",
+     "Tibetan",
+     "Tribal"
+    ],
+    "duration_s": 23.0,
+    "downloads": 776,
+    "rating": 4.805555555555555,
+    "description": "It's been over 10 years since my last upload. \n\nThis is a lower register Kargyraa sample done by isolating the false chords by themselves and not using any true cord oscillation.\n\nIt is not a straight note and falls into the chromatic region, however more solid note singing will be done in the near future.\n\nNo pitch effect magic was used for this. My voice has deepend naturally, and also through p"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:04",
+   "id": "soul.freesound.732443",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Ohm of Creation.wav",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/565/565834_2019171-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "565834",
+    "url": "https://freesound.org/people/BaDoink/sounds/565834/",
+    "author": "BaDoink"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "meditation chant",
+    "tags": [
+     "alpha",
+     "beginning",
+     "buddhism",
+     "chant",
+     "creation",
+     "cymatics",
+     "egg",
+     "guttural",
+     "mantra",
+     "meditation",
+     "ohm",
+     "om",
+     "sound",
+     "spiritual",
+     "tibetan",
+     "universe",
+     "wave"
+    ],
+    "duration_s": 86.367,
+    "downloads": 700,
+    "rating": 4.814814814814815,
+    "description": "The Om Mantra, also sometimes spelled Ohm or Aum is considered the sound that created the universe in Hindu and Buddhist mythologies."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:04",
+   "id": "soul.freesound.565834",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Ecclesiastical organ chant choral1",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/747/747807_10983022-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "747807",
+    "url": "https://freesound.org/people/Jim-Bretherick/sounds/747807/",
+    "author": "Jim-Bretherick"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "meditation chant",
+    "tags": [
+     "Church",
+     "ambience",
+     "ambient",
+     "atmosphere",
+     "chant",
+     "choir",
+     "choral",
+     "dark",
+     "ecclesiastical",
+     "electronic",
+     "makenoise",
+     "meditation",
+     "mimeophon",
+     "morphagene",
+     "music",
+     "organ",
+     "pipes",
+     "soundscape"
+    ],
+    "duration_s": 148.457,
+    "downloads": 331,
+    "rating": 4.666666666666667,
+    "description": "Church-like vocal harmonies produced by an organ. Meditation, contemplative. Rendered @48kHz 32 Bit in Reaper with markers for all you Morphagene fans out there. Synth back and ejoy the chant!"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:04",
+   "id": "soul.freesound.747807",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Ambient F Sharp Minor Ethereal Choir Pad 1",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/808/808032_11532701-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "808032",
+    "url": "https://freesound.org/people/deadrobotmusic/sounds/808032/",
+    "author": "deadrobotmusic"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "ambient choir pad",
+    "tags": [
+     "ambiance",
+     "ambient",
+     "atmosphere",
+     "cc0",
+     "dead",
+     "drone",
+     "ethereal",
+     "heavenly",
+     "melodic",
+     "pad",
+     "paulstretch",
+     "robot",
+     "soundscape",
+     "texture"
+    ],
+    "duration_s": 218.384,
+    "downloads": 1730,
+    "rating": 4.762711864406779,
+    "description": "Ambient F Sharp Minor Ethereal Choir Pad 1 // a super blurry ambient ethereal layered choir paulstretched soundscape, super peaceful and magical and soothing and emotional"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:06",
+   "id": "soul.freesound.808032",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Luminis",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/722/722399_13973196-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "722399",
+    "url": "https://freesound.org/people/Vrymaa/sounds/722399/",
+    "author": "Vrymaa"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "ambient choir pad",
+    "tags": [
+     "ambience",
+     "ambient",
+     "atmosphere",
+     "background",
+     "chillwave",
+     "choir",
+     "clean",
+     "dawn",
+     "dreamy",
+     "evolving",
+     "holy",
+     "loop",
+     "luminous",
+     "luscious",
+     "meditative",
+     "melodic",
+     "melody",
+     "music",
+     "mystical",
+     "pad"
+    ],
+    "duration_s": 55.2085,
+    "downloads": 1129,
+    "rating": 4.777777777777778,
+    "description": "Mystical music with reverb, background with luminous choir and synth glow. Soothing chillwave melody with a little bit of melancholy. Comforting safe atmosphere, perfect to use for holy sacred experiences, dawn and daybreak evocation, halos and recovering strengh in video games or mystical podcasts."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:06",
+   "id": "soul.freesound.722399",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "AMB_Meditation Choir.wav",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/360/360352_726853-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "360352",
+    "url": "https://freesound.org/people/zazz.sound.design/sounds/360352/",
+    "author": "zazz.sound.design"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "ambient choir pad",
+    "tags": [
+     "ambient",
+     "artificial",
+     "dreamy",
+     "drone",
+     "evolving",
+     "pad",
+     "smooth"
+    ],
+    "duration_s": 76.5025,
+    "downloads": 1079,
+    "rating": 4.838709677419355,
+    "description": "Calm, meditation pad"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:06",
+   "id": "soul.freesound.360352",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Angel Awaken Pad",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/425/425413_6922705-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "425413",
+    "url": "https://freesound.org/people/Kurlyjoe/sounds/425413/",
+    "author": "Kurlyjoe"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "ambient choir pad",
+    "tags": [
+     "Ambient",
+     "Angelic",
+     "Atmosphere",
+     "Choir",
+     "Cinematic",
+     "Dark",
+     "Drone",
+     "Pad",
+     "Vocal"
+    ],
+    "duration_s": 26.2695,
+    "downloads": 935,
+    "rating": 4.411764705882353,
+    "description": "One of the harmonising pads in a techno tune i'm working on"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:06",
+   "id": "soul.freesound.425413",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Angelic Vocals FX",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/814/814340_2520418-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "814340",
+    "url": "https://freesound.org/people/CVLTIV8R/sounds/814340/",
+    "author": "CVLTIV8R"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "ambient choir pad",
+    "tags": [
+     "FX",
+     "SFX",
+     "ambience",
+     "ambient",
+     "angel",
+     "angelic",
+     "atmos",
+     "atmosphere",
+     "cathedral",
+     "chamber",
+     "chant",
+     "chill",
+     "choir",
+     "delay",
+     "dream",
+     "dreamy",
+     "echo",
+     "fx",
+     "hall",
+     "nice"
+    ],
+    "duration_s": 28.5331,
+    "downloads": 739,
+    "rating": 4.814814814814815,
+    "description": "A dreamy angelic vocal sound produced in my studio using a Sure Beta57a Mic through the TC Helicon VoiceLive 2, and the RC 600 Loop Station, and further processed in Reaper with Fab Filter and some other VSTs"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:06",
+   "id": "soul.freesound.814340",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Kinesis Stellae - Choir",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/770/770060_13973196-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "770060",
+    "url": "https://freesound.org/people/Vrymaa/sounds/770060/",
+    "author": "Vrymaa"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "ambient choir pad",
+    "tags": [
+     "Electronica",
+     "accordion",
+     "aery",
+     "airy",
+     "ambient",
+     "atmosphere",
+     "calm",
+     "celestial",
+     "chimes",
+     "choir",
+     "church",
+     "effect",
+     "electronic",
+     "loop",
+     "loopable",
+     "loopmusic",
+     "melody",
+     "music",
+     "musicbox",
+     "mystic"
+    ],
+    "duration_s": 89.4546,
+    "downloads": 569,
+    "rating": 4.828571428571428,
+    "description": "Loopable music pad with choruses. A lone star wants to sing high and leads the reluctant choir towards higher celestial ambitions. You will find the lead in another track.\n*Loopable.\n*Atmospheric music."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:06",
+   "id": "soul.freesound.770060",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Voices for Sketch #2",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/178/178098_1471023-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "178098",
+    "url": "https://freesound.org/people/Housed1J/sounds/178098/",
+    "author": "Housed1J"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "ambient choir pad",
+    "tags": [
+     "MTC500-M002-s13",
+     "clip",
+     "dry",
+     "sustained",
+     "voice"
+    ],
+    "duration_s": 20.625,
+    "downloads": 194,
+    "rating": 1.5,
+    "description": "Two sustained voice samples I subsequently pitch shifted and layered for an ambient work (to achieve an 80's choir pad effect). The key is ALMOST in middle C, but slightly off...because I can't sing. The second, lower voice sample was recorded extremely close to the mic to achieve clipping; I wanted to get a buzzy, boomy sound out of it. "
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:06",
+   "id": "soul.freesound.178098",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Kinesis Stellae - Lead",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/767/767437_13973196-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "767437",
+    "url": "https://freesound.org/people/Vrymaa/sounds/767437/",
+    "author": "Vrymaa"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "ambient choir pad",
+    "tags": [
+     "Electronica",
+     "accordion",
+     "aery",
+     "airy",
+     "ambient",
+     "atmosphere",
+     "calm",
+     "celestial",
+     "chimes",
+     "choir",
+     "church",
+     "effect",
+     "electronic",
+     "loop",
+     "loopable",
+     "loopmusic",
+     "melody",
+     "music",
+     "musicbox",
+     "mystic"
+    ],
+    "duration_s": 87.6785,
+    "downloads": 174,
+    "rating": 5.0,
+    "description": "Loopable music pad with choruses. A lone star wants to sing high and leads the reluctant choir towards higher celestial ambitions. You will find the voices + the chimes in another track.\n*Loopable.\n*Atmospheric music."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:06",
+   "id": "soul.freesound.767437",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Angelic Pad Loop.wav",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/242/242773_3946286-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "242773",
+    "url": "https://freesound.org/people/PhonZz/sounds/242773/",
+    "author": "PhonZz"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "drone pad meditation",
+    "tags": [
+     "ambiance",
+     "ambient",
+     "atmosphere",
+     "divine",
+     "dreamy",
+     "loop",
+     "pad",
+     "synthpad"
+    ],
+    "duration_s": 1088.0,
+    "downloads": 6561,
+    "rating": 4.712962962962963,
+    "description": "Since I have recently found and love this site, I figure it's about time I upload something. I have been making some meditation and relaxing music and made this thing! This was made on Ableton with an instrument rack. It's a basic chord progression with a drone note. Kinda makes me feel floaty. It's a 64 bar loop with 8 bars of drone after.\n\nKey: f#\nTempo: 120 bpm\n\nLet me know if it's good, or if "
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:06",
+   "id": "soul.freesound.242773",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Wandering",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/455/455855_7038073-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "455855",
+    "url": "https://freesound.org/people/Andrewkn/sounds/455855/",
+    "author": "Andrewkn"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "drone pad meditation",
+    "tags": [
+     "ambience",
+     "ambient",
+     "atmosphere",
+     "atmospheric",
+     "calm",
+     "chill",
+     "deep",
+     "drone",
+     "electronic",
+     "emotional",
+     "experimental",
+     "meditation",
+     "music",
+     "pad",
+     "piano",
+     "relax",
+     "soundscape",
+     "space"
+    ],
+    "duration_s": 289.5,
+    "downloads": 5653,
+    "rating": 4.828125,
+    "description": "Calm...\n\nMusic &amp; Project Files: <a href=\"https://boosty.to/onlyambientmusic/\" rel=\"nofollow\">DOWNLOAD</a>\n\nYouTube: <a href=\"https://www.youtube.com/channel/UC7KodjCLGlvfPqMKcn-c8tA\" rel=\"nofollow\">Ambient Music</a>\n\nAlso you can support me: <a href=\"https://boosty.to/onlyambientmusic/donate\" rel=\"nofollow\">SUPPORT</a>\n\nThank you!"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:06",
+   "id": "soul.freesound.455855",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Dunes",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/447/447511_7038073-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "447511",
+    "url": "https://freesound.org/people/Andrewkn/sounds/447511/",
+    "author": "Andrewkn"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "drone pad meditation",
+    "tags": [
+     "ambient",
+     "atmosphere",
+     "atmospheric",
+     "classical",
+     "deep",
+     "drone",
+     "electronic",
+     "emotional",
+     "experimental",
+     "meditation",
+     "music",
+     "pad",
+     "relax",
+     "soundscape",
+     "space"
+    ],
+    "duration_s": 296.17,
+    "downloads": 3513,
+    "rating": 4.858333333333333,
+    "description": "Immerse yourself in the atmosphere of the space music. \n\nMusic &amp; Project Files: <a href=\"https://boosty.to/onlyambientmusic/\" rel=\"nofollow\">DOWNLOAD</a>\n\nYouTube: <a href=\"https://www.youtube.com/channel/UC7KodjCLGlvfPqMKcn-c8tA\" rel=\"nofollow\">Ambient Music</a>\n\nAlso you can support me: <a href=\"https://boosty.to/onlyambientmusic/donate\" rel=\"nofollow\">SUPPORT</a>\n\nThank you!"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:06",
+   "id": "soul.freesound.447511",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Ambient Space Texture",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/474/474864_7038073-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "474864",
+    "url": "https://freesound.org/people/Andrewkn/sounds/474864/",
+    "author": "Andrewkn"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "drone pad meditation",
+    "tags": [
+     "ambient",
+     "ambient-space",
+     "andrewkn",
+     "atmosphere",
+     "atmospheric",
+     "background",
+     "calm",
+     "chill",
+     "deep",
+     "drone",
+     "electronic",
+     "meditation",
+     "pad",
+     "relax",
+     "soundscape",
+     "space",
+     "texture"
+    ],
+    "duration_s": 316.098,
+    "downloads": 2274,
+    "rating": 4.670588235294118,
+    "description": "Immerse yourself in the atmosphere of the space.\n\nHello!\nonlyambientmusic@gmail.com (if you have any questions, please ask)\n\nMusic &amp; Project Files: <a href=\"https://boosty.to/onlyambientmusic/\" rel=\"nofollow\">DOWNLOAD</a>\n\nYouTube: <a href=\"https://www.youtube.com/channel/UC7KodjCLGlvfPqMKcn-c8tA\" rel=\"nofollow\">Ambient Music</a>\n\nAlso you can support me: <a href=\"https://boosty.to/onlyambient"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:06",
+   "id": "soul.freesound.474864",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Void Monolith Subharmonic Drone by Mantice",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/854/854874_15636277-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "854874",
+    "url": "https://freesound.org/people/bassimat/sounds/854874/",
+    "author": "bassimat"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "drone pad meditation",
+    "tags": [
+     "ambient",
+     "atmospheric",
+     "bass",
+     "cinematic",
+     "dark",
+     "dark-ambient",
+     "deep",
+     "drone",
+     "electronic",
+     "evolving",
+     "fm-synthesis",
+     "generative",
+     "immersive",
+     "low-frequency",
+     "mantice",
+     "meditation",
+     "pad",
+     "procedural",
+     "relaxation",
+     "rumble"
+    ],
+    "duration_s": 300.0,
+    "downloads": 1700,
+    "rating": 4.76,
+    "description": "This pack contains ambient drone sounds generated by MANTICE, which I wrote.\n\nWeb: <a href=\"https://bassimatte.github.io/mantice/\" rel=\"nofollow\">https://bassimatte.github.io/mantice/</a>\nGitHub: <a href=\"https://github.com/bassimatte/mantice\" rel=\"nofollow\">https://github.com/bassimatte/mantice</a>\n\nMantice is a procedural ambient drone generator. The name comes from the Italian word for organ be"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:06",
+   "id": "soul.freesound.854874",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "garden chimes 2 stretched pad.aif",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/131/131656_414267-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "131656",
+    "url": "https://freesound.org/people/Fishdog/sounds/131656/",
+    "author": "Fishdog"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "drone pad meditation",
+    "tags": [
+     "Metasynth",
+     "ambiance",
+     "ambient",
+     "chime",
+     "drone",
+     "meditation",
+     "meditative",
+     "pad",
+     "processed",
+     "spectral",
+     "stretched",
+     "synth"
+    ],
+    "duration_s": 45.4438,
+    "downloads": 1645,
+    "rating": 4.888888888888889,
+    "description": "Luscious evolving tones derived from\r\n\"garden chimes 2\" (by monterey2000), run through Metasynth's spectral synth with slow attacks.  (Check monterey2000's current license on \"garden chimes 2\" if you use this sound)."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:06",
+   "id": "soul.freesound.131656",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Not To Notice",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/504/504540_7038073-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "504540",
+    "url": "https://freesound.org/people/Andrewkn/sounds/504540/",
+    "author": "Andrewkn"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "drone pad meditation",
+    "tags": [
+     "ambience",
+     "ambient",
+     "atmosphere",
+     "atmospheric",
+     "calm",
+     "chill",
+     "deep",
+     "drone",
+     "electronic",
+     "experimental",
+     "meditation",
+     "melodic",
+     "music",
+     "pad",
+     "relax",
+     "soundscape",
+     "space"
+    ],
+    "duration_s": 148.889,
+    "downloads": 1356,
+    "rating": 4.743589743589744,
+    "description": "Calm...\n\nMusic &amp; Project Files: <a href=\"https://onlyambientmusic.space/\" rel=\"nofollow\">DOWNLOAD</a>\nYouTube: <a href=\"https://www.youtube.com/channel/UC7KodjCLGlvfPqMKcn-c8tA\" rel=\"nofollow\">Ambient Music</a>"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:06",
+   "id": "soul.freesound.504540",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Do Robots Get Bored",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/530/530217_6628165-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "530217",
+    "url": "https://freesound.org/people/SondreDrakensson/sounds/530217/",
+    "author": "SondreDrakensson"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "drone pad meditation",
+    "tags": [
+     "ambient",
+     "atmosphere",
+     "boring",
+     "calm",
+     "chill",
+     "downtempo",
+     "drone",
+     "electronic",
+     "experimental",
+     "instrumental",
+     "meditation",
+     "music",
+     "pad",
+     "relaxing",
+     "retro",
+     "soundtrack",
+     "synth",
+     "synthesizer",
+     "synthwave",
+     "technology"
+    ],
+    "duration_s": 86.6884,
+    "downloads": 1271,
+    "rating": 4.7631578947368425,
+    "description": "Evolving legato synthesizers accompanied by a warm flowing pad\nand a subtle non-intrusive melody"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:06",
+   "id": "soul.freesound.530217",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Tanpura in E",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/148/148850_1558892-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "148850",
+    "url": "https://freesound.org/people/iluppai/sounds/148850/",
+    "author": "iluppai"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "tanpura drone",
+    "tags": [
+     "Flat",
+     "String",
+     "Tanpura",
+     "acoustic",
+     "background",
+     "drone",
+     "india",
+     "indian",
+     "stringed"
+    ],
+    "duration_s": 22.7642,
+    "downloads": 2021,
+    "rating": 4.972222222222222,
+    "description": "Drone sound of indian Flat Tanpura in E with 5th and 8th. Recorded by Audiotechnica clip microphone."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:07",
+   "id": "soul.freesound.148850",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Tanpura 10",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/153/153262_1859932-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "153262",
+    "url": "https://freesound.org/people/sankalp/sounds/153262/",
+    "author": "sankalp"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "tanpura drone",
+    "tags": [
+     "Indian-classical",
+     "tambura",
+     "tanpura"
+    ],
+    "duration_s": 132.818,
+    "downloads": 1269,
+    "rating": 4.12,
+    "description": "This sound is produced by Tanpura, a drone instrument used in Indian classical music. The recording was done at Tapan music center during a demonstration on how to tune a Tanpura. \r\n\r\nMore about this instrument: <a href=\"http://en.wikipedia.org/wiki/Tambura\" rel=\"nofollow\">http://en.wikipedia.org/wiki/Tambura</a>\r\n\r\nDetails: big tanpura, thread inserted, tuning (pa SA SA sa)."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:07",
+   "id": "soul.freesound.153262",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Tanbura_96Khz24bit.wav",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/194/194435_829962-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "194435",
+    "url": "https://freesound.org/people/psuess/sounds/194435/",
+    "author": "psuess"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "tanpura drone",
+    "tags": [
+     "24bit",
+     "96khz",
+     "drone",
+     "strings",
+     "tampura",
+     "tanpura"
+    ],
+    "duration_s": 82.2417,
+    "downloads": 691,
+    "rating": 4.916666666666667,
+    "description": "A four string tanpura / tampura droning.\r\nRecorded on a Zoom H4N, using the onboard stereo mics."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:07",
+   "id": "soul.freesound.194435",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Tambura_Eb_fat.aiff",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/506/506312_408747-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "506312",
+    "url": "https://freesound.org/people/Kaczinski/sounds/506312/",
+    "author": "Kaczinski"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "tanpura drone",
+    "tags": [
+     "Ambient",
+     "Atmospheric",
+     "Bordun",
+     "Drone",
+     "Meditative",
+     "Tanpura"
+    ],
+    "duration_s": 189.498,
+    "downloads": 335,
+    "rating": 5.0,
+    "description": "A stereo recording - using 2 Groove Tubes GT33 - of my own custom designed and build 8-string tambura in the key of Eb ( which happens to be my home key )."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:07",
+   "id": "soul.freesound.506312",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Harp Melody 1.wav",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/415/415389_2112203-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "415389",
+    "url": "https://freesound.org/people/luckylittleraven/sounds/415389/",
+    "author": "luckylittleraven"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "tanpura drone",
+    "tags": [
+     "Ethnic",
+     "Harp",
+     "Indian",
+     "Melodic",
+     "Melody",
+     "Riff",
+     "Strings",
+     "Surmandal",
+     "Swar-samgam",
+     "Swarmandal",
+     "Swarsamgam"
+    ],
+    "duration_s": 26.7496,
+    "downloads": 331,
+    "rating": 4.818181818181818,
+    "description": "Melodic Snippets from recordings of me playing the Swar SanGam. This wonderful instrument is a combination of the Swarmandal and the Tanpura. 15 harp strings and 4 Drone/Bass strings. \r\nIn these recordings I am only using the Swarmandal (Harp) part.\r\nIt is tuned to C sharp, but I have dropped the fourth note (F sharp) out of the scale.\r\n\r\nThere are four packs with lots of recordings in them; strum"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:07",
+   "id": "soul.freesound.415389",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Harp Melody 10.wav",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/415/415388_2112203-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "415388",
+    "url": "https://freesound.org/people/luckylittleraven/sounds/415388/",
+    "author": "luckylittleraven"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "tanpura drone",
+    "tags": [
+     "Ethnic",
+     "Harp",
+     "Indian",
+     "Melodic",
+     "Melody",
+     "Riff",
+     "Strings",
+     "Surmandal",
+     "Swar-samgam",
+     "Swarmandal",
+     "Swarsamgam"
+    ],
+    "duration_s": 26.0238,
+    "downloads": 311,
+    "rating": 4.666666666666667,
+    "description": "Melodic Snippets from recordings of me playing the Swar SanGam. This wonderful instrument is a combination of the Swarmandal and the Tanpura. 15 harp strings and 4 Drone/Bass strings. \r\nIn these recordings I am only using the Swarmandal (Harp) part.\r\nIt is tuned to C sharp, but I have dropped the fourth note (F sharp) out of the scale.\r\n\r\nThere are four packs with lots of recordings in them; strum"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:07",
+   "id": "soul.freesound.415388",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "tanpura drone#2.aif",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/618/618409_10486071-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "618409",
+    "url": "https://freesound.org/people/MieliTietty/sounds/618409/",
+    "author": "MieliTietty"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "tanpura drone",
+    "tags": [
+     "Gothic",
+     "ambience",
+     "ambient",
+     "atmosphere",
+     "atmospheric",
+     "background",
+     "background-sound",
+     "bogey",
+     "carnatic",
+     "cinematic",
+     "drama",
+     "dramatic",
+     "drone",
+     "dystopian",
+     "film",
+     "haunted",
+     "hindustani",
+     "indian",
+     "movie",
+     "phantom"
+    ],
+    "duration_s": 49.0,
+    "downloads": 308,
+    "rating": 4.916666666666667,
+    "description": "cinematic electroacoustic drone sound made with tanpura and fx--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:07",
+   "id": "soul.freesound.618409",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Harp Melody 2.wav",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/415/415387_2112203-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "415387",
+    "url": "https://freesound.org/people/luckylittleraven/sounds/415387/",
+    "author": "luckylittleraven"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "tanpura drone",
+    "tags": [
+     "Ethnic",
+     "Harp",
+     "Indian",
+     "Melodic",
+     "Melody",
+     "Riff",
+     "Strings",
+     "Surmandal",
+     "Swar-samgam",
+     "Swarmandal",
+     "Swarsamgam"
+    ],
+    "duration_s": 24.6322,
+    "downloads": 308,
+    "rating": 4.666666666666667,
+    "description": "Melodic Snippets from recordings of me playing the Swar SanGam. This wonderful instrument is a combination of the Swarmandal and the Tanpura. 15 harp strings and 4 Drone/Bass strings. \r\nIn these recordings I am only using the Swarmandal (Harp) part.\r\nIt is tuned to C sharp, but I have dropped the fourth note (F sharp) out of the scale.\r\n\r\nThere are four packs with lots of recordings in them; strum"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:07",
+   "id": "soul.freesound.415387",
+   "status": "new"
+  },
+  {
+   "type": "soul",
+   "kind": "reference",
+   "name": "Lost Diary (BGM).wav",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/763/763521_5820974-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "763521",
+    "url": "https://freesound.org/people/ChristmasKrumble666/sounds/763521/",
+    "author": "ChristmasKrumble666"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "meditation chant",
+    "tags": [
+     "ambient",
+     "background",
+     "bgm",
+     "cinematic",
+     "dark",
+     "dramatic",
+     "electric",
+     "film",
+     "guitar",
+     "halloween",
+     "indie",
+     "loop",
+     "meditation",
+     "movie",
+     "music",
+     "orchestral",
+     "pad",
+     "piano",
+     "sad",
+     "scary"
+    ],
+    "duration_s": 2999.94,
+    "downloads": 2989,
+    "rating": 4.641350210970464,
+    "description": "~~~~\n\n<a href=\"http://CaptainsCurses.org\" rel=\"nofollow\">CaptainsCurses.org</a> (mobile only)\n\n\nA new mode of musical production... learn more today!\n\n~~~~\n\n\nSome songs that I made years ago. All original project files lost when my hard-drive was destroyed earlier this year (about 4 years of work on my music). There is alot of my old music scattered around, but I try not to think about how much I "
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:37",
+   "id": "soul.freesound.763521",
+   "status": "new"
+  }
+ ]
+}

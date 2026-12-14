@@ -1,18 +1,40 @@
 {
- "schema_version": 1,
+ "schema": 1,
+ "type": "soul",
  "seeds": [
   {
-   "id": "sa3-ref-a2a-0p5",
+   "id": "soul.sa3.sa3-ref-a2a-0p5",
+   "type": "soul",
+   "kind": "adopted",
+   "name": "sa3-ref-a2a-0p5",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
    "file": "sa3-ref-a2a-0p5.wav",
-   "source": "SA3 medium audio-to-audio (sigma 0.5) of sources/soul/refs/mei-lan-eternal-soul.mp3",
-   "shippable": false,
-   "notes": "placeholder seed: derived from a commercial recording, explore only; replace with Suno seeds",
-   "duration_s": 874.2,
-   "key_root": "D#",
-   "mode": "minor",
-   "key_corr": 0.926,
-   "tempo_bpm": 71.8,
-   "voices": "both"
+   "preview_url": null,
+   "source": {
+    "name": "sa3",
+    "ref": "SA3 medium audio-to-audio (sigma 0.5) of sources/soul/refs/mei-lan-eternal-soul.mp3",
+    "url": null,
+    "author": null
+   },
+   "license": {
+    "name": "derived from a commercial recording (explore only)",
+    "url": null,
+    "shippable": false
+   },
+   "provenance": {
+    "voices": "both",
+    "duration_s": 874.2,
+    "key_root": "D#",
+    "mode": "minor",
+    "key_corr": 0.926,
+    "tempo_bpm": 71.8,
+    "notes": "placeholder seed: derived from a commercial recording, explore only; replace with Suno seeds"
+   },
+   "tracks": [],
+   "status": "active",
+   "created": "2026-12-13T19:30:41"
   }
  ]
 }

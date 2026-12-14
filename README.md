@@ -1,7 +1,7 @@
 # resonance_utils
 
 Soundscape generators for the resonance EEG-adaptive app. The app groups interchangeable tracks
-into **soundscape types** (`nature`, `transit`, `instrument`, `soul`; the format is the app repo's
+into **soundscape types** (`nature`, `transit`, `instrument`, `soul`, and the seeded `jazz`, `temple`, `universe`; the format is the app repo's
 `docs/soundscape_spec.md`). Each type has one generator here, named after it, that builds its
 tracks and deploys them into the type's **pack**. `nature` (rain, river, ocean, wind) and `transit`
 (train, plane, car) share one pipeline (`nature/`); each builds and deploys only its own scenes. One command, `ss`, drives them all. The
@@ -286,6 +286,75 @@ ss pack show deploy/packs/nature # values and track counts
 - **Licences.** A track whose licence isn't `shippable` is refused unless `--allow-unshippable`.
 - `pack/profile.py` replaces the app's `tools/prepare_soundscapes.py` (encoding and profiles).
 - The packs' JSON is committed; their audio (`deploy/**/*.m4a`) is git-ignored.
+
+## The factory: `ss portal`
+
+One page for every type, at every stage: **seeds** (what a type is made from), **builds** (what
+its generator left in `build/<type>/`) and the **pack** (`deploy/packs/<type>/`). Listen to
+anything, rate it, tag it and leave notes for Claude (`sources/<type>/seeds/feedback.json`).
+Buttons with a dashed border run `ss` commands as background jobs (one at a time, logs in
+`build/jobs/`, `ss jobs` lists them): scouting, rendering samples, deploying builds, validating
+packs. Nature, transit and soul still keep their seeds with their generators, so their seeds are
+read-only there; jazz, temple and universe use the seed store below.
+
+```
+ss portal            # http://127.0.0.1:8770
+ss jobs [ID]         # what the page ran, or one job's log
+```
+
+Generation for the seeded types (`seed/gen.py`): every accepted seed becomes full-length Stable
+Audio 3 takes in `build/<type>/<seed>_<prompt hash>/`, closed into seamless loops for the bed
+types, each checked (dropouts, sub-bass, level swings, loop seam) and replaced with the next SA3
+seed when it fails. About 15 s per 5-minute take on this Mac.
+
+```
+ss gen temple                              # every accepted seed: 3 passing 300 s takes each
+ss gen temple temple.bnb.temple --takes 4 --seconds 240
+```
+
+Lineage (`factory/lineage.py`): every build, take and pack track traces back to its seed (seed →
+build → take → pack track). Excluding anything excludes everything that came from it: deploys skip
+it, and `prune` removes tracks already in a pack. In the portal: the Exclude buttons, and a seed's
+"→ builds" link.
+
+```
+ss lineage soul                               # the tree, with what is excluded and why
+ss lineage temple exclude temple.bnb.temple --note "harp-like guzheng"
+ss lineage temple prune                       # drop excluded tracks from deploy/packs/temple/
+```
+
+Soul's seeds live in the same seed store now (`sources/soul/seeds/`, adopted seeds for its key
+variants; `soul/seeds.py` reads them), so soul is scouted and reviewed like the others.
+
+## Seeding (jazz, temple, universe)
+
+The seeded types are built by one pipeline: **seeding -> generation (Stable Audio 3) -> variation
+-> test -> deploy**. Seeding is done; the other stages come next. A seed is a `prompt` (a text brief),
+a `reference` (an open-licence recording) or `adopted` (a finished open-licence track); each type
+keeps them in `sources/<type>/seeds/` (`manifest.json`, `candidates.json`, `feedback.json`
+committed; audio in `files/`, git-ignored).
+
+```bash
+ss seed list                              # the seeded types, with counts
+ss seed temple scout                      # bnb prompts + Freesound CC0 + popular-track metadata
+ss seed temple scout --source bnb,deezer  # without Freesound (it needs FREESOUND_API_KEY in .env)
+ss seed temple list                       # candidates waiting, and seeds
+ss seed temple render                     # 3 Stable Audio 3 samples (30 s) of every prompt that has none
+ss seed temple accept temple.freesound.123   # downloads its preview into files/
+ss seed temple add --id my-take --prompt "..." --target instrument=guzheng
+ss seed temple feedback                   # what was left in the portal
+ss portal                                 # http://127.0.0.1:8770: listen, accept, edit (Save & render), rate, tag, notes
+```
+
+Where scouting looks, per type (`seed/profiles.py`):
+- **bnb**: the tuned prompts of the old bnb repo (`unwind.lounge`, `unwind.temple`,
+  `natural_sounds.universe`).
+- **Freesound**: CC0 recordings only, most downloaded first, as references.
+- **Popular tracks**: Deezer search, ranked by popularity, with tempo; MusicBrainz tags. Only the
+  metadata is used, to draft one prompt per query. Commercial audio is never downloaded.
+
+`shippable` is decided at the seed (CC0, public domain, our own prompts) and inherited downstream.
+Prompts are drafts until `ss seed prompt` (next) has Claude rewrite and revise them from measured takes.
 
 ## Nature: the three stages
 

@@ -1,0 +1,2965 @@
+{
+ "schema": 1,
+ "type": "temple",
+ "candidates": [
+  {
+   "type": "temple",
+   "kind": "prompt",
+   "name": "bnb temple",
+   "target": {
+    "lead": "shakuhachi"
+   },
+   "prompt": "A solo shakuhachi playing a clear, breathy, unhurried melody in a resonant wooden Buddhist temple hall, long tones bending gently at their ends. Around it, a living temple, all low and far behind the lead: a group of monks chanting softly in the distance, a wooden fish (muyu) knocked slowly and steadily, a soft hollow tok every two seconds or so, a large bronze bell struck now and then and humming away over many seconds, and the courtyard outside - light wind, a wind chime, distant birds. Four or five quiet layers together, the lead in front and everything else soft and far behind it, never crowded and never dropping to silence. Calm, settled and easy rather than sleepy - spacious and unhurried, gently absorbing without ever asking for attention, the kind of thing that can sit underneath an hour of rest, meditation or quiet unwinding without ever feeling urgent.",
+   "prompt_history": [],
+   "file": null,
+   "preview_url": null,
+   "source": {
+    "name": "bnb",
+    "ref": "temple",
+    "url": null,
+    "author": null
+   },
+   "license": {
+    "name": "original prompt",
+    "url": null,
+    "shippable": true
+   },
+   "provenance": {
+    "note": "bnb unwind.temple (relax, focus), layered; prompt wording tuned on Stable Audio 3 renders in bnb"
+   },
+   "tracks": [],
+   "created": "2026-12-13T18:25:35",
+   "id": "temple.bnb.temple",
+   "status": "new",
+   "samples": [
+    {
+     "file": "samples/bnb_temple_a44bec3c_s1.m4a",
+     "seed": 1,
+     "prompt_hash": "a44bec3c",
+     "model": "sa3-medium/steps8/cfg3",
+     "seconds": 30.0,
+     "metrics": {
+      "quiet_s": 5,
+      "range_db": 58.8,
+      "low_share": 0.04
+     },
+     "at": "2026-12-13T18:26:27"
+    },
+    {
+     "file": "samples/bnb_temple_a44bec3c_s2.m4a",
+     "seed": 2,
+     "prompt_hash": "a44bec3c",
+     "model": "sa3-medium/steps8/cfg3",
+     "seconds": 30.0,
+     "metrics": {
+      "quiet_s": 3,
+      "range_db": 56.9,
+      "low_share": 0.09
+     },
+     "at": "2026-12-13T18:26:29"
+    },
+    {
+     "file": "samples/bnb_temple_a44bec3c_s3.m4a",
+     "seed": 3,
+     "prompt_hash": "a44bec3c",
+     "model": "sa3-medium/steps8/cfg3",
+     "seconds": 30.0,
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 18.4,
+      "low_share": 0.05
+     },
+     "at": "2026-12-13T18:26:32"
+    }
+   ]
+  },
+  {
+   "type": "temple",
+   "kind": "prompt",
+   "name": "popular: buddhist chant",
+   "target": {
+    "lead": "chant"
+   },
+   "prompt": "Buddhist monks chanting together in a temple hall, a low, slow, unison sutra chant, soft and wordless-sounding, rising and falling on a few held notes. Around the chant, the temple: a wooden fish (muyu) knocked slowly and steadily in time with it, a soft hollow tok every two seconds or so, a singing bowl ringing now and then, a large bronze bell struck rarely and humming away over many seconds, and the courtyard outside - light wind, a wind chime, distant birds. Four or five quiet layers together, the lead in front and everything else soft and far behind it, never crowded and never dropping to silence. Calm, settled and easy rather than sleepy - spacious and unhurried, gently absorbing without ever asking for attention, the kind of thing that can sit underneath an hour of rest, meditation or quiet unwinding without ever feeling urgent.",
+   "prompt_history": [],
+   "file": null,
+   "preview_url": null,
+   "source": {
+    "name": "deezer+musicbrainz",
+    "ref": "buddhist chant",
+    "url": "https://www.deezer.com/search/buddhist%20chant",
+    "author": null
+   },
+   "license": {
+    "name": "metadata only",
+    "url": null,
+    "shippable": true
+   },
+   "provenance": {
+    "query": "buddhist chant",
+    "n_tracks": 15,
+    "tags": [],
+    "bpm_median": 131.2,
+    "note": "drawn from the metadata of popular tracks; no audio was fetched"
+   },
+   "tracks": [
+    {
+     "title": "Etheric Euphony",
+     "artist": "Buddhist Chants",
+     "rank": 132523,
+     "bpm": null,
+     "duration_s": 180,
+     "url": "https://www.deezer.com/track/2390178205",
+     "tags": []
+    },
+    {
+     "title": "Buddhist Chant",
+     "artist": "Buddhist Meditation Music Set",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 253,
+     "url": "https://www.deezer.com/track/1648690052",
+     "tags": []
+    },
+    {
+     "title": "Harmonic Ascendance",
+     "artist": "Buddhist Chants",
+     "rank": 81623,
+     "bpm": null,
+     "duration_s": 150,
+     "url": "https://www.deezer.com/track/2390178245",
+     "tags": []
+    },
+    {
+     "title": "Buddhist Chanting",
+     "artist": "Tibetan Himalaya",
+     "rank": 72999,
+     "bpm": null,
+     "duration_s": 343,
+     "url": "https://www.deezer.com/track/787660082",
+     "tags": []
+    },
+    {
+     "title": "Phostot",
+     "artist": "Buddhist Chants",
+     "rank": 66982,
+     "bpm": null,
+     "duration_s": 155,
+     "url": "https://www.deezer.com/track/596506112",
+     "tags": []
+    },
+    {
+     "title": "A Buddhist Chant",
+     "artist": "Lui Tsun-Yuen",
+     "rank": 38513,
+     "bpm": null,
+     "duration_s": 473,
+     "url": "https://www.deezer.com/track/11864349",
+     "tags": []
+    },
+    {
+     "title": "Tashi Tsakpa",
+     "artist": "Buddhist Chants",
+     "rank": 31783,
+     "bpm": null,
+     "duration_s": 108,
+     "url": "https://www.deezer.com/track/596506072",
+     "tags": []
+    },
+    {
+     "title": "Buddhist Chant",
+     "artist": "Spirit of Tibet",
+     "rank": 26727,
+     "bpm": null,
+     "duration_s": 346,
+     "url": "https://www.deezer.com/track/767413392",
+     "tags": []
+    },
+    {
+     "title": "Buddhist Chanting",
+     "artist": "The Chinese Cultural Theater Group",
+     "rank": 26634,
+     "bpm": 131.2,
+     "duration_s": 357,
+     "url": "https://www.deezer.com/track/4413394",
+     "tags": []
+    },
+    {
+     "title": "Dolma",
+     "artist": "Buddhist Chants",
+     "rank": 26532,
+     "bpm": null,
+     "duration_s": 196,
+     "url": "https://www.deezer.com/track/596506102",
+     "tags": []
+    },
+    {
+     "title": "Buddhist Chant - From Towa to Jirou",
+     "artist": "Ko Shibasaki",
+     "rank": 26265,
+     "bpm": null,
+     "duration_s": 301,
+     "url": "https://www.deezer.com/track/2284936397",
+     "tags": []
+    },
+    {
+     "title": "Buddhist Chant",
+     "artist": "Ko Shibasaki",
+     "rank": 25323,
+     "bpm": null,
+     "duration_s": 305,
+     "url": "https://www.deezer.com/track/2284934757",
+     "tags": []
+    },
+    {
+     "title": "Sambalundup",
+     "artist": "Buddhist Chants",
+     "rank": 21543,
+     "bpm": null,
+     "duration_s": 677,
+     "url": "https://www.deezer.com/track/596506082",
+     "tags": []
+    },
+    {
+     "title": "Rdamon",
+     "artist": "Buddhist Chants",
+     "rank": 6864,
+     "bpm": null,
+     "duration_s": 1128,
+     "url": "https://www.deezer.com/track/596506122",
+     "tags": []
+    },
+    {
+     "title": "Buddhist Chant",
+     "artist": "Deep Sleep Hypnosis",
+     "rank": 330,
+     "bpm": null,
+     "duration_s": 408,
+     "url": "https://www.deezer.com/track/464003992",
+     "tags": []
+    }
+   ],
+   "created": "2026-12-13T18:25:52",
+   "id": "temple.deezer.buddhist-chant",
+   "status": "new",
+   "samples": [
+    {
+     "file": "samples/deezer_buddhist-chant_468ecd1b_s1.m4a",
+     "seed": 1,
+     "prompt_hash": "468ecd1b",
+     "model": "sa3-medium/steps8/cfg3",
+     "seconds": 30.0,
+     "metrics": {
+      "quiet_s": 2,
+      "range_db": 35.4,
+      "low_share": 0.0
+     },
+     "at": "2026-12-13T18:26:35"
+    },
+    {
+     "file": "samples/deezer_buddhist-chant_468ecd1b_s2.m4a",
+     "seed": 2,
+     "prompt_hash": "468ecd1b",
+     "model": "sa3-medium/steps8/cfg3",
+     "seconds": 30.0,
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 9.5,
+      "low_share": 0.24
+     },
+     "at": "2026-12-13T18:26:37"
+    },
+    {
+     "file": "samples/deezer_buddhist-chant_468ecd1b_s3.m4a",
+     "seed": 3,
+     "prompt_hash": "468ecd1b",
+     "model": "sa3-medium/steps8/cfg3",
+     "seconds": 30.0,
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 14.0,
+      "low_share": 0.12
+     },
+     "at": "2026-12-13T18:26:40"
+    }
+   ]
+  },
+  {
+   "type": "temple",
+   "kind": "prompt",
+   "name": "popular: guzheng meditation",
+   "target": {
+    "lead": "guzheng"
+   },
+   "prompt": "A solo guzheng plucking a slow, clear pentatonic melody in a Buddhist temple, notes bending softly and left to ring into one another. Around it, a living temple, all low and far behind the lead: a group of monks chanting softly in the distance, a wooden fish (muyu) knocked slowly and steadily, a soft hollow tok every two seconds or so, a large bronze bell struck now and then and humming away over many seconds, and the courtyard outside - light wind, a wind chime, distant birds. Four or five quiet layers together, the lead in front and everything else soft and far behind it, never crowded and never dropping to silence. Calm, settled and easy rather than sleepy - spacious and unhurried, gently absorbing without ever asking for attention, the kind of thing that can sit underneath an hour of rest, meditation or quiet unwinding without ever feeling urgent.",
+   "prompt_history": [],
+   "file": null,
+   "preview_url": null,
+   "source": {
+    "name": "deezer+musicbrainz",
+    "ref": "guzheng meditation",
+    "url": "https://www.deezer.com/search/guzheng%20meditation",
+    "author": null
+   },
+   "license": {
+    "name": "metadata only",
+    "url": null,
+    "shippable": true
+   },
+   "provenance": {
+    "query": "guzheng meditation",
+    "n_tracks": 15,
+    "tags": [],
+    "bpm_median": null,
+    "note": "drawn from the metadata of popular tracks; no audio was fetched"
+   },
+   "tracks": [
+    {
+     "title": "Morning Rainbow",
+     "artist": "Oriental New Age Lounge",
+     "rank": 162811,
+     "bpm": null,
+     "duration_s": 0,
+     "url": "https://www.deezer.com/track/1515486582",
+     "tags": []
+    },
+    {
+     "title": "Guzheng Meditation",
+     "artist": "David Berges",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 136,
+     "url": "https://www.deezer.com/track/2874722772",
+     "tags": []
+    },
+    {
+     "title": "Summer Lotus Rain Pavilion Guzheng Meditation Music",
+     "artist": "Serenity Flow Music",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 148,
+     "url": "https://www.deezer.com/track/4449217101",
+     "tags": []
+    },
+    {
+     "title": "The Weeping Willow's Song",
+     "artist": "Nguyễn Hoài Nam",
+     "rank": 71837,
+     "bpm": null,
+     "duration_s": 166,
+     "url": "https://www.deezer.com/track/4042806601",
+     "tags": []
+    },
+    {
+     "title": "Weeping Spring Rain",
+     "artist": "Nguyễn Hoài Nam",
+     "rank": 64595,
+     "bpm": null,
+     "duration_s": 162,
+     "url": "https://www.deezer.com/track/4042806581",
+     "tags": []
+    },
+    {
+     "title": "The Last Note Before Sleep 入睡前的最后一音",
+     "artist": "Guzheng Dreams 古筝梦境",
+     "rank": 41867,
+     "bpm": null,
+     "duration_s": 209,
+     "url": "https://www.deezer.com/track/3371859851",
+     "tags": []
+    },
+    {
+     "title": "Instrumental for Clarity 清晰心境之器乐",
+     "artist": "Guzheng Dreams 古筝梦境",
+     "rank": 41235,
+     "bpm": null,
+     "duration_s": 208,
+     "url": "https://www.deezer.com/track/3371859811",
+     "tags": []
+    },
+    {
+     "title": "Drift Gently to Sleep 轻轻入眠",
+     "artist": "Guzheng Dreams 古筝梦境",
+     "rank": 41099,
+     "bpm": null,
+     "duration_s": 205,
+     "url": "https://www.deezer.com/track/3371859681",
+     "tags": []
+    },
+    {
+     "title": "Midnight Drift 午夜漂流",
+     "artist": "Guzheng Dreams 古筝梦境",
+     "rank": 40215,
+     "bpm": null,
+     "duration_s": 243,
+     "url": "https://www.deezer.com/track/3371859741",
+     "tags": []
+    },
+    {
+     "title": "Guzheng Meditation 2",
+     "artist": "Nelly Berge",
+     "rank": 31283,
+     "bpm": null,
+     "duration_s": 138,
+     "url": "https://www.deezer.com/track/1110573182",
+     "tags": []
+    },
+    {
+     "title": "Guzheng Meditation 1",
+     "artist": "Nelly Berge",
+     "rank": 30632,
+     "bpm": null,
+     "duration_s": 124,
+     "url": "https://www.deezer.com/track/1110573162",
+     "tags": []
+    },
+    {
+     "title": "Guzheng Meditation",
+     "artist": "Ravi Suri",
+     "rank": 22003,
+     "bpm": null,
+     "duration_s": 202,
+     "url": "https://www.deezer.com/track/2006372677",
+     "tags": []
+    },
+    {
+     "title": "Guzheng Meditation",
+     "artist": "Meditationsmusik Sammlung",
+     "rank": 10221,
+     "bpm": null,
+     "duration_s": 210,
+     "url": "https://www.deezer.com/track/1682515267",
+     "tags": []
+    },
+    {
+     "title": "Guzheng Meditation",
+     "artist": "Japanese Sweet Dreams Zone",
+     "rank": 7644,
+     "bpm": null,
+     "duration_s": 0,
+     "url": "https://www.deezer.com/track/2077589567",
+     "tags": []
+    },
+    {
+     "title": "Guzheng Meditation",
+     "artist": "Chinese Yang Qin Relaxation Man",
+     "rank": 2765,
+     "bpm": null,
+     "duration_s": 0,
+     "url": "https://www.deezer.com/track/2077580817",
+     "tags": []
+    }
+   ],
+   "created": "2026-12-13T18:26:00",
+   "id": "temple.deezer.guzheng-meditation",
+   "status": "new",
+   "samples": [
+    {
+     "file": "samples/deezer_guzheng-meditation_deb30c53_s1.m4a",
+     "seed": 1,
+     "prompt_hash": "deb30c53",
+     "model": "sa3-medium/steps8/cfg3",
+     "seconds": 30.0,
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 17.8,
+      "low_share": 0.11
+     },
+     "at": "2026-12-13T18:26:42"
+    },
+    {
+     "file": "samples/deezer_guzheng-meditation_deb30c53_s2.m4a",
+     "seed": 2,
+     "prompt_hash": "deb30c53",
+     "model": "sa3-medium/steps8/cfg3",
+     "seconds": 30.0,
+     "metrics": {
+      "quiet_s": 1,
+      "range_db": 22.9,
+      "low_share": 0.18
+     },
+     "at": "2026-12-13T18:26:45"
+    },
+    {
+     "file": "samples/deezer_guzheng-meditation_deb30c53_s3.m4a",
+     "seed": 3,
+     "prompt_hash": "deb30c53",
+     "model": "sa3-medium/steps8/cfg3",
+     "seconds": 30.0,
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 16.7,
+      "low_share": 0.0
+     },
+     "at": "2026-12-13T18:26:47"
+    }
+   ]
+  },
+  {
+   "type": "temple",
+   "kind": "prompt",
+   "name": "popular: tibetan singing bowls",
+   "target": {
+    "lead": "bowls"
+   },
+   "prompt": "Singing bowls struck softly one at a time and left to ring out, long warm overlapping resonances shimmering in a Buddhist temple. Around it, a living temple, all low and far behind the lead: a group of monks chanting softly in the distance, a wooden fish (muyu) knocked slowly and steadily, a soft hollow tok every two seconds or so, a large bronze bell struck now and then and humming away over many seconds, and the courtyard outside - light wind, a wind chime, distant birds. Four or five quiet layers together, the lead in front and everything else soft and far behind it, never crowded and never dropping to silence. Calm, settled and easy rather than sleepy - spacious and unhurried, gently absorbing without ever asking for attention, the kind of thing that can sit underneath an hour of rest, meditation or quiet unwinding without ever feeling urgent.",
+   "prompt_history": [],
+   "file": null,
+   "preview_url": null,
+   "source": {
+    "name": "deezer+musicbrainz",
+    "ref": "tibetan singing bowls",
+    "url": "https://www.deezer.com/search/tibetan%20singing%20bowls",
+    "author": null
+   },
+   "license": {
+    "name": "metadata only",
+    "url": null,
+    "shippable": true
+   },
+   "provenance": {
+    "query": "tibetan singing bowls",
+    "n_tracks": 15,
+    "tags": [],
+    "bpm_median": 132.70499999999998,
+    "note": "drawn from the metadata of popular tracks; no audio was fetched"
+   },
+   "tracks": [
+    {
+     "title": "Tibetan Singing Bowls - F# Heart Chakra - Relaxation and Meditation",
+     "artist": "Sonic Yogi",
+     "rank": 146186,
+     "bpm": 133.8,
+     "duration_s": 1154,
+     "url": "https://www.deezer.com/track/71446756",
+     "tags": []
+    },
+    {
+     "title": "Tibetan Singing Bowls and River Sounds ॐ Meditation Music for Positive Energy (Binaural Beats)",
+     "artist": "Tibetan Singing Bowls 333",
+     "rank": 120638,
+     "bpm": null,
+     "duration_s": 684,
+     "url": "https://www.deezer.com/track/1860511477",
+     "tags": []
+    },
+    {
+     "title": "Tibetan Singing Bowls - C# Root Chakra Earth Tone - Relaxation and Meditation",
+     "artist": "Sonic Yogi",
+     "rank": 118130,
+     "bpm": 132.9,
+     "duration_s": 2243,
+     "url": "https://www.deezer.com/track/71446755",
+     "tags": []
+    },
+    {
+     "title": "Tibetan Singing Bowls - D# Sacral Chakra - Relaxation and Meditation",
+     "artist": "Sonic Yogi",
+     "rank": 93823,
+     "bpm": null,
+     "duration_s": 1885,
+     "url": "https://www.deezer.com/track/71446758",
+     "tags": []
+    },
+    {
+     "title": "Tibetan Singing Bowls - A# Third Eye Chakra (936hz) - Relaxation and Meditation",
+     "artist": "Sonic Yogi",
+     "rank": 90241,
+     "bpm": 122.7,
+     "duration_s": 1674,
+     "url": "https://www.deezer.com/track/71442773",
+     "tags": []
+    },
+    {
+     "title": "Celestial Wind",
+     "artist": "Tibetan Singing Bowls Ceremony",
+     "rank": 78999,
+     "bpm": null,
+     "duration_s": 137,
+     "url": "https://www.deezer.com/track/3496330221",
+     "tags": []
+    },
+    {
+     "title": "Tibetan Singing Bowls - C# Root Chakra Earth Tone",
+     "artist": "Sonic Yogi",
+     "rank": 69799,
+     "bpm": null,
+     "duration_s": 2243,
+     "url": "https://www.deezer.com/track/2576292562",
+     "tags": []
+    },
+    {
+     "title": "Tibetan Singing Bowls - D# Sacral Chakra",
+     "artist": "Sonic Yogi",
+     "rank": 65086,
+     "bpm": null,
+     "duration_s": 1885,
+     "url": "https://www.deezer.com/track/2576292572",
+     "tags": []
+    },
+    {
+     "title": "Tibetan Singing Bowls",
+     "artist": "Amelia Windsor",
+     "rank": 61960,
+     "bpm": null,
+     "duration_s": 97,
+     "url": "https://www.deezer.com/track/2397870255",
+     "tags": []
+    },
+    {
+     "title": "Tibetan Singing Bowls (Water Sounds of Nature)",
+     "artist": "Shamanic Music Tribe",
+     "rank": 48939,
+     "bpm": 132.51,
+     "duration_s": 284,
+     "url": "https://www.deezer.com/track/123954418",
+     "tags": []
+    },
+    {
+     "title": "Tibetan Singing Bowls - F# Heart Chakra",
+     "artist": "Sonic Yogi",
+     "rank": 40043,
+     "bpm": null,
+     "duration_s": 1154,
+     "url": "https://www.deezer.com/track/2576292592",
+     "tags": []
+    },
+    {
+     "title": "Tibetan Singing Bowls - G# Throat Chakra",
+     "artist": "Sonic Yogi",
+     "rank": 36135,
+     "bpm": null,
+     "duration_s": 1750,
+     "url": "https://www.deezer.com/track/2576292602",
+     "tags": []
+    },
+    {
+     "title": "Tibetan Singing Bowls",
+     "artist": "Sons da Natureza Relax & Natureza",
+     "rank": 31895,
+     "bpm": null,
+     "duration_s": 413,
+     "url": "https://www.deezer.com/track/453411162",
+     "tags": []
+    },
+    {
+     "title": "Tibetan Singing Bowls - Solar Plexus Chakra",
+     "artist": "Sonic Yogi",
+     "rank": 22174,
+     "bpm": null,
+     "duration_s": 1610,
+     "url": "https://www.deezer.com/track/2576292582",
+     "tags": []
+    },
+    {
+     "title": "1st Chakra / Root (Muladhara - Adrenal Glands Strength & Sexual Grounding)",
+     "artist": "Tibetan Singing Bowls Chakras",
+     "rank": 10606,
+     "bpm": null,
+     "duration_s": 1767,
+     "url": "https://www.deezer.com/track/370762471",
+     "tags": []
+    }
+   ],
+   "created": "2026-12-13T18:26:23",
+   "id": "temple.deezer.tibetan-singing-bowls",
+   "status": "new",
+   "samples": [
+    {
+     "file": "samples/deezer_tibetan-singing-bowls_5dad7988_s1.m4a",
+     "seed": 1,
+     "prompt_hash": "5dad7988",
+     "model": "sa3-medium/steps8/cfg3",
+     "seconds": 30.0,
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 13.5,
+      "low_share": 0.01
+     },
+     "at": "2026-12-13T18:26:50"
+    },
+    {
+     "file": "samples/deezer_tibetan-singing-bowls_5dad7988_s2.m4a",
+     "seed": 2,
+     "prompt_hash": "5dad7988",
+     "model": "sa3-medium/steps8/cfg3",
+     "seconds": 30.0,
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 30.3,
+      "low_share": 0.0
+     },
+     "at": "2026-12-13T18:26:53"
+    },
+    {
+     "file": "samples/deezer_tibetan-singing-bowls_5dad7988_s3.m4a",
+     "seed": 3,
+     "prompt_hash": "5dad7988",
+     "model": "sa3-medium/steps8/cfg3",
+     "seconds": 30.0,
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 8.4,
+      "low_share": 0.3
+     },
+     "at": "2026-12-13T18:26:55"
+    }
+   ]
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "ganze gompa monks དཀར་མཛེས",
+   "target": {
+    "lead": "chant"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/98/98845_45941-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "98845",
+    "url": "https://freesound.org/people/djgriffin/sounds/98845/",
+    "author": "djgriffin"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "monks chanting",
+    "tags": [
+     "Garze",
+     "buddhist",
+     "chanting",
+     "ganze",
+     "monastery",
+     "monks",
+     "practice",
+     "praying",
+     "temple",
+     "tibet",
+     "tibetan"
+    ],
+    "duration_s": 331.891,
+    "downloads": 2730,
+    "rating": 4.617647058823529,
+    "description": "dr1 field recording inside Ganze Gompa, Tibet, of the monks morning meditation prayer ritual.\n\nདཀར་མཛེས"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:51",
+   "id": "temple.freesound.98845",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Temple chanting interior",
+   "target": {
+    "lead": "chant"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/345/345028_571436-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "345028",
+    "url": "https://freesound.org/people/3bagbrew/sounds/345028/",
+    "author": "3bagbrew"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "monks chanting",
+    "tags": [
+     "Buddhist",
+     "chant",
+     "chanting",
+     "cheonan",
+     "korean",
+     "mantra",
+     "monk",
+     "monks",
+     "south-korea",
+     "temple",
+     "tibet",
+     "tibetan"
+    ],
+    "duration_s": 402.0,
+    "downloads": 2571,
+    "rating": 4.9,
+    "description": "Recorded at Gakwonsa Temple, a Buddhist Temple in Cheonan, South Korea. The recording was made inside the temple as monks chanted."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:51",
+   "id": "temple.freesound.345028",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Buddhist Monk Chant / prayer, China",
+   "target": {
+    "lead": "chant"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/383/383167_3902754-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "383167",
+    "url": "https://freesound.org/people/mycompasstv/sounds/383167/",
+    "author": "mycompasstv"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "monks chanting",
+    "tags": [
+     "Asia",
+     "Buddha",
+     "Buddhism",
+     "Buddhist",
+     "China",
+     "Shaolin",
+     "Temple",
+     "chant",
+     "chanting",
+     "fu",
+     "kung",
+     "meditation",
+     "monastery",
+     "monk",
+     "monks",
+     "prayer",
+     "religious",
+     "vocal"
+    ],
+    "duration_s": 173.676,
+    "downloads": 1290,
+    "rating": 4.730769230769231,
+    "description": "On a rainy morning I recorded this chant at the South Shaolin Temple in Fuzhou, China. Recorded on March 23, 2016.\n\nPlease consider subscribing to my youtube channel: <a href=\"https://www.youtube.com/user/mycompasstv\" rel=\"nofollow\">https://www.youtube.com/user/mycompasstv</a>\n\n► Was this sound useful? How about a coffee. <a href=\"https://www.paypal.me/mycompasstv\" rel=\"nofollow\">https://www.paypa"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:51",
+   "id": "temple.freesound.383167",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Tibetan monks.wav",
+   "target": {
+    "lead": "chant"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/344/344683_2007100-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "344683",
+    "url": "https://freesound.org/people/nemaavla/sounds/344683/",
+    "author": "nemaavla"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "monks chanting",
+    "tags": [
+     "Buddhist",
+     "Chant",
+     "Chanting",
+     "Overtone-chanting",
+     "Overtone-singing",
+     "Overtones",
+     "Tibetan"
+    ],
+    "duration_s": 78.0417,
+    "downloads": 1190,
+    "rating": 4.68,
+    "description": "This sound was recorded at home on my computer by my voice. This is only try to singing this voice so typical for tibetan monks"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:51",
+   "id": "temple.freesound.344683",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Temple exterior.wav",
+   "target": {
+    "lead": "chant"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/345/345027_571436-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "345027",
+    "url": "https://freesound.org/people/3bagbrew/sounds/345027/",
+    "author": "3bagbrew"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "monks chanting",
+    "tags": [
+     "Buddhist",
+     "Tibetan",
+     "chanting",
+     "cicada",
+     "mantra",
+     "monk",
+     "monks",
+     "temple"
+    ],
+    "duration_s": 196.0,
+    "downloads": 785,
+    "rating": 5.0,
+    "description": "Recorded at Gakwonsa Temple, a Buddhist Temple in Cheonan, South Korea. The recording was made standing outside as monks chanted in the temple. The sound of cicadas can also be heard."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:51",
+   "id": "temple.freesound.345027",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "LOVELY CHINESE GUZHENG PLUCKED.wav",
+   "target": {
+    "lead": "guzheng"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/396/396868_6977826-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "396868",
+    "url": "https://freesound.org/people/Pufermufin/sounds/396868/",
+    "author": "Pufermufin"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "guzheng",
+    "tags": [
+     "auto-harp",
+     "box",
+     "box-harp",
+     "chinese",
+     "eastern",
+     "experimental",
+     "guzheng",
+     "harp",
+     "lap-harp",
+     "oriental",
+     "plucked",
+     "reverb",
+     "string-box",
+     "strings",
+     "zither"
+    ],
+    "duration_s": 1474.0,
+    "downloads": 1522,
+    "rating": 4.764705882352941,
+    "description": "recorded about every sound you can get off a chinese guzheng, tuned in D pentatonic.  recorded with blue spark and blue bluebird condenser mics through a scarlett 6i6 interface.  no credits necessary but I'd like to hear what you use it in!"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:51",
+   "id": "temple.freesound.396868",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "LOVELY CHINESE GUZHENG BOWED.wav",
+   "target": {
+    "lead": "guzheng"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/396/396903_6977826-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "396903",
+    "url": "https://freesound.org/people/Pufermufin/sounds/396903/",
+    "author": "Pufermufin"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "guzheng",
+    "tags": [
+     "bow",
+     "bowed",
+     "chinese-guzheng",
+     "dude",
+     "eastern",
+     "freakin",
+     "gujeng",
+     "guzheng",
+     "india",
+     "indian",
+     "lap-harp",
+     "oriental",
+     "resonate",
+     "resonation",
+     "sounds",
+     "strings",
+     "trippy",
+     "zither"
+    ],
+    "duration_s": 656.0,
+    "downloads": 1460,
+    "rating": 4.774193548387097,
+    "description": "took a violin bow to a chinese guzheng and the results were pretty great.  good for ambience, drones and creepy stuff.  recorded with blue spark and blue bluebird condenser mics through a scarlett 6i6 interface.  uncut with a small glue compressor to minimize spikes."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:51",
+   "id": "temple.freesound.396903",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "guzheng solo",
+   "target": {
+    "lead": "guzheng"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/472/472707_4596312-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "472707",
+    "url": "https://freesound.org/people/neolein/sounds/472707/",
+    "author": "neolein"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "guzheng",
+    "tags": [
+     "china",
+     "echo",
+     "guzheng",
+     "ipad",
+     "pentatonic",
+     "reverb"
+    ],
+    "duration_s": 85.0909,
+    "downloads": 923,
+    "rating": 4.68,
+    "description": "solo guzheng from ipad garageband with some expressions in.\nThe scale is minor pentatonic.\n\nMy sounds are free. I'm always happy to see how they are used in your artworks.\nPlease enter <a href=\"https://freesound.org/people/neolein/\" rel=\"nofollow\">https://freesound.org/people/neolein/</a> in your references."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:51",
+   "id": "temple.freesound.472707",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "blossom valley in paradise",
+   "target": {
+    "lead": "guzheng"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/521/521367_4596312-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "521367",
+    "url": "https://freesound.org/people/neolein/sounds/521367/",
+    "author": "neolein"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "guzheng",
+    "tags": [
+     "bells",
+     "blossom",
+     "china",
+     "chinese",
+     "guzheng",
+     "pad",
+     "paradise",
+     "valley",
+     "yangqin"
+    ],
+    "duration_s": 62.9976,
+    "downloads": 699,
+    "rating": 4.96,
+    "description": "This short sound uses chinese YangQin, Guzheng, and other outstanding plugins. It is a scene where you can dream and relax.\nAs always, my sounds are free, but I'd like to hear your artworks when using a sound, or part of a sound.\nAlso, it is a pleasure to me, if you're referencing this source in your credits."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:51",
+   "id": "temple.freesound.521367",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "A ride through chinese valley",
+   "target": {
+    "lead": "guzheng"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/573/573972_4596312-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "573972",
+    "url": "https://freesound.org/people/neolein/sounds/573972/",
+    "author": "neolein"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "guzheng",
+    "tags": [
+     "arpeggio",
+     "china",
+     "erhu",
+     "guzheng",
+     "harmonic",
+     "melodic",
+     "traditional",
+     "yangquin"
+    ],
+    "duration_s": 37.5,
+    "downloads": 437,
+    "rating": 4.857142857142857,
+    "description": "It was made with extraordinary plugins erhu guzheng yangquin and a sense of extraordinary expression, valley reverb, and glides. \nAuthentic expression of chinese traditional instruments is hard to imitate so this scene is very short, but useful.\nAs always, my sounds are free, but I'd like to hear your artworks when using a sound, or part of a sound.\nAlso, it is a pleasure to me, if you're referenc"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:51",
+   "id": "temple.freesound.573972",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Karst mountains",
+   "target": {
+    "lead": "guzheng"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/664/664200_4596312-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "664200",
+    "url": "https://freesound.org/people/neolein/sounds/664200/",
+    "author": "neolein"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "guzheng",
+    "tags": [
+     "chinese",
+     "guzheng",
+     "karst",
+     "mountain",
+     "music",
+     "mystic"
+    ],
+    "duration_s": 109.3,
+    "downloads": 408,
+    "rating": 4.8125,
+    "description": "This is a fragment of a landscape scene in the karst mountain region, and can be used as background music for videos. It uses Guzheng instrument and some plugins.\nThe sample is free for use, but as always I'm happy to see the results in your artworks, and my freesound page to be referenced there."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:51",
+   "id": "temple.freesound.664200",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Todd Barton Shakuhachi Ro Reel",
+   "target": {
+    "lead": "shakuhachi"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/470/470651_7700251-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "470651",
+    "url": "https://freesound.org/people/makenoisemusic/sounds/470651/",
+    "author": "makenoisemusic"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "shakuhachi",
+    "tags": [
+     "mgreel",
+     "morphagene",
+     "shakuhachi",
+     "todd-barton"
+    ],
+    "duration_s": 120.671,
+    "downloads": 2607,
+    "rating": 4.928571428571429,
+    "description": "Formatted for use in the Make Noise Morphagene.\n\nTwo minutes of samples from Todd Barton's Shakuhachi album \"Ro,\" re-released on May 31, 2019 by Flying Moonlight Records. \n\n<a href=\"https://todd-barton-ro.bandcamp.com/releases\" rel=\"nofollow\">https://todd-barton-ro.bandcamp.com/releases</a>"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:52",
+   "id": "temple.freesound.470651",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Virtual Koto, Shamisen and Shakuhachi VST by ShamiKoto (Festa In Autumn, Folk Ok",
+   "target": {
+    "lead": "shakuhachi"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/416/416059_3546642-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "416059",
+    "url": "https://freesound.org/people/syntheway/sounds/416059/",
+    "author": "syntheway"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "shakuhachi",
+    "tags": [
+     "Glissandi",
+     "Japanese-Harp",
+     "Japanese-Koto",
+     "Japanese-Lute",
+     "Japanese-Shamisen",
+     "Koto",
+     "Koto-Glissando",
+     "Koto-Synthesizer",
+     "Koto-VST",
+     "Samisen",
+     "Shakuhachi",
+     "Shakuhachi-Software",
+     "Shakuhachi-VST",
+     "ShamiKoto",
+     "Shamisen",
+     "Shamisen-Synthesizer",
+     "Shamisen-VST",
+     "Syntheway",
+     "Traditional-Instruments",
+     "Virtual-Koto"
+    ],
+    "duration_s": 26.5,
+    "downloads": 873,
+    "rating": 4.55,
+    "description": "Audio Sample: 'Festa In Autumn' (Folk Okinawa) testing Virtual Koto, Shamisen and Shakuhachi VST presets with ShamiKoto and DAL Flute"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:52",
+   "id": "temple.freesound.416059",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Shakuhachi flute play",
+   "target": {
+    "lead": "shakuhachi"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/486/486487_8962476-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "486487",
+    "url": "https://freesound.org/people/gonzooka/sounds/486487/",
+    "author": "gonzooka"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "shakuhachi",
+    "tags": [
+     "Shakuhachi",
+     "flute",
+     "play"
+    ],
+    "duration_s": 274.075,
+    "downloads": 530,
+    "rating": 4.647058823529412,
+    "description": "Shakuhachi play"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:52",
+   "id": "temple.freesound.486487",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "shakuhachi flute and Cicada.MP3",
+   "target": {
+    "lead": "shakuhachi"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/361/361508_313780-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "361508",
+    "url": "https://freesound.org/people/macdaddyno1/sounds/361508/",
+    "author": "macdaddyno1"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "shakuhachi",
+    "tags": [
+     "Cicada",
+     "cicada",
+     "flute",
+     "instrument",
+     "japanese",
+     "shakuhachi",
+     "summer"
+    ],
+    "duration_s": 29.4019,
+    "downloads": 399,
+    "rating": 2.2142857142857144,
+    "description": "Traditional Japanese Shakuhachi flute with Cicada in the background"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:52",
+   "id": "temple.freesound.361508",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Skakuhachi -12 Samples.wav",
+   "target": {
+    "lead": "shakuhachi"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/159/159550_1-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "159550",
+    "url": "https://freesound.org/people/--DeletedUser--/sounds/159550/",
+    "author": "--DeletedUser--"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "shakuhachi",
+    "tags": [],
+    "duration_s": 92.5512,
+    "downloads": 379,
+    "rating": 5.0,
+    "description": "I put together twelve Samples of a Shakuhachi Flute. \r\nFirst of all I took the Sustain Phase and looped it. Than I took the same Samples ,cut them and filtered them with a strong Highpass Filter. At last I mixed together Attacksample  and Sustainloop,to get the sound I wanted.\r\nOne file for all 12 Samples ..."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:52",
+   "id": "temple.freesound.159550",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Soulja Unit - The Reminder (Original) (2012)",
+   "target": {
+    "lead": "shakuhachi"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/792/792872_13224934-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "792872",
+    "url": "https://freesound.org/people/SouljaUnit/sounds/792872/",
+    "author": "SouljaUnit"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "shakuhachi",
+    "tags": [
+     "100BPM",
+     "Ambient",
+     "Background",
+     "Beat",
+     "Cinematic",
+     "Free",
+     "HipHop",
+     "Instrumental",
+     "Loop",
+     "Music",
+     "OldSchool",
+     "Orchestral",
+     "Rap",
+     "Shakuhachi",
+     "Soundtrack",
+     "Suspense",
+     "Trap",
+     "Underground",
+     "Violin",
+     "War"
+    ],
+    "duration_s": 160.837,
+    "downloads": 225,
+    "rating": 4.916666666666667,
+    "description": "Orchestral Version : \n<a href=\"https://freesound.org/people/SouljaUnit/sounds/595488/\" rel=\"nofollow\">https://freesound.org/people/SouljaUnit/sounds/595488/</a>\n\nMultitracks :\n<a href=\"https://ccmixter.org/files/SouljaUnit/69555\" rel=\"nofollow\">https://ccmixter.org/files/SouljaUnit/69555</a>\n\nFree Hip Hop Instrumental For Any Use...\n100BPM\nSoulja Unit Production 2012"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:52",
+   "id": "temple.freesound.792872",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Shakuhachi- Six Samples.wav",
+   "target": {
+    "lead": "shakuhachi"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/167/167275_1-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "167275",
+    "url": "https://freesound.org/people/--DeletedUser--/sounds/167275/",
+    "author": "--DeletedUser--"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "shakuhachi",
+    "tags": [],
+    "duration_s": 32.4085,
+    "downloads": 216,
+    "rating": 4.5,
+    "description": "Six samples,taken from my Roland JV 1080.\r\nThe unnatural sound of the loops didn`t sound good to my ears,so I created new loops.\r\nI used Audacity,Audials and Magix"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:52",
+   "id": "temple.freesound.167275",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "shakuhachi bells",
+   "target": {
+    "lead": "shakuhachi"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/500/500767_10350281-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "500767",
+    "url": "https://freesound.org/people/PhonosUPF/sounds/500767/",
+    "author": "PhonosUPF"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "shakuhachi",
+    "tags": [
+     "bells",
+     "shakuhachi",
+     "transformation"
+    ],
+    "duration_s": 31.9123,
+    "downloads": 118,
+    "rating": 4.666666666666667,
+    "description": "shakuhachi processed samples by stretching"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:52",
+   "id": "temple.freesound.500767",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Big Singing Bowl",
+   "target": {
+    "lead": "bowls"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/116/116315_2061858-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "116315",
+    "url": "https://freesound.org/people/Garuda1982/sounds/116315/",
+    "author": "Garuda1982"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "singing bowl",
+    "tags": [
+     "bowl",
+     "buddhist",
+     "chant",
+     "fieldrecording",
+     "puja",
+     "religious",
+     "singing",
+     "tantra",
+     "tantric",
+     "tibetan",
+     "warm",
+     "yoga"
+    ],
+    "duration_s": 43.4228,
+    "downloads": 5844,
+    "rating": 4.58421052631579,
+    "description": "sound of a Tibetan singing bowl. diameter of bowl is 30 cm.\nrecorded with a zoom h2.\n\nIf you’re interested in how and where these sounds were recorded, feel free to check out my YouTube channel. I share behind-the-scenes moments, recording locations, and a glimpse into the process of capturing these soundscapes.\n<a href=\"https://www.youtube.com/@soundhole5498\" rel=\"nofollow\">https://www.youtube.co"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:53",
+   "id": "temple.freesound.116315",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "SingingBowl.wav",
+   "target": {
+    "lead": "bowls"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/48/48325_557478-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "48325",
+    "url": "https://freesound.org/people/Monkay/sounds/48325/",
+    "author": "Monkay"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "singing bowl",
+    "tags": [
+     "bowl",
+     "gong",
+     "singing"
+    ],
+    "duration_s": 60.0,
+    "downloads": 4751,
+    "rating": 4.564285714285714,
+    "description": "This is the sound of a brass \"singing bowl\" being struck by a soft mallet."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:53",
+   "id": "temple.freesound.48325",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Tibetan singing bowl",
+   "target": {
+    "lead": "bowls"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/400/400819_4118562-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "400819",
+    "url": "https://freesound.org/people/enhuber/sounds/400819/",
+    "author": "enhuber"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "singing bowl",
+    "tags": [
+     "Tibetan",
+     "Tibetan-singing-bowl",
+     "bowl",
+     "singing"
+    ],
+    "duration_s": 85.6153,
+    "downloads": 4748,
+    "rating": 4.653333333333333,
+    "description": "Singing bowl"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:53",
+   "id": "temple.freesound.400819",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Tibetan Singing Bowls.wav",
+   "target": {
+    "lead": "bowls"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/161/161478_2908654-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "161478",
+    "url": "https://freesound.org/people/phluidbox/sounds/161478/",
+    "author": "phluidbox"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "singing bowl",
+    "tags": [
+     "bowls",
+     "singing",
+     "tibetan"
+    ],
+    "duration_s": 109.401,
+    "downloads": 3735,
+    "rating": 4.796296296296297,
+    "description": "recorded from Tibetan singing bowls"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:53",
+   "id": "temple.freesound.161478",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "singing bell hit 2.wav",
+   "target": {
+    "lead": "bowls"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/202/202017_1992412-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "202017",
+    "url": "https://freesound.org/people/ryancacophony/sounds/202017/",
+    "author": "ryancacophony"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "singing bowl",
+    "tags": [
+     "bell",
+     "bowl",
+     "meditation",
+     "ring",
+     "ringong",
+     "singing",
+     "singing-bowl",
+     "tibetan"
+    ],
+    "duration_s": 43.3846,
+    "downloads": 3734,
+    "rating": 4.571428571428571,
+    "description": "hitting my singing bowl"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:53",
+   "id": "temple.freesound.202017",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "singing bowl sing.wav",
+   "target": {
+    "lead": "bowls"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/202/202004_1992412-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "202004",
+    "url": "https://freesound.org/people/ryancacophony/sounds/202004/",
+    "author": "ryancacophony"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "singing bowl",
+    "tags": [
+     "bell",
+     "bowl",
+     "meditation",
+     "ring",
+     "ringong",
+     "sing",
+     "singing",
+     "singing-bowl",
+     "tibetan"
+    ],
+    "duration_s": 39.2308,
+    "downloads": 3461,
+    "rating": 4.59375,
+    "description": "Making my singing bowl sing"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:53",
+   "id": "temple.freesound.202004",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Harmony Bell",
+   "target": {
+    "lead": "bowls"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/400/400605_4067257-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "400605",
+    "url": "https://freesound.org/people/newagesoup/sounds/400605/",
+    "author": "newagesoup"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "singing bowl",
+    "tags": [
+     "bowl",
+     "mantra",
+     "meditation",
+     "monk",
+     "monks",
+     "oh",
+     "ohm",
+     "om",
+     "sing",
+     "spirit",
+     "spiritual",
+     "stretch",
+     "sustain",
+     "sustained",
+     "tibet",
+     "tibetan",
+     "tibetan-singing-bowl"
+    ],
+    "duration_s": 21.1288,
+    "downloads": 2853,
+    "rating": 4.683333333333334,
+    "description": "A hit of my tibetan singing bowl."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:53",
+   "id": "temple.freesound.400605",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Tai O ppl preparing dinner.wav",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/82/82814_519220-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "82814",
+    "url": "https://freesound.org/people/soloan/sounds/82814/",
+    "author": "soloan"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "wooden fish",
+    "tags": [
+     "dinner",
+     "hong-kong",
+     "tai-o"
+    ],
+    "duration_s": 48.5,
+    "downloads": 194,
+    "rating": 5.0,
+    "description": "Stereo recording of a dog bark in Tai O, Hong Kong. Tai O is a small fishing village.  People are preparing table for dinner.  The dinner table is set on the wooden bridge that connects all the huts on the river together.  Living in the huts in Tai O is almost like living under no roof.  One cannot expect any privacy here.  Everybody nearby hear exactly what you are doing at any specific moments. "
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:53",
+   "id": "temple.freesound.82814",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Pier Walk Montage",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/797/797990_9822761-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "797990",
+    "url": "https://freesound.org/people/etno3esmuc/sounds/797990/",
+    "author": "etno3esmuc"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "wooden fish",
+    "tags": [
+     "boat",
+     "creakingwood",
+     "harbor",
+     "montage",
+     "pier",
+     "sea",
+     "seagulls",
+     "walking"
+    ],
+    "duration_s": 78.6344,
+    "downloads": 113,
+    "rating": 5.0,
+    "description": "This audio is a montage of different seaside sounds which try to recreate the feeling of walking along a wooden pier. With just a few sounds, the listener can hear their own steps across the pier, as well as some seagulls begging for fish, a passing fishing boat and the voices of the crew, as well as the constant breaking of waves on the nearby shore.\n\nThe sounds used are:\n-Own recording of steps "
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:53",
+   "id": "temple.freesound.797990",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Meditation Bowls",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/473/473813_2979910-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "473813",
+    "url": "https://freesound.org/people/Sandhwani/sounds/473813/",
+    "author": "Sandhwani"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "temple bell",
+    "tags": [
+     "Bell",
+     "Temple",
+     "bowl",
+     "meditation",
+     "singing-bowl",
+     "tibetan"
+    ],
+    "duration_s": 110.4,
+    "downloads": 4143,
+    "rating": 4.5,
+    "description": "Meditation bowl sound for calmness and spirituality"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:55",
+   "id": "temple.freesound.473813",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "TIBETAN BOWL - 1",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/518/518705_8031303-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "518705",
+    "url": "https://freesound.org/people/SamuelGremaud/sounds/518705/",
+    "author": "SamuelGremaud"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "temple bell",
+    "tags": [
+     "asia",
+     "asian",
+     "bell",
+     "bol",
+     "bowl",
+     "buddhism",
+     "buddhist",
+     "ding",
+     "dong",
+     "gong",
+     "harmonic",
+     "meditation",
+     "nepal",
+     "ring",
+     "ringing",
+     "singing",
+     "singing-bowl",
+     "temple",
+     "tibet",
+     "tibetan"
+    ],
+    "duration_s": 60.3823,
+    "downloads": 2283,
+    "rating": 4.819277108433735,
+    "description": "Sound of traditional Tibetan singing bowl. Sound recorded with a ZOOM H4N Pro.\n\nSon d’un bol tibétain traditionnel. Son enregistré avec un ZOOM H4N Pro.\n\nMy sounds are licensed under the Creative Commons 0 License but it would be a pleasure for me to hear your work so doesn’t hesitate to comment or to send me a message with your work :)"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:55",
+   "id": "temple.freesound.518705",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "TIBETAN BOWL - 2",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/518/518704_8031303-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "518704",
+    "url": "https://freesound.org/people/SamuelGremaud/sounds/518704/",
+    "author": "SamuelGremaud"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "temple bell",
+    "tags": [
+     "asia",
+     "asian",
+     "bell",
+     "bol",
+     "bowl",
+     "buddhism",
+     "buddhist",
+     "ding",
+     "dong",
+     "gong",
+     "harmonic",
+     "meditation",
+     "nepal",
+     "ring",
+     "ringing",
+     "singing",
+     "singing-bowl",
+     "temple",
+     "tibet",
+     "tibetan"
+    ],
+    "duration_s": 49.5552,
+    "downloads": 1886,
+    "rating": 4.848484848484849,
+    "description": "Sound of traditional Tibetan singing bowl. Sound recorded with a ZOOM H4N Pro.\n\nSon d’un bol tibétain traditionnel. Son enregistré avec un ZOOM H4N Pro.\n\nMy sounds are licensed under the Creative Commons 0 License but it would be a pleasure for me to hear your work so doesn’t hesitate to comment or to send me a message with your work :)"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:55",
+   "id": "temple.freesound.518704",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "TIBETAN BOWL - 4",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/518/518702_8031303-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "518702",
+    "url": "https://freesound.org/people/SamuelGremaud/sounds/518702/",
+    "author": "SamuelGremaud"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "temple bell",
+    "tags": [
+     "asia",
+     "asian",
+     "bell",
+     "bol",
+     "bowl",
+     "buddhism",
+     "buddhist",
+     "ding",
+     "dong",
+     "gong",
+     "harmonic",
+     "meditation",
+     "nepal",
+     "ring",
+     "ringing",
+     "singing",
+     "singing-bowl",
+     "temple",
+     "tibet",
+     "tibetan"
+    ],
+    "duration_s": 35.6596,
+    "downloads": 1559,
+    "rating": 4.75,
+    "description": "Sound of traditional Tibetan singing bowl. Sound recorded with a ZOOM H4N Pro.\n\nSon d’un bol tibétain traditionnel. Son enregistré avec un ZOOM H4N Pro.\n\nMy sounds are licensed under the Creative Commons 0 License but it would be a pleasure for me to hear your work so doesn’t hesitate to comment or to send me a message with your work :)"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:55",
+   "id": "temple.freesound.518702",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "TIBETAN BOWL - 5",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/518/518706_8031303-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "518706",
+    "url": "https://freesound.org/people/SamuelGremaud/sounds/518706/",
+    "author": "SamuelGremaud"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "temple bell",
+    "tags": [
+     "asia",
+     "asian",
+     "bell",
+     "bol",
+     "bowl",
+     "buddhism",
+     "buddhist",
+     "ding",
+     "dong",
+     "gong",
+     "harmonic",
+     "meditation",
+     "nepal",
+     "ring",
+     "ringing",
+     "singing",
+     "singing-bowl",
+     "temple",
+     "tibet",
+     "tibetan"
+    ],
+    "duration_s": 35.1643,
+    "downloads": 1500,
+    "rating": 4.85,
+    "description": "Sound of traditional Tibetan singing bowl. Sound recorded with a ZOOM H4N Pro.\n\nSon d’un bol tibétain traditionnel. Son enregistré avec un ZOOM H4N Pro.\n\nMy sounds are licensed under the Creative Commons 0 License but it would be a pleasure for me to hear your work so doesn’t hesitate to comment or to send me a message with your work :)"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:55",
+   "id": "temple.freesound.518706",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Montbell (Bonshō) von Japan",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/397/397352_3200265-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "397352",
+    "url": "https://freesound.org/people/Vurca/sounds/397352/",
+    "author": "Vurca"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "temple bell",
+    "tags": [
+     "asia",
+     "bell",
+     "bong",
+     "buddah",
+     "clang",
+     "clanging",
+     "gong",
+     "hit",
+     "impact",
+     "iron",
+     "japan",
+     "metal",
+     "metallic",
+     "percussion",
+     "religion",
+     "ring",
+     "ringing",
+     "shintoism",
+     "steel",
+     "strike"
+    ],
+    "duration_s": 29.49,
+    "downloads": 1443,
+    "rating": 4.714285714285714,
+    "description": "Bonshō von Japan (large bell in the temples of the Mountains) recorded in March 2017 in Hida no Sato Village near Takayama. \r\n\r\nNice spectrum shape. My regret is that tourist ruined the take but it's fine. \r\n\r\nRecorded with Zoom H4n, front microphone \r\n\r\nLicence Creative Commons, feel free to use"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:55",
+   "id": "temple.freesound.397352",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Shiva Bells.wav",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/34/34870_311859-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "34870",
+    "url": "https://freesound.org/people/grololo/sounds/34870/",
+    "author": "grololo"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "temple bell",
+    "tags": [
+     "bells",
+     "india",
+     "instruments",
+     "traditionnal"
+    ],
+    "duration_s": 30.02,
+    "downloads": 1377,
+    "rating": 3.9722222222222223,
+    "description": "Hindus people ringing bells hanged on a tree (a way to pray Shiva), in an outdoor Temple, in Assam State, India.Recorded during the making of the documentary film I was directing (February 2006), on a DVCam tape, using a Sony video camera PD170, and a Neumann KMR 81 microphone."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:55",
+   "id": "temple.freesound.34870",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "TIBETAN BOWL - 3",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/518/518703_8031303-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "518703",
+    "url": "https://freesound.org/people/SamuelGremaud/sounds/518703/",
+    "author": "SamuelGremaud"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "temple bell",
+    "tags": [
+     "asia",
+     "asian",
+     "bell",
+     "bol",
+     "bowl",
+     "buddhism",
+     "buddhist",
+     "ding",
+     "dong",
+     "gong",
+     "harmonic",
+     "meditation",
+     "nepal",
+     "ring",
+     "ringing",
+     "singing",
+     "singing-bowl",
+     "temple",
+     "tibet",
+     "tibetan"
+    ],
+    "duration_s": 52.5398,
+    "downloads": 1314,
+    "rating": 4.725,
+    "description": "Sound of traditional Tibetan singing bowl. Sound recorded with a ZOOM H4N Pro.\n\nSon d’un bol tibétain traditionnel. Son enregistré avec un ZOOM H4N Pro.\n\nMy sounds are licensed under the Creative Commons 0 License but it would be a pleasure for me to hear your work so doesn’t hesitate to comment or to send me a message with your work :)"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:55",
+   "id": "temple.freesound.518703",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Relaxation Sound.wav",
+   "target": {
+    "lead": "bowls"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/514/514386_7725225-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "514386",
+    "url": "https://freesound.org/people/Kevin_Manickam/sounds/514386/",
+    "author": "Kevin_Manickam"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "tibetan bowl",
+    "tags": [
+     "Tibetan",
+     "bowl",
+     "calm",
+     "gong",
+     "mind",
+     "music",
+     "relax",
+     "relaxation",
+     "singing",
+     "singing-bowl",
+     "soothing",
+     "sound"
+    ],
+    "duration_s": 305.833,
+    "downloads": 2730,
+    "rating": 4.02,
+    "description": "A simple Meditation relaxation Music.\n\nig: kevin_manickam\n\nCredit \"Kevin Manickam\" if used in visual projects. Thanks\n\n\nAlso do check out Youtube :\n<a href=\"https://www.youtube.com/watch?v=Rs3_3pm7twA&amp;list=RDRs3_3pm7twA&amp;index=1\" rel=\"nofollow\">https://www.youtube.com/watch?v=Rs3_3pm7twA&amp;list=RDRs3_3pm7twA&amp;index=1</a>\n<a href=\"https://www.youtube.com/watch?v=vhKnnMV3e4s&amp;list=RDR"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:55",
+   "id": "temple.freesound.514386",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "zenkojibells_norm.wav",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/514/514135_976024-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "514135",
+    "url": "https://freesound.org/people/earthmonkey1/sounds/514135/",
+    "author": "earthmonkey1"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "buddhist temple ambience",
+    "tags": [
+     "Japan",
+     "ambiance",
+     "ambient",
+     "bells",
+     "birds",
+     "buddhist",
+     "field-recording",
+     "landscape",
+     "nature"
+    ],
+    "duration_s": 364.794,
+    "downloads": 319,
+    "rating": 4.4,
+    "description": "A field recording of the Japanese landscape, recorded at Sakaori, Yamanashi at around 6AM in March. General ambience and birdsong. From around 1:30 you can hear the bells of Zenkoji temple in the distance.\nRecorded with a Zoom H4n and normalised."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:56",
+   "id": "temple.freesound.514135",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Buddhist temple hum 02",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/468/468041_2978883-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "468041",
+    "url": "https://freesound.org/people/rucisko/sounds/468041/",
+    "author": "rucisko"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "buddhist temple ambience",
+    "tags": [
+     "Buddhist",
+     "Kathmandu",
+     "Nepal",
+     "around",
+     "asia",
+     "bell",
+     "bells",
+     "buddha",
+     "buddhism",
+     "buddhistm",
+     "busy",
+     "chant",
+     "chanting",
+     "chatting",
+     "hum",
+     "mantra",
+     "medidate",
+     "monastery",
+     "monk",
+     "monks"
+    ],
+    "duration_s": 147.522,
+    "downloads": 273,
+    "rating": 5.0,
+    "description": "Everyday ambience recorded at Swayambhunath Stupa, also known simply as monkey temple, in Kathmandu, Nepal. Monks chanting their mantras, bells ringing, and people walking by &amp; chatting. Place of somewhat peaceful clutter."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:56",
+   "id": "temple.freesound.468041",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Temple Chanting and Coin Donations Tossed into Urns",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/473/473789_288104-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "473789",
+    "url": "https://freesound.org/people/timothyd4y/sounds/473789/",
+    "author": "timothyd4y"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "buddhist temple ambience",
+    "tags": [
+     "ambience",
+     "buddhist",
+     "chant",
+     "chanting",
+     "coins",
+     "crowd",
+     "donations",
+     "field-recording",
+     "japan",
+     "money",
+     "monk",
+     "prayer",
+     "religion",
+     "religious",
+     "temple",
+     "tokyo"
+    ],
+    "duration_s": 65.9331,
+    "downloads": 139,
+    "rating": 0.0,
+    "description": "Stereo recording inside a large temple space. Coins are getting tossed into large urns and there is a monk chanting in the distance."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:56",
+   "id": "temple.freesound.473789",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Buddhist temple hum 01",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/464/464459_2978883-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "464459",
+    "url": "https://freesound.org/people/rucisko/sounds/464459/",
+    "author": "rucisko"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "buddhist temple ambience",
+    "tags": [
+     "Bengal",
+     "Buddhist",
+     "Darjeeling",
+     "India",
+     "West",
+     "around",
+     "buddhism",
+     "busy",
+     "chatting",
+     "hum",
+     "monastery",
+     "monk",
+     "monks",
+     "pray",
+     "running",
+     "temple",
+     "tibetan"
+    ],
+    "duration_s": 121.028,
+    "downloads": 119,
+    "rating": 2.6666666666666665,
+    "description": "Ambience of typical day behind the walls of Buddhist temple in Darjeeling. Monks running around, chatting, chilling and doing their general monky bussiness :). Shot with Zoom H4n + Oktava MK012."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:56",
+   "id": "temple.freesound.464459",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "052016 maruyama shrine.mp3",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/390/390290_6132202-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "390290",
+    "url": "https://freesound.org/people/pflanigan/sounds/390290/",
+    "author": "pflanigan"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "buddhist temple ambience",
+    "tags": [
+     "ambience",
+     "buddhist",
+     "chant",
+     "field-recording",
+     "japan",
+     "monastery",
+     "sapporo",
+     "shrine",
+     "temple"
+    ],
+    "duration_s": 200.138,
+    "downloads": 86,
+    "rating": 5.0,
+    "description": "shrine in Maruyama Koen"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:56",
+   "id": "temple.freesound.390290",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "church bells.wav",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/36/36628_35711-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "36628",
+    "url": "https://freesound.org/people/Robin%20Whittaker/sounds/36628/",
+    "author": "Robin Whittaker"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "monastery",
+    "tags": [
+     "bells",
+     "church",
+     "field-recording",
+     "monastery",
+     "voices"
+    ],
+    "duration_s": 149.351,
+    "downloads": 2948,
+    "rating": 4.056818181818182,
+    "description": "High quality mono recording of Swiss Catholic monastery bells at Einsiedeln. Recorded direct to Soundforge from microphones placed in the 2 towers, one radio mic and the other wired. Record format 16bit 44.1KHz.\nRecorded during the setup for Weltheater 2007"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:57",
+   "id": "temple.freesound.36628",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Tibetan nuns monlam chant prayers bodgaya ཨོཾ་མ་ཎི་པདྨེ་ཧཱུྃ",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/98/98846_45941-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "98846",
+    "url": "https://freesound.org/people/djgriffin/sounds/98846/",
+    "author": "djgriffin"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "monastery",
+    "tags": [
+     "bodgaya",
+     "bodhgaya",
+     "buddha",
+     "buddhist",
+     "chanting",
+     "dorjeden",
+     "gaya",
+     "mahabodhi",
+     "mantra",
+     "meditation",
+     "monastery",
+     "monlam",
+     "nuns",
+     "practice",
+     "praying",
+     "singing",
+     "temple",
+     "tibet",
+     "tibetan"
+    ],
+    "duration_s": 330.126,
+    "downloads": 2907,
+    "rating": 4.512195121951219,
+    "description": "dr1 field recording of gelug nuns at monlam pray for world peace festival at the mahabodhi tree in bodhgaya, india.\n\nཨོཾ་མ་ཎི་པདྨེ་ཧཱུྃ"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:57",
+   "id": "temple.freesound.98846",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "sfx_monk_pray.wav",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/378/378046_2341984-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "378046",
+    "url": "https://freesound.org/people/bajko/sounds/378046/",
+    "author": "bajko"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "monastery",
+    "tags": [
+     "Buddha",
+     "Buddhism",
+     "Thai",
+     "chant",
+     "mantra",
+     "meditate",
+     "meditation",
+     "monastery",
+     "monk",
+     "monks",
+     "pray",
+     "prayer",
+     "religious"
+    ],
+    "duration_s": 141.08,
+    "downloads": 1160,
+    "rating": 4.642857142857143,
+    "description": "Monk pray in Thailand. Recorded by Olympus LS-11."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:57",
+   "id": "temple.freesound.378046",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Thai Chanting.flac",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/275/275676_5287858-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "275676",
+    "url": "https://freesound.org/people/razajac/sounds/275676/",
+    "author": "razajac"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "monastery",
+    "tags": [
+     "Thai",
+     "Thailand",
+     "buddhist",
+     "chant",
+     "chanting",
+     "field-recording",
+     "monastery",
+     "monk",
+     "monks",
+     "prayer",
+     "religion",
+     "religious"
+    ],
+    "duration_s": 612.513,
+    "downloads": 783,
+    "rating": 4.875,
+    "description": "Recorded this on an afternoon in the Fall of 2014 at a Buddhist monastery in a small coastal town outside Bangkok, derived from video taken by a Samsung Galaxy S3. At prayer time, the monks assemble and one monk leads with a microphone. This recording reflects the somewhat tinny EQ of that sound system, and also includes some dimly-heard background noise from the outside environment (e.g., passing"
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:57",
+   "id": "temple.freesound.275676",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "monks_mantra.wav",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/499/499682_10829062-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "499682",
+    "url": "https://freesound.org/people/isohoo/sounds/499682/",
+    "author": "isohoo"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "monastery",
+    "tags": [
+     "Nepal",
+     "buddhism",
+     "ceremony",
+     "drums",
+     "field-recording",
+     "mantra",
+     "monastery",
+     "monk",
+     "monks"
+    ],
+    "duration_s": 36.5487,
+    "downloads": 686,
+    "rating": 4.875,
+    "description": "Monks practice their ceremony in a monastery in Nepal. They repeat a mantra and use drums. Recorded with zoom H2."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:57",
+   "id": "temple.freesound.499682",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Buddhist Monks calling to prayer",
+   "target": {},
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/401/401910_1441734-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "401910",
+    "url": "https://freesound.org/people/Lenguaverde/sounds/401910/",
+    "author": "Lenguaverde"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "monastery",
+    "tags": [
+     "Asia",
+     "Buddha",
+     "Buddhism",
+     "Buddhist",
+     "Chant",
+     "China",
+     "Labrang",
+     "Monastery",
+     "Monks",
+     "Religious",
+     "Tibet",
+     "Tibetan",
+     "Xiahe",
+     "monk"
+    ],
+    "duration_s": 301.797,
+    "downloads": 672,
+    "rating": 4.647058823529412,
+    "description": "At Labrang Monastery, in Xiahe, Northeast of Amdo province, in Tibet -after the Chinese occupation, the town, Xiahe, is now part of Gansu province-, at least 200 Buddhist monks make the call to prayer. You will hear around minute 1, and then after two more minutes, a particular howling. Because this is a ceremony open to the public, there are some voices around, mostly Mandarin speakers. Recorded "
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:37:57",
+   "id": "temple.freesound.401910",
+   "status": "new"
+  },
+  {
+   "type": "temple",
+   "kind": "reference",
+   "name": "Monk Chanting",
+   "target": {
+    "lead": "chant"
+   },
+   "prompt": null,
+   "prompt_history": [],
+   "file": null,
+   "preview_url": "https://cdn.freesound.org/previews/473/473790_288104-hq.mp3",
+   "source": {
+    "name": "freesound",
+    "ref": "473790",
+    "url": "https://freesound.org/people/timothyd4y/sounds/473790/",
+    "author": "timothyd4y"
+   },
+   "license": {
+    "name": "CC0",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "shippable": true
+   },
+   "provenance": {
+    "query": "monks chanting",
+    "tags": [
+     "chanting",
+     "fleid-recording",
+     "japan",
+     "monk",
+     "prauer",
+     "shrine",
+     "temple",
+     "tokyo"
+    ],
+    "duration_s": 58.2931,
+    "downloads": 834,
+    "rating": 4.714285714285714,
+    "description": "Stereo recording of a monk chanting inside a large temple space."
+   },
+   "tracks": [],
+   "created": "2026-12-13T19:38:37",
+   "id": "temple.freesound.473790",
+   "status": "new"
+  }
+ ]
+}

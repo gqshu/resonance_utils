@@ -1,0 +1,893 @@
+{
+ "schema": 1,
+ "type": "jazz",
+ "candidates": [
+  {
+   "type": "jazz",
+   "kind": "prompt",
+   "name": "bnb lounge",
+   "target": {
+    "energy": "calm"
+   },
+   "prompt": "A late-night slow jazz quartet - soft brushed-drum swing, a warm upright bass walking gently underneath, a Rhodes electric piano comping soft chords, and a muted trumpet playing an unhurried, tender melody, close and intimate like a dim, half-empty room. A clear, pleasant melody plays over a slow chord progression underneath: a short singable phrase of a few notes, played, then answered, then varied and returned to, with the chords beneath it changing audibly every few bars and the bass note moving with them, always resolving warmly. Full but unhurried: three or four gentle layers sounding together, chords and notes overlapping and sustaining into one another with no gaps or empty stretches, always consonant and easy to listen to. Calm, settled and easy rather than sleepy - spacious and unhurried, gently absorbing without ever asking for attention, the kind of thing that can sit underneath an hour of rest, meditation or quiet unwinding without ever feeling urgent.",
+   "prompt_history": [],
+   "file": null,
+   "preview_url": null,
+   "source": {
+    "name": "bnb",
+    "ref": "lounge",
+    "url": null,
+    "author": null
+   },
+   "license": {
+    "name": "original prompt",
+    "url": null,
+    "shippable": true
+   },
+   "provenance": {
+    "note": "bnb unwind.lounge (relax); prompt wording tuned on Stable Audio 3 renders in bnb"
+   },
+   "tracks": [],
+   "created": "2026-12-13T14:00:56",
+   "id": "jazz.bnb.lounge",
+   "status": "new",
+   "samples": [
+    {
+     "file": "samples/bnb_lounge_e7db37eb_s1.m4a",
+     "seed": 1,
+     "prompt_hash": "e7db37eb",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:03:47",
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 11.2,
+      "low_share": 0.45
+     }
+    },
+    {
+     "file": "samples/bnb_lounge_e7db37eb_s2.m4a",
+     "seed": 2,
+     "prompt_hash": "e7db37eb",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:03:49",
+     "metrics": {
+      "quiet_s": 3,
+      "range_db": 23.2,
+      "low_share": 0.56
+     }
+    },
+    {
+     "file": "samples/bnb_lounge_e7db37eb_s3.m4a",
+     "seed": 3,
+     "prompt_hash": "e7db37eb",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:03:51",
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 8.9,
+      "low_share": 0.38
+     }
+    }
+   ]
+  },
+  {
+   "type": "jazz",
+   "kind": "prompt",
+   "name": "popular: late night jazz",
+   "target": {
+    "energy": "calm"
+   },
+   "prompt": "A late-night slow jazz quartet - soft brushed-drum swing, a warm upright bass walking gently underneath, a Rhodes electric piano comping soft chords, and a muted trumpet playing an unhurried, tender melody, close and intimate like a dim, half-empty room. Its character: downtempo, trip hop, jazz, acid jazz. A clear, pleasant melody plays over a slow chord progression underneath: a short singable phrase of a few notes, played, then answered, then varied and returned to, with the chords beneath it changing audibly every few bars and the bass note moving with them, always resolving warmly. Full but unhurried: three or four gentle layers sounding together, chords and notes overlapping and sustaining into one another with no gaps or empty stretches, always consonant and easy to listen to. Calm, settled and easy rather than sleepy - spacious and unhurried, gently absorbing without ever asking for attention, the kind of thing that can sit underneath an hour of rest, meditation or quiet unwinding without ever feeling urgent.",
+   "prompt_history": [],
+   "file": null,
+   "preview_url": null,
+   "source": {
+    "name": "deezer+musicbrainz",
+    "ref": "late night jazz",
+    "url": "https://www.deezer.com/search/late%20night%20jazz",
+    "author": null
+   },
+   "license": {
+    "name": "metadata only",
+    "url": null,
+    "shippable": true
+   },
+   "provenance": {
+    "query": "late night jazz",
+    "n_tracks": 15,
+    "tags": [
+     "downtempo",
+     "trip hop",
+     "jazz",
+     "acid jazz"
+    ],
+    "bpm_median": null,
+    "note": "drawn from the metadata of popular tracks; no audio was fetched"
+   },
+   "tracks": [
+    {
+     "title": "Late Night Jazz",
+     "artist": "Gramatik",
+     "rank": 295332,
+     "bpm": null,
+     "duration_s": 273,
+     "url": "https://www.deezer.com/track/2596227742",
+     "tags": [
+      "electronic",
+      "downtempo",
+      "trip hop",
+      "jazz",
+      "acid jazz"
+     ]
+    },
+    {
+     "title": "Late Night Jazz",
+     "artist": "Gramatik",
+     "rank": 237000,
+     "bpm": null,
+     "duration_s": 273,
+     "url": "https://www.deezer.com/track/2594899392",
+     "tags": []
+    },
+    {
+     "title": "Late Night Jazz Session for Soft Vibes and Gentle Reflection",
+     "artist": "Lofi Jazz Terrace",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 142,
+     "url": "https://www.deezer.com/track/4456090462",
+     "tags": []
+    },
+    {
+     "title": "Late Night Jazz Session",
+     "artist": "Smooth Jazz Table Mug",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 146,
+     "url": "https://www.deezer.com/track/4465993032",
+     "tags": []
+    },
+    {
+     "title": "Leise rieselt der Schnee – Late Night Jazz",
+     "artist": "Bossi Records",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 134,
+     "url": "https://www.deezer.com/track/4473035002",
+     "tags": []
+    },
+    {
+     "title": "Late Night Jazz Session",
+     "artist": "Smooth Jazz Table Mug",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 146,
+     "url": "https://www.deezer.com/track/4463981802",
+     "tags": []
+    },
+    {
+     "title": "Late Night Jazz Hop",
+     "artist": "LIBRARY NERD",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 172,
+     "url": "https://www.deezer.com/track/4476046782",
+     "tags": []
+    },
+    {
+     "title": "Bossa Chillout",
+     "artist": "Late Night Jazz Club",
+     "rank": 91756,
+     "bpm": null,
+     "duration_s": 82,
+     "url": "https://www.deezer.com/track/1056615632",
+     "tags": []
+    },
+    {
+     "title": "Late Night Jazz Cafe",
+     "artist": "Soul Jazz Instrumental Cafe",
+     "rank": 81697,
+     "bpm": null,
+     "duration_s": 136,
+     "url": "https://www.deezer.com/track/639333192",
+     "tags": []
+    },
+    {
+     "title": "Late Night Jazz",
+     "artist": "Smooth Jazz & Relaxing Piano Music",
+     "rank": 67003,
+     "bpm": null,
+     "duration_s": 218,
+     "url": "https://www.deezer.com/track/495659602",
+     "tags": []
+    },
+    {
+     "title": "The Dry Cleaner",
+     "artist": "Late Night Jazz Club",
+     "rank": 37240,
+     "bpm": null,
+     "duration_s": 95,
+     "url": "https://www.deezer.com/track/1056615512",
+     "tags": []
+    },
+    {
+     "title": "Jazzy Trio",
+     "artist": "Late Night Jazz Club",
+     "rank": 31782,
+     "bpm": null,
+     "duration_s": 94,
+     "url": "https://www.deezer.com/track/1056615582",
+     "tags": []
+    },
+    {
+     "title": "Late Night Jazz",
+     "artist": "Blues Evening Club",
+     "rank": 25405,
+     "bpm": null,
+     "duration_s": 176,
+     "url": "https://www.deezer.com/track/409287612",
+     "tags": []
+    },
+    {
+     "title": "Late Night Jazz",
+     "artist": "Easy Deviance",
+     "rank": 18287,
+     "bpm": null,
+     "duration_s": 169,
+     "url": "https://www.deezer.com/track/2159936547",
+     "tags": []
+    },
+    {
+     "title": "Late Night Jazz Christmas Lounge",
+     "artist": "Jazzy Christmas",
+     "rank": 7784,
+     "bpm": null,
+     "duration_s": 222,
+     "url": "https://www.deezer.com/track/3706197122",
+     "tags": []
+    }
+   ],
+   "created": "2026-12-13T14:01:13",
+   "id": "jazz.deezer.late-night-jazz",
+   "status": "new",
+   "samples": [
+    {
+     "file": "samples/deezer_late-night-jazz_1e26e2df_s1.m4a",
+     "seed": 1,
+     "prompt_hash": "1e26e2df",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:03:53",
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 9.2,
+      "low_share": 0.47
+     }
+    },
+    {
+     "file": "samples/deezer_late-night-jazz_1e26e2df_s2.m4a",
+     "seed": 2,
+     "prompt_hash": "1e26e2df",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:03:55",
+     "metrics": {
+      "quiet_s": 2,
+      "range_db": 27.1,
+      "low_share": 0.69
+     }
+    },
+    {
+     "file": "samples/deezer_late-night-jazz_1e26e2df_s3.m4a",
+     "seed": 3,
+     "prompt_hash": "1e26e2df",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:03:57",
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 7.2,
+      "low_share": 0.51
+     }
+    }
+   ]
+  },
+  {
+   "type": "jazz",
+   "kind": "prompt",
+   "name": "popular: jazz ballad piano",
+   "target": {
+    "energy": "calm"
+   },
+   "prompt": "A late-night slow jazz quartet - soft brushed-drum swing, a warm upright bass walking gently underneath, a Rhodes electric piano comping soft chords, and a muted trumpet playing an unhurried, tender melody, close and intimate like a dim, half-empty room. A clear, pleasant melody plays over a slow chord progression underneath: a short singable phrase of a few notes, played, then answered, then varied and returned to, with the chords beneath it changing audibly every few bars and the bass note moving with them, always resolving warmly. Full but unhurried: three or four gentle layers sounding together, chords and notes overlapping and sustaining into one another with no gaps or empty stretches, always consonant and easy to listen to. Calm, settled and easy rather than sleepy - spacious and unhurried, gently absorbing without ever asking for attention, the kind of thing that can sit underneath an hour of rest, meditation or quiet unwinding without ever feeling urgent.",
+   "prompt_history": [],
+   "file": null,
+   "preview_url": null,
+   "source": {
+    "name": "deezer+musicbrainz",
+    "ref": "jazz ballad piano",
+    "url": "https://www.deezer.com/search/jazz%20ballad%20piano",
+    "author": null
+   },
+   "license": {
+    "name": "metadata only",
+    "url": null,
+    "shippable": true
+   },
+   "provenance": {
+    "query": "jazz ballad piano",
+    "n_tracks": 10,
+    "tags": [],
+    "bpm_median": null,
+    "note": "drawn from the metadata of popular tracks; no audio was fetched"
+   },
+   "tracks": [
+    {
+     "title": "Romantic Ballad",
+     "artist": "AJP Relaxing Jazz Piano",
+     "rank": 144392,
+     "bpm": null,
+     "duration_s": 226,
+     "url": "https://www.deezer.com/track/1365083162",
+     "tags": []
+    },
+    {
+     "title": "Georgia On My Mind",
+     "artist": "Clark Younger",
+     "rank": 137811,
+     "bpm": null,
+     "duration_s": 221,
+     "url": "https://www.deezer.com/track/504841452",
+     "tags": []
+    },
+    {
+     "title": "Jazz ballad piano",
+     "artist": "노버트 이요",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 275,
+     "url": "https://www.deezer.com/track/3662554382",
+     "tags": []
+    },
+    {
+     "title": "Falling Leaves, Heavy Eyelids (Midnight Jazz Ballad, Intimate Felt Piano & Soft Rhythm, Gentle Hibernate)",
+     "artist": "Healing lounge",
+     "rank": 90119,
+     "bpm": null,
+     "duration_s": 269,
+     "url": "https://www.deezer.com/track/4456165232",
+     "tags": []
+    },
+    {
+     "title": "Lazy French Ballad",
+     "artist": "French Piano Jazz Music Oasis",
+     "rank": 88477,
+     "bpm": null,
+     "duration_s": 0,
+     "url": "https://www.deezer.com/track/1433746962",
+     "tags": []
+    },
+    {
+     "title": "Pretty Jazz Piano Ballad",
+     "artist": "Jazz Italiano Del Ristorante",
+     "rank": 68863,
+     "bpm": null,
+     "duration_s": 104,
+     "url": "https://www.deezer.com/track/1187303582",
+     "tags": []
+    },
+    {
+     "title": "Jupiter's Refined Rhythm",
+     "artist": "Erickson Beatlets",
+     "rank": 51298,
+     "bpm": null,
+     "duration_s": 127,
+     "url": "https://www.deezer.com/track/3109267481",
+     "tags": []
+    },
+    {
+     "title": "Walk On By",
+     "artist": "Sonya O'Malley",
+     "rank": 42124,
+     "bpm": null,
+     "duration_s": 166,
+     "url": "https://www.deezer.com/track/504841402",
+     "tags": []
+    },
+    {
+     "title": "Ballad for Mcgray",
+     "artist": "Coffee & Piano Jazz",
+     "rank": 33457,
+     "bpm": null,
+     "duration_s": 116,
+     "url": "https://www.deezer.com/track/1892014557",
+     "tags": []
+    },
+    {
+     "title": "Jazz Ballad/Piano",
+     "artist": "Mike Bell",
+     "rank": 134,
+     "bpm": null,
+     "duration_s": 63,
+     "url": "https://www.deezer.com/track/69758324",
+     "tags": []
+    }
+   ],
+   "created": "2026-12-13T14:01:24",
+   "id": "jazz.deezer.jazz-ballad-piano",
+   "status": "rejected",
+   "samples": [
+    {
+     "file": "samples/deezer_jazz-ballad-piano_e7db37eb_s1.m4a",
+     "seed": 1,
+     "prompt_hash": "e7db37eb",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:03:59",
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 11.2,
+      "low_share": 0.45
+     }
+    },
+    {
+     "file": "samples/deezer_jazz-ballad-piano_e7db37eb_s2.m4a",
+     "seed": 2,
+     "prompt_hash": "e7db37eb",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:04:01",
+     "metrics": {
+      "quiet_s": 3,
+      "range_db": 23.2,
+      "low_share": 0.56
+     }
+    },
+    {
+     "file": "samples/deezer_jazz-ballad-piano_e7db37eb_s3.m4a",
+     "seed": 3,
+     "prompt_hash": "e7db37eb",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:04:04",
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 8.9,
+      "low_share": 0.38
+     }
+    }
+   ]
+  },
+  {
+   "type": "jazz",
+   "kind": "prompt",
+   "name": "popular: lofi jazz",
+   "target": {
+    "energy": "mellow"
+   },
+   "prompt": "A mellow early-evening jazz piano trio - a warm grand piano playing a relaxed, singable melody over soft chords, an upright bass walking easily underneath and brushed drums keeping a light, steady swing, relaxed and quietly cheerful. Its character: lo-fi, lo-fi hip hop. A clear, pleasant melody plays over a slow chord progression underneath: a short singable phrase of a few notes, played, then answered, then varied and returned to, with the chords beneath it changing audibly every few bars and the bass note moving with them, always resolving warmly. Full but unhurried: three or four gentle layers sounding together, chords and notes overlapping and sustaining into one another with no gaps or empty stretches, always consonant and easy to listen to. Calm, settled and easy rather than sleepy - spacious and unhurried, gently absorbing without ever asking for attention, the kind of thing that can sit underneath an hour of rest, meditation or quiet unwinding without ever feeling urgent.",
+   "prompt_history": [],
+   "file": null,
+   "preview_url": null,
+   "source": {
+    "name": "deezer+musicbrainz",
+    "ref": "lofi jazz",
+    "url": "https://www.deezer.com/search/lofi%20jazz",
+    "author": null
+   },
+   "license": {
+    "name": "metadata only",
+    "url": null,
+    "shippable": true
+   },
+   "provenance": {
+    "query": "lofi jazz",
+    "n_tracks": 15,
+    "tags": [
+     "lo-fi",
+     "lo-fi hip hop"
+    ],
+    "bpm_median": null,
+    "note": "drawn from the metadata of popular tracks; no audio was fetched"
+   },
+   "tracks": [
+    {
+     "title": "Lofi Jazz",
+     "artist": "Lofi Fruits Music",
+     "rank": 179056,
+     "bpm": null,
+     "duration_s": 98,
+     "url": "https://www.deezer.com/track/1385358692",
+     "tags": [
+      "lo-fi",
+      "lo-fi hip hop"
+     ]
+    },
+    {
+     "title": "lofi jazz",
+     "artist": "Jams",
+     "rank": 142068,
+     "bpm": null,
+     "duration_s": 236,
+     "url": "https://www.deezer.com/track/3301223541",
+     "tags": []
+    },
+    {
+     "title": "LoFi Jazz",
+     "artist": "Grizzly Beatz",
+     "rank": 117410,
+     "bpm": null,
+     "duration_s": 98,
+     "url": "https://www.deezer.com/track/2571371992",
+     "tags": []
+    },
+    {
+     "title": "lofi jazz",
+     "artist": "Siesta",
+     "rank": 116208,
+     "bpm": null,
+     "duration_s": 101,
+     "url": "https://www.deezer.com/track/1994635027",
+     "tags": []
+    },
+    {
+     "title": "Lofi Jazz",
+     "artist": "Alec Koff",
+     "rank": 111359,
+     "bpm": null,
+     "duration_s": 132,
+     "url": "https://www.deezer.com/track/3056261211",
+     "tags": []
+    },
+    {
+     "title": "Soft Beats for Calm Beginnings",
+     "artist": "hinata in luv",
+     "rank": 106446,
+     "bpm": null,
+     "duration_s": 163,
+     "url": "https://www.deezer.com/track/3420854141",
+     "tags": []
+    },
+    {
+     "title": "Serene Forest Jazz Relaxation",
+     "artist": "Lofi Jazz Terrace",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 90,
+     "url": "https://www.deezer.com/track/4456090342",
+     "tags": []
+    },
+    {
+     "title": "Terrace Breeze: Lofi Chill",
+     "artist": "Lofi Jazz Terrace",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 139,
+     "url": "https://www.deezer.com/track/4456090372",
+     "tags": []
+    },
+    {
+     "title": "Ocean Breeze Lofi Jazz Sounds",
+     "artist": "Lofi Jazz Terrace",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 110,
+     "url": "https://www.deezer.com/track/4456090382",
+     "tags": []
+    },
+    {
+     "title": "Cafe LoFi",
+     "artist": "Lofi Jazz Terrace",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 153,
+     "url": "https://www.deezer.com/track/4456090472",
+     "tags": []
+    },
+    {
+     "title": "Cafe Sunset Jazz Music",
+     "artist": "Lofi Jazz Terrace",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 203,
+     "url": "https://www.deezer.com/track/4456090492",
+     "tags": []
+    },
+    {
+     "title": "Soft LoFi Vibe",
+     "artist": "Lofi Jazz Terrace",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 200,
+     "url": "https://www.deezer.com/track/4456090562",
+     "tags": []
+    },
+    {
+     "title": "Retro Evening Late Night",
+     "artist": "Lofi Jazz Terrace",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 143,
+     "url": "https://www.deezer.com/track/4456090432",
+     "tags": []
+    },
+    {
+     "title": "Flooded In Green",
+     "artist": "RejSende",
+     "rank": 52247,
+     "bpm": null,
+     "duration_s": 122,
+     "url": "https://www.deezer.com/track/1673817427",
+     "tags": []
+    },
+    {
+     "title": "Equinox",
+     "artist": "Lamar Azul",
+     "rank": 33181,
+     "bpm": null,
+     "duration_s": 157,
+     "url": "https://www.deezer.com/track/1393324322",
+     "tags": []
+    }
+   ],
+   "created": "2026-12-13T14:01:43",
+   "id": "jazz.deezer.lofi-jazz",
+   "status": "new",
+   "samples": [
+    {
+     "file": "samples/deezer_lofi-jazz_68a38f0d_s1.m4a",
+     "seed": 1,
+     "prompt_hash": "68a38f0d",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:04:06",
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 11.2,
+      "low_share": 0.67
+     }
+    },
+    {
+     "file": "samples/deezer_lofi-jazz_68a38f0d_s2.m4a",
+     "seed": 2,
+     "prompt_hash": "68a38f0d",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:04:08",
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 9.6,
+      "low_share": 0.72
+     }
+    },
+    {
+     "file": "samples/deezer_lofi-jazz_68a38f0d_s3.m4a",
+     "seed": 3,
+     "prompt_hash": "68a38f0d",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:04:10",
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 10.9,
+      "low_share": 0.64
+     }
+    }
+   ]
+  },
+  {
+   "type": "jazz",
+   "kind": "prompt",
+   "name": "popular: jazz piano trio relaxing",
+   "target": {
+    "energy": "mellow"
+   },
+   "prompt": "A mellow early-evening jazz piano trio - a warm grand piano playing a relaxed, singable melody over soft chords, an upright bass walking easily underneath and brushed drums keeping a light, steady swing, relaxed and quietly cheerful. A clear, pleasant melody plays over a slow chord progression underneath: a short singable phrase of a few notes, played, then answered, then varied and returned to, with the chords beneath it changing audibly every few bars and the bass note moving with them, always resolving warmly. A steady, relaxed tempo around 103 BPM. Full but unhurried: three or four gentle layers sounding together, chords and notes overlapping and sustaining into one another with no gaps or empty stretches, always consonant and easy to listen to. Calm, settled and easy rather than sleepy - spacious and unhurried, gently absorbing without ever asking for attention, the kind of thing that can sit underneath an hour of rest, meditation or quiet unwinding without ever feeling urgent.",
+   "prompt_history": [],
+   "file": null,
+   "preview_url": null,
+   "source": {
+    "name": "deezer+musicbrainz",
+    "ref": "jazz piano trio relaxing",
+    "url": "https://www.deezer.com/search/jazz%20piano%20trio%20relaxing",
+    "author": null
+   },
+   "license": {
+    "name": "metadata only",
+    "url": null,
+    "shippable": true
+   },
+   "provenance": {
+    "query": "jazz piano trio relaxing",
+    "n_tracks": 15,
+    "tags": [],
+    "bpm_median": 103.4,
+    "note": "drawn from the metadata of popular tracks; no audio was fetched"
+   },
+   "tracks": [
+    {
+     "title": "Melodic Lullaby (Trio Version)",
+     "artist": "AJP Relaxing Jazz Piano",
+     "rank": 150034,
+     "bpm": null,
+     "duration_s": 298,
+     "url": "https://www.deezer.com/track/1492153272",
+     "tags": []
+    },
+    {
+     "title": "Midnight Sax Snowdrift",
+     "artist": "Evergreen Philharmonic Collective",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 339,
+     "url": "https://www.deezer.com/track/4467796372",
+     "tags": []
+    },
+    {
+     "title": "Ribbon Brass Waltz",
+     "artist": "Evergreen Philharmonic Collective",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 328,
+     "url": "https://www.deezer.com/track/4467796382",
+     "tags": []
+    },
+    {
+     "title": "Winter Whisper Ballad",
+     "artist": "Evergreen Philharmonic Collective",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 344,
+     "url": "https://www.deezer.com/track/4467796352",
+     "tags": []
+    },
+    {
+     "title": "Gilded Gift Shop Groove",
+     "artist": "Evergreen Philharmonic Collective",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 329,
+     "url": "https://www.deezer.com/track/4467796392",
+     "tags": []
+    },
+    {
+     "title": "Frosted Lamplight Swing",
+     "artist": "Evergreen Philharmonic Collective",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 359,
+     "url": "https://www.deezer.com/track/4467796332",
+     "tags": []
+    },
+    {
+     "title": "Mistletoe Bossa Nights",
+     "artist": "Evergreen Philharmonic Collective",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 354,
+     "url": "https://www.deezer.com/track/4467796342",
+     "tags": []
+    },
+    {
+     "title": "Copper Kettle Evening",
+     "artist": "Evergreen Philharmonic Collective",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 318,
+     "url": "https://www.deezer.com/track/4467796412",
+     "tags": []
+    },
+    {
+     "title": "Hushed Chimney Rhodes",
+     "artist": "Evergreen Philharmonic Collective",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 329,
+     "url": "https://www.deezer.com/track/4467796402",
+     "tags": []
+    },
+    {
+     "title": "Cocoa Steam Trio",
+     "artist": "Evergreen Philharmonic Collective",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 339,
+     "url": "https://www.deezer.com/track/4467796362",
+     "tags": []
+    },
+    {
+     "title": "Last Snowy Taxi Home",
+     "artist": "Evergreen Philharmonic Collective",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 319,
+     "url": "https://www.deezer.com/track/4467796422",
+     "tags": []
+    },
+    {
+     "title": "Fireside Ballad",
+     "artist": "Cozy Simon",
+     "rank": 100000,
+     "bpm": null,
+     "duration_s": 306,
+     "url": "https://www.deezer.com/track/4471272382",
+     "tags": []
+    },
+    {
+     "title": "Early Morning",
+     "artist": "Michael Silverman Jazz Piano Trio",
+     "rank": 65020,
+     "bpm": 103.4,
+     "duration_s": 164,
+     "url": "https://www.deezer.com/track/22995171",
+     "tags": []
+    },
+    {
+     "title": "Take Six",
+     "artist": "Michael Silverman Jazz Piano Trio",
+     "rank": 35149,
+     "bpm": 145.6,
+     "duration_s": 185,
+     "url": "https://www.deezer.com/track/22995111",
+     "tags": []
+    },
+    {
+     "title": "Mellow Jazz Cafe",
+     "artist": "Michael Silverman Jazz Piano Trio",
+     "rank": 30761,
+     "bpm": 92.9,
+     "duration_s": 149,
+     "url": "https://www.deezer.com/track/22995021",
+     "tags": []
+    }
+   ],
+   "created": "2026-12-13T14:02:00",
+   "id": "jazz.deezer.jazz-piano-trio-relaxing",
+   "status": "new",
+   "samples": [
+    {
+     "file": "samples/deezer_jazz-piano-trio-relaxing_24d8cf2c_s1.m4a",
+     "seed": 1,
+     "prompt_hash": "24d8cf2c",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:04:12",
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 15.8,
+      "low_share": 0.69
+     }
+    },
+    {
+     "file": "samples/deezer_jazz-piano-trio-relaxing_24d8cf2c_s2.m4a",
+     "seed": 2,
+     "prompt_hash": "24d8cf2c",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:04:14",
+     "metrics": {
+      "quiet_s": 2,
+      "range_db": 25.9,
+      "low_share": 0.61
+     }
+    },
+    {
+     "file": "samples/deezer_jazz-piano-trio-relaxing_24d8cf2c_s3.m4a",
+     "seed": 3,
+     "prompt_hash": "24d8cf2c",
+     "model": "sa3-medium/steps8/cfg1",
+     "seconds": 30.0,
+     "at": "2026-12-13T18:04:16",
+     "metrics": {
+      "quiet_s": 0,
+      "range_db": 10.9,
+      "low_share": 0.51
+     }
+    }
+   ]
+  }
+ ]
+}

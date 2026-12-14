@@ -16,6 +16,11 @@ class SoulType(SoundscapeType):
     summary = "meditative chant ambient for relax/focus: Eleven Music plans, SA3 key variants of seed tracks"
 
     def add_gen_args(self, ap):
+        s = ap.add_argument_group("full takes of accepted prompt or reference seeds (seed/gen.py): ss gen soul ID...")
+        s.add_argument("ids", nargs="*", help="accepted soul seed ids (ss seed soul list)")
+        s.add_argument("--accepted", action="store_true", help="every accepted prompt or recording seed")
+        s.add_argument("--takes", type=int, default=3, help="passing takes wanted per seed")
+        s.add_argument("--seconds", type=float, default=300.0, help="length of a take")
         ap.add_argument("--out", default="build", help="build root; tracks go to <out>/soul/<id>/")
         ap.add_argument("--form", default="wave_4m", choices=list(FORMS))
         ap.add_argument("--seed", type=int, nargs="+", default=[1])
@@ -39,6 +44,9 @@ class SoulType(SoundscapeType):
                        "for quick exploration")
 
     def gen(self, args, ap):
+        if args.ids or args.accepted:
+            from ..seed.gen import run as seed_run
+            return seed_run(TYPE, args)
         if args.from_seed:
             return self._vary(args)
         from ..instrument.el_music import CREDITS_PER_MIN, compose, plan_seconds

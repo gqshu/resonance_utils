@@ -150,8 +150,14 @@ def run(a, ap=None):
         sys.exit("--scene names the scene of one scenario: give exactly one")
     scenes = {v["id"] for d in TYPES[t]["dimensions"] if d["id"] == "scene" for v in d["values"]}
     ready, skipped = [], {}
+    from ..factory.lineage import index, is_excluded
+    idx = index(t)
     for name in names:
         scene = scene_of(name, a.scene)
+        why = is_excluded(t, f"{t}.build.{name}", idx=idx)
+        if why:
+            skipped[name] = f"excluded ({why})"
+            continue
         if scene not in scenes:
             skipped[name] = f"scene {scene!r} is not a {t} scene (pack/catalog.py); add it or pass --scene"
             continue

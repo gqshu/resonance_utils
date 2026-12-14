@@ -10,6 +10,13 @@ types (nature, instrument, soul) and deploys them into that type's pack.
     ss deploy nature                     ready builds -> deploy/packs/nature/ (the type's pack)
     ss deploy all                        every generator; deploy/packs/index.json lists the packs
     ss pack validate | show      the packs (ss pack -h)
+    ss seed <type> scout | list | accept ...   seeds of a seeded type (jazz, temple, universe; ss seed -h)
+    ss seed <type> render                    Stable Audio 3 samples of each prompt seed
+    ss portal                    the factory's web page: every type's seeds, builds and pack; listen,
+                                 rate, tag, accept, and start ss jobs (http://127.0.0.1:8770)
+    ss jobs [ID]                 the jobs the portal ran, or one job's log
+    ss lineage <type> [ID] | exclude ID... | include ID... | prune
+                                 seed -> builds -> takes -> pack tracks; exclude anything with what came from it
 """
 
 import argparse
@@ -73,6 +80,10 @@ COMMANDS = {
     "gen": lambda argv: _typed("gen", argv, "add_gen_args", "gen"),
     "deploy": cmd_deploy,
     "pack": lambda argv: __import__("resonance_utils.pack.cli", fromlist=["main"]).main(argv),
+    "seed": lambda argv: __import__("resonance_utils.seed.cli", fromlist=["main"]).main(argv),
+    "portal": lambda argv: __import__("resonance_utils.factory.portal", fromlist=["main"]).main(argv),
+    "lineage": lambda argv: __import__("resonance_utils.factory.lineage", fromlist=["main"]).main(argv),
+    "jobs": lambda argv: __import__("resonance_utils.factory.jobs", fromlist=["main"]).main(argv),
 }
 
 

@@ -21,12 +21,20 @@ from .vary import spell
 
 
 def variants(build_root):
+    from ..factory.lineage import index, is_excluded
+    idx = index("soul")
     out, skipped = [], []
     for path in sorted(glob.glob(os.path.join(build_root, "soul", "vary", "*", "variant.json"))):
         with open(path) as fh:
             v = json.load(fh)
         wav = os.path.join(os.path.dirname(path), v["id"] + ".wav")
-        if v["params"].get("end_s"):
+        bid = f"soul.build.vary.{v['id']}"
+        why = is_excluded("soul", f"{bid}#{v['id']}", bid, idx=idx)
+        if why:
+            skipped.append(f"{v['id']}: excluded ({why})")
+        elif not any(s["id"] == v["seed"] for s in seeds.load()["seeds"]):
+            skipped.append(f"{v['id']}: its seed {v['seed']!r} is not an accepted soul seed")
+        elif v["params"].get("end_s"):
             skipped.append(f"{v['id']}: an excerpt")
         elif not (v.get("key_ok") and v.get("pace_ok")):
             skipped.append(f"{v['id']}: key ok {v.get('key_ok')}, pace ok {v.get('pace_ok')}")
@@ -74,7 +82,9 @@ def _add(w, v, wav, kbps, log):
                 instance=v["id"], loop=False,
                 license=dict(source=f"soul seed {seed['id']} ({seed['source']}), Stable Audio 3 audio-to-audio",
                              shippable=bool(seed["shippable"])),
-                extra=dict(seed=seed["id"], voices=seed.get("voices")))
+                extra=dict(seed=seed["id"], voices=seed.get("voices"),
+                           lineage=dict(seed=seed["record_id"], build=f"soul.build.vary.{v['id']}",
+                                        take=f"soul.build.vary.{v['id']}#{v['id']}")))
 
 
 def main(argv):

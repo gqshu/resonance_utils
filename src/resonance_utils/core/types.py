@@ -22,6 +22,10 @@ REGISTRY = {
     "transit": "resonance_utils.nature.type:TransitType",
     "instrument": "resonance_utils.instrument.type:InstrumentType",
     "soul": "resonance_utils.soul.type:SoulType",
+    # the seeded types (seed/): Stable Audio 3 takes of their accepted seeds
+    "jazz": "resonance_utils.seed.gen:JazzType",
+    "temple": "resonance_utils.seed.gen:TempleType",
+    "universe": "resonance_utils.seed.gen:UniverseType",
 }
 
 
